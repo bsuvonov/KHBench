@@ -1,0 +1,9 @@
+measurement: make_application
+repetitions: 1
+workloads:
+  application:
+    generator: make_application
+    operation: git_test_suite
+    source_repo: auto
+    jobs: auto
+    warmups: 1

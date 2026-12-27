@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="322" viewBox="0 0 1000 322" role="img" aria-labelledby="title desc">
+<title id="title">Whole application commands</title><desc id="desc">A full build and warmups precede timing. The runner checks unchanged kernel artifacts or Git test results after each command.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" markerWidth="6" markerHeight="6" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#476477"/></marker></defs>
+<g font-family="DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1000" height="322" fill="white"/>
+<text x="22" y="31" font-size="21" text-anchor="start" fill="#233f53" font-weight="bold">Whole application commands</text>
+<text x="978" y="30" font-size="14" text-anchor="end" fill="#156786" font-weight="bold">APPLICATIONS</text>
+<text x="22" y="58" font-size="15" text-anchor="start" fill="#476477">Each repetition measures one make process and its children. The same build serves all repetitions.</text>
+<g data-testcases="applications/kernel_rebuild">
+<path d="M22 78L978 78" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="102" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">kernel_rebuild</text>
+<text x="978" y="102" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">N = available CPUs by default</text>
+<rect x="22" y="117" width="284" height="61" fill="#c2ebf4"/>
+<text x="164" y="141" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">Linux defconfig build</text>
+<text x="164" y="163" font-size="14" text-anchor="middle" fill="#476477">5 warmups after the build</text>
+<rect x="351" y="117" width="258" height="61" fill="#ffcc55"/>
+<text x="480" y="141" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">make -jN</text>
+<text x="480" y="163" font-size="14" text-anchor="middle" fill="#476477">Timed once per repetition</text>
+<rect x="654" y="117" width="324" height="61" fill="#edf2f5"/>
+<text x="816" y="141" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">Check source, objects and images</text>
+<text x="816" y="163" font-size="14" text-anchor="middle" fill="#476477">Outside the timed interval</text>
+<path d="M312 148L344 148" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M615 148L647 148" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+</g>
+<g data-testcases="applications/git_test_suite">
+<path d="M22 197L978 197" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="221" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">git_test_suite</text>
+<text x="978" y="221" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">N = available CPUs by default</text>
+<rect x="22" y="236" width="284" height="61" fill="#c2ebf4"/>
+<text x="164" y="260" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">Git 2.43.0 build</text>
+<text x="164" y="282" font-size="14" text-anchor="middle" fill="#476477">1 warmup after the build</text>
+<rect x="351" y="236" width="258" height="61" fill="#ffcc55"/>
+<text x="480" y="260" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">make -jN test</text>
+<text x="480" y="282" font-size="14" text-anchor="middle" fill="#476477">Timed once per repetition</text>
+<rect x="654" y="236" width="324" height="61" fill="#edf2f5"/>
+<text x="816" y="260" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">Check scripts and test outcomes</text>
+<text x="816" y="282" font-size="14" text-anchor="middle" fill="#476477">Outside the timed interval</text>
+<path d="M312 267L344 267" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M615 267L647 267" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+</g>
+</g></svg>

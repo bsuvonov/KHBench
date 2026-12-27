@@ -1,0 +1,12 @@
+measurement: cache_residency
+resources:
+  memory_budget: {fraction_of_ram: 0.001, min: 1MiB, max: 4MiB}
+mapping: {advice: random}
+cache: {resident_pages: balanced, layout: center, seed: 42}
+workloads:
+  reader: {generator: cache_residency}
+scales:
+  small: {resources: {memory_budget: {min: 5MiB, max: 5MiB}}}
+  medium: {resources: {memory_budget: {min: 10MiB, max: 10MiB}}}
+  large: {resources: {memory_budget: {min: 15MiB, max: 15MiB}}}
+passes_by_scale: {small: 10, medium: 18, large: 38}

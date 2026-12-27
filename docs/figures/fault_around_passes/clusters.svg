@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" role="img" aria-labelledby="title desc">
+<title id="title">Dense access with aligned clusters</title><desc id="desc">The first four regions and last region of each pass. Shuffling changes the order of reads within a run.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" markerWidth="6" markerHeight="6" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#476477"/></marker></defs>
+<g font-family="DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1000" height="490" fill="white"/>
+<text x="22" y="31" font-size="21" text-anchor="start" fill="#233f53" font-weight="bold">Dense access with aligned clusters</text>
+<text x="978" y="30" font-size="14" text-anchor="end" fill="#156786" font-weight="bold">SMALL   /   ONE PASS</text>
+<text x="22" y="58" font-size="15" text-anchor="start" fill="#476477">Each cell is 16 pages. Every run starts at a multiple of its own length. Skip the gaps between runs.</text>
+<rect x="22" y="74" width="17" height="13" fill="#ffcc55"/>
+<text x="46" y="86" font-size="14" text-anchor="start" fill="#233f53">Read</text>
+<rect x="126" y="74" width="17" height="13" fill="#edf2f5"/>
+<text x="150" y="86" font-size="14" text-anchor="start" fill="#233f53">Skip</text>
+<text x="253" y="86" font-size="15" text-anchor="start" fill="#233f53">Seed 42. Each row shows the selected pages in visit order.</text>
+<text x="102" y="117" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">Region 0</text>
+<text x="292" y="117" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">Region 1</text>
+<text x="482" y="117" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">Region 2</text>
+<text x="672" y="117" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">Region 3</text>
+<text x="898" y="117" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">Last region</text>
+<g data-testcases="dense_access/clustered">
+<path d="M22 130L978 130" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="154" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">clustered</text>
+<text x="978" y="154" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">512 regions   /   32,768 pages</text>
+<path d="M185 179L209 179" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M375 179L399 179" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M565 179L589 179" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="785" y="185" font-size="16" text-anchor="middle" fill="#476477">•••</text>
+<rect x="22" y="169" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M142 169h10v20h-10ZM152 169h10v20h-10ZM162 169h10v20h-10ZM172 169h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M22 169h160v20h-160ZM32 169v20M42 169v20M52 169v20M62 169v20M72 169v20M82 169v20M92 169v20M102 169v20M112 169v20M122 169v20M132 169v20M142 169v20M152 169v20M162 169v20M172 169v20"/>
+<text x="102" y="210" font-size="15" text-anchor="middle" fill="#233f53">192–255</text>
+<rect x="212" y="169" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M332 169h10v20h-10ZM342 169h10v20h-10ZM352 169h10v20h-10ZM362 169h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M212 169h160v20h-160ZM222 169v20M232 169v20M242 169v20M252 169v20M262 169v20M272 169v20M282 169v20M292 169v20M302 169v20M312 169v20M322 169v20M332 169v20M342 169v20M352 169v20M362 169v20"/>
+<text x="292" y="210" font-size="15" text-anchor="middle" fill="#233f53">448–511</text>
+<rect x="402" y="169" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M482 169h10v20h-10ZM492 169h10v20h-10ZM502 169h10v20h-10ZM512 169h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M402 169h160v20h-160ZM412 169v20M422 169v20M432 169v20M442 169v20M452 169v20M462 169v20M472 169v20M482 169v20M492 169v20M502 169v20M512 169v20M522 169v20M532 169v20M542 169v20M552 169v20"/>
+<text x="482" y="210" font-size="15" text-anchor="middle" fill="#233f53">640–703</text>
+<rect x="592" y="169" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M672 169h10v20h-10ZM682 169h10v20h-10ZM692 169h10v20h-10ZM702 169h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M592 169h160v20h-160ZM602 169v20M612 169v20M622 169v20M632 169v20M642 169v20M652 169v20M662 169v20M672 169v20M682 169v20M692 169v20M702 169v20M712 169v20M722 169v20M732 169v20M742 169v20"/>
+<text x="672" y="210" font-size="15" text-anchor="middle" fill="#233f53">896–959</text>
+<rect x="818" y="169" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M898 169h10v20h-10ZM908 169h10v20h-10ZM918 169h10v20h-10ZM928 169h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M818 169h160v20h-160ZM828 169v20M838 169v20M848 169v20M858 169v20M868 169v20M878 169v20M888 169v20M898 169v20M908 169v20M918 169v20M928 169v20M938 169v20M948 169v20M958 169v20M968 169v20"/>
+<text x="898" y="210" font-size="15" text-anchor="middle" fill="#233f53">130944–131007</text>
+<text x="22" y="235" font-size="15" text-anchor="start" fill="#476477">Ascending within each 64-page run    /    256 pages per region</text>
+<text x="978" y="235" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">Last read   /   page 131007</text>
+</g>
+<g data-testcases="dense_access/shuffled_clusters">
+<path d="M22 248L978 248" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="272" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">shuffled_clusters</text>
+<text x="978" y="272" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">512 regions   /   32,768 pages</text>
+<path d="M185 297L209 297" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M375 297L399 297" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M565 297L589 297" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="785" y="303" font-size="16" text-anchor="middle" fill="#476477">•••</text>
+<rect x="22" y="287" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M142 287h10v20h-10ZM152 287h10v20h-10ZM162 287h10v20h-10ZM172 287h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M22 287h160v20h-160ZM32 287v20M42 287v20M52 287v20M62 287v20M72 287v20M82 287v20M92 287v20M102 287v20M112 287v20M122 287v20M132 287v20M142 287v20M152 287v20M162 287v20M172 287v20"/>
+<text x="102" y="328" font-size="15" text-anchor="middle" fill="#233f53">192–255</text>
+<rect x="212" y="287" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M332 287h10v20h-10ZM342 287h10v20h-10ZM352 287h10v20h-10ZM362 287h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M212 287h160v20h-160ZM222 287v20M232 287v20M242 287v20M252 287v20M262 287v20M272 287v20M282 287v20M292 287v20M302 287v20M312 287v20M322 287v20M332 287v20M342 287v20M352 287v20M362 287v20"/>
+<text x="292" y="328" font-size="15" text-anchor="middle" fill="#233f53">448–511</text>
+<rect x="402" y="287" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M482 287h10v20h-10ZM492 287h10v20h-10ZM502 287h10v20h-10ZM512 287h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M402 287h160v20h-160ZM412 287v20M422 287v20M432 287v20M442 287v20M452 287v20M462 287v20M472 287v20M482 287v20M492 287v20M502 287v20M512 287v20M522 287v20M532 287v20M542 287v20M552 287v20"/>
+<text x="482" y="328" font-size="15" text-anchor="middle" fill="#233f53">640–703</text>
+<rect x="592" y="287" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M672 287h10v20h-10ZM682 287h10v20h-10ZM692 287h10v20h-10ZM702 287h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M592 287h160v20h-160ZM602 287v20M612 287v20M622 287v20M632 287v20M642 287v20M652 287v20M662 287v20M672 287v20M682 287v20M692 287v20M702 287v20M712 287v20M722 287v20M732 287v20M742 287v20"/>
+<text x="672" y="328" font-size="15" text-anchor="middle" fill="#233f53">896–959</text>
+<rect x="818" y="287" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M898 287h10v20h-10ZM908 287h10v20h-10ZM918 287h10v20h-10ZM928 287h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M818 287h160v20h-160ZM828 287v20M838 287v20M848 287v20M858 287v20M868 287v20M878 287v20M888 287v20M898 287v20M908 287v20M918 287v20M928 287v20M938 287v20M948 287v20M958 287v20M968 287v20"/>
+<text x="898" y="328" font-size="15" text-anchor="middle" fill="#233f53">130944–131007</text>
+<text x="22" y="353" font-size="15" text-anchor="start" fill="#476477">First eight reads    221   223   229   214   225   194   231   250</text>
+<text x="978" y="353" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">Last read   /   page 130973</text>
+</g>
+<g data-testcases="dense_access/variable_density">
+<path d="M22 366L978 366" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="390" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">variable_density</text>
+<text x="978" y="390" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">256 regions   /   30,720 pages</text>
+<path d="M185 415L209 415" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M375 415L399 415" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M565 415L589 415" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="785" y="421" font-size="16" text-anchor="middle" fill="#476477">•••</text>
+<rect x="22" y="405" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M102 405h5v20h-5ZM107 405h5v20h-5ZM112 405h5v20h-5ZM117 405h5v20h-5ZM122 405h5v20h-5ZM127 405h5v20h-5ZM132 405h5v20h-5ZM137 405h5v20h-5ZM142 405h5v20h-5ZM147 405h5v20h-5ZM152 405h5v20h-5ZM157 405h5v20h-5ZM162 405h5v20h-5ZM167 405h5v20h-5ZM172 405h5v20h-5ZM177 405h5v20h-5Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M22 405h160v20h-160ZM27 405v20M32 405v20M37 405v20M42 405v20M47 405v20M52 405v20M57 405v20M62 405v20M67 405v20M72 405v20M77 405v20M82 405v20M87 405v20M92 405v20M97 405v20M102 405v20M107 405v20M112 405v20M117 405v20M122 405v20M127 405v20M132 405v20M137 405v20M142 405v20M147 405v20M152 405v20M157 405v20M162 405v20M167 405v20M172 405v20M177 405v20"/>
+<text x="102" y="446" font-size="15" text-anchor="middle" fill="#233f53">256–511</text>
+<rect x="212" y="405" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M332 405h5v20h-5ZM337 405h5v20h-5ZM342 405h5v20h-5ZM347 405h5v20h-5ZM352 405h5v20h-5ZM357 405h5v20h-5ZM362 405h5v20h-5ZM367 405h5v20h-5Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M212 405h160v20h-160ZM217 405v20M222 405v20M227 405v20M232 405v20M237 405v20M242 405v20M247 405v20M252 405v20M257 405v20M262 405v20M267 405v20M272 405v20M277 405v20M282 405v20M287 405v20M292 405v20M297 405v20M302 405v20M307 405v20M312 405v20M317 405v20M322 405v20M327 405v20M332 405v20M337 405v20M342 405v20M347 405v20M352 405v20M357 405v20M362 405v20M367 405v20"/>
+<text x="292" y="446" font-size="15" text-anchor="middle" fill="#233f53">896–1023</text>
+<rect x="402" y="405" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M462 405h5v20h-5ZM467 405h5v20h-5ZM472 405h5v20h-5ZM477 405h5v20h-5Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M402 405h160v20h-160ZM407 405v20M412 405v20M417 405v20M422 405v20M427 405v20M432 405v20M437 405v20M442 405v20M447 405v20M452 405v20M457 405v20M462 405v20M467 405v20M472 405v20M477 405v20M482 405v20M487 405v20M492 405v20M497 405v20M502 405v20M507 405v20M512 405v20M517 405v20M522 405v20M527 405v20M532 405v20M537 405v20M542 405v20M547 405v20M552 405v20M557 405v20"/>
+<text x="482" y="446" font-size="15" text-anchor="middle" fill="#233f53">1216–1279</text>
+<rect x="592" y="405" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M692 405h5v20h-5ZM697 405h5v20h-5Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M592 405h160v20h-160ZM597 405v20M602 405v20M607 405v20M612 405v20M617 405v20M622 405v20M627 405v20M632 405v20M637 405v20M642 405v20M647 405v20M652 405v20M657 405v20M662 405v20M667 405v20M672 405v20M677 405v20M682 405v20M687 405v20M692 405v20M697 405v20M702 405v20M707 405v20M712 405v20M717 405v20M722 405v20M727 405v20M732 405v20M737 405v20M742 405v20M747 405v20"/>
+<text x="672" y="446" font-size="15" text-anchor="middle" fill="#233f53">1856–1887</text>
+<rect x="818" y="405" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M858 405h5v20h-5ZM863 405h5v20h-5ZM868 405h5v20h-5ZM873 405h5v20h-5ZM878 405h5v20h-5ZM883 405h5v20h-5ZM888 405h5v20h-5ZM893 405h5v20h-5Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M818 405h160v20h-160ZM823 405v20M828 405v20M833 405v20M838 405v20M843 405v20M848 405v20M853 405v20M858 405v20M863 405v20M868 405v20M873 405v20M878 405v20M883 405v20M888 405v20M893 405v20M898 405v20M903 405v20M908 405v20M913 405v20M918 405v20M923 405v20M928 405v20M933 405v20M938 405v20M943 405v20M948 405v20M953 405v20M958 405v20M963 405v20M968 405v20M973 405v20"/>
+<text x="898" y="446" font-size="15" text-anchor="middle" fill="#233f53">130688–130815</text>
+<text x="22" y="471" font-size="15" text-anchor="start" fill="#476477">Ascending within each run    /    512 pages per region</text>
+<text x="978" y="471" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">Last read   /   page 130815</text>
+</g>
+</g></svg>

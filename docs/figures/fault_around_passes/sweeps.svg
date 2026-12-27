@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="533" viewBox="0 0 1000 533" role="img" aria-labelledby="title desc">
+<title id="title">Dense sweeps across a 512 MiB file</title><desc id="desc">The forward sweep ends on page 131071. The backward sweep ends on page 0. The shuffled scan ends on 131027.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" markerWidth="6" markerHeight="6" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#476477"/></marker></defs>
+<g font-family="DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1000" height="533" fill="white"/>
+<text x="22" y="31" font-size="21" text-anchor="start" fill="#233f53" font-weight="bold">Dense sweeps across a 512 MiB file</text>
+<text x="978" y="30" font-size="14" text-anchor="end" fill="#156786" font-weight="bold">SMALL   /   ONE PASS</text>
+<text x="22" y="58" font-size="15" text-anchor="start" fill="#476477">Each panel follows the reader through the first two 64-page spans and the final span of the file.</text>
+<g data-testcases="dense_access/forward">
+<path d="M22 79L978 79" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="103" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">forward</text>
+<text x="978" y="103" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">131,072 pages</text>
+<text x="168" y="131" font-size="15" text-anchor="middle" fill="#476477" font-weight="bold">File pages 0–63</text>
+<rect x="22" y="143" width="46.666666666666664" height="29" fill="#ffcc55"/>
+<text x="45.33333333333333" y="163" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">0</text>
+<rect x="70.66666666666666" y="143" width="46.666666666666664" height="29" fill="#c2ebf4"/>
+<text x="94" y="163" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">1</text>
+<rect x="119.33333333333333" y="143" width="46.666666666666664" height="29" fill="#c2ebf4"/>
+<text x="142.66666666666666" y="163" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">2</text>
+<rect x="168" y="143" width="46.666666666666664" height="29" fill="#c2ebf4"/>
+<text x="191.33333333333331" y="163" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">3</text>
+<rect x="216.66666666666666" y="143" width="46.666666666666664" height="29" fill="#c2ebf4"/>
+<text x="240" y="163" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">…</text>
+<rect x="265.3333333333333" y="143" width="46.666666666666664" height="29" fill="#c2ebf4"/>
+<text x="288.66666666666663" y="163" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">63</text>
+<text x="500" y="131" font-size="15" text-anchor="middle" fill="#476477" font-weight="bold">File pages 64–127</text>
+<rect x="354" y="143" width="46.666666666666664" height="29" fill="#ffcc55"/>
+<text x="377.3333333333333" y="163" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">64</text>
+<rect x="402.6666666666667" y="143" width="46.666666666666664" height="29" fill="#c2ebf4"/>
+<text x="426" y="163" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">65</text>
+<rect x="451.3333333333333" y="143" width="46.666666666666664" height="29" fill="#c2ebf4"/>
+<text x="474.66666666666663" y="163" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">66</text>
+<rect x="500" y="143" width="46.666666666666664" height="29" fill="#c2ebf4"/>
+<text x="523.3333333333333" y="163" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">67</text>
+<rect x="548.6666666666666" y="143" width="46.666666666666664" height="29" fill="#c2ebf4"/>
+<text x="572" y="163" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">…</text>
+<rect x="597.3333333333333" y="143" width="46.666666666666664" height="29" fill="#c2ebf4"/>
+<text x="620.6666666666666" y="163" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">127</text>
+<text x="832" y="131" font-size="15" text-anchor="middle" fill="#476477" font-weight="bold">File pages 131008–131071</text>
+<rect x="686" y="143" width="71" height="29" fill="#ffcc55"/>
+<text x="721.5" y="163" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">131008</text>
+<rect x="759" y="143" width="71" height="29" fill="#c2ebf4"/>
+<text x="794.5" y="163" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">131009</text>
+<rect x="832" y="143" width="71" height="29" fill="#c2ebf4"/>
+<text x="867.5" y="163" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">…</text>
+<rect x="905" y="143" width="71" height="29" fill="#c2ebf4"/>
+<text x="940.5" y="163" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">131071</text>
+<path d="M318 157L347 157" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="666" y="163" font-size="16" text-anchor="middle" fill="#233f53">•••</text>
+<text x="22" y="203" font-size="16" text-anchor="start" fill="#233f53" font-weight="bold">Read in ascending order.</text>
+<text x="978" y="203" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">Last read   /   page 131071</text>
+</g>
+<g data-testcases="dense_access/backward">
+<path d="M22 230L978 230" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="254" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">backward</text>
+<text x="978" y="254" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">131,072 pages</text>
+<text x="168" y="282" font-size="15" text-anchor="middle" fill="#476477" font-weight="bold">File pages 131008–131071</text>
+<rect x="22" y="294" width="71" height="29" fill="#ffcc55"/>
+<text x="57.5" y="314" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">131071</text>
+<rect x="95" y="294" width="71" height="29" fill="#c2ebf4"/>
+<text x="130.5" y="314" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">131070</text>
+<rect x="168" y="294" width="71" height="29" fill="#c2ebf4"/>
+<text x="203.5" y="314" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">…</text>
+<rect x="241" y="294" width="71" height="29" fill="#c2ebf4"/>
+<text x="276.5" y="314" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">131008</text>
+<text x="500" y="282" font-size="15" text-anchor="middle" fill="#476477" font-weight="bold">File pages 130944–131007</text>
+<rect x="354" y="294" width="71" height="29" fill="#ffcc55"/>
+<text x="389.5" y="314" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">131007</text>
+<rect x="427" y="294" width="71" height="29" fill="#c2ebf4"/>
+<text x="462.5" y="314" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">131006</text>
+<rect x="500" y="294" width="71" height="29" fill="#c2ebf4"/>
+<text x="535.5" y="314" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">…</text>
+<rect x="573" y="294" width="71" height="29" fill="#c2ebf4"/>
+<text x="608.5" y="314" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">130944</text>
+<text x="832" y="282" font-size="15" text-anchor="middle" fill="#476477" font-weight="bold">File pages 0–63</text>
+<rect x="686" y="294" width="46.666666666666664" height="29" fill="#ffcc55"/>
+<text x="709.3333333333334" y="314" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">63</text>
+<rect x="734.6666666666666" y="294" width="46.666666666666664" height="29" fill="#c2ebf4"/>
+<text x="758" y="314" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">62</text>
+<rect x="783.3333333333334" y="294" width="46.666666666666664" height="29" fill="#c2ebf4"/>
+<text x="806.6666666666666" y="314" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">61</text>
+<rect x="832" y="294" width="46.666666666666664" height="29" fill="#c2ebf4"/>
+<text x="855.3333333333333" y="314" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">60</text>
+<rect x="880.6666666666666" y="294" width="46.666666666666664" height="29" fill="#c2ebf4"/>
+<text x="904" y="314" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">…</text>
+<rect x="929.3333333333333" y="294" width="46.666666666666664" height="29" fill="#c2ebf4"/>
+<text x="952.6666666666666" y="314" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">0</text>
+<path d="M318 308L347 308" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="666" y="314" font-size="16" text-anchor="middle" fill="#233f53">•••</text>
+<text x="22" y="354" font-size="16" text-anchor="start" fill="#233f53" font-weight="bold">Read in descending order.</text>
+<text x="978" y="354" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">Last read   /   page 0</text>
+</g>
+<g data-testcases="dense_access/shuffled">
+<path d="M22 381L978 381" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="405" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">shuffled</text>
+<text x="978" y="405" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">131,072 pages</text>
+<text x="168" y="433" font-size="15" text-anchor="middle" fill="#476477" font-weight="bold">File pages 0–63</text>
+<rect x="22" y="445" width="46.666666666666664" height="29" fill="#ffcc55"/>
+<text x="45.33333333333333" y="465" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">29</text>
+<rect x="70.66666666666666" y="445" width="46.666666666666664" height="29" fill="#c2ebf4"/>
+<text x="94" y="465" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">31</text>
+<rect x="119.33333333333333" y="445" width="46.666666666666664" height="29" fill="#c2ebf4"/>
+<text x="142.66666666666666" y="465" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">37</text>
+<rect x="168" y="445" width="46.666666666666664" height="29" fill="#c2ebf4"/>
+<text x="191.33333333333331" y="465" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">22</text>
+<rect x="216.66666666666666" y="445" width="46.666666666666664" height="29" fill="#c2ebf4"/>
+<text x="240" y="465" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">…</text>
+<rect x="265.3333333333333" y="445" width="46.666666666666664" height="29" fill="#c2ebf4"/>
+<text x="288.66666666666663" y="465" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">40</text>
+<text x="500" y="433" font-size="15" text-anchor="middle" fill="#476477" font-weight="bold">File pages 64–127</text>
+<rect x="354" y="445" width="46.666666666666664" height="29" fill="#ffcc55"/>
+<text x="377.3333333333333" y="465" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">96</text>
+<rect x="402.6666666666667" y="445" width="46.666666666666664" height="29" fill="#c2ebf4"/>
+<text x="426" y="465" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">64</text>
+<rect x="451.3333333333333" y="445" width="46.666666666666664" height="29" fill="#c2ebf4"/>
+<text x="474.66666666666663" y="465" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">65</text>
+<rect x="500" y="445" width="46.666666666666664" height="29" fill="#c2ebf4"/>
+<text x="523.3333333333333" y="465" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">81</text>
+<rect x="548.6666666666666" y="445" width="46.666666666666664" height="29" fill="#c2ebf4"/>
+<text x="572" y="465" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">…</text>
+<rect x="597.3333333333333" y="445" width="46.666666666666664" height="29" fill="#c2ebf4"/>
+<text x="620.6666666666666" y="465" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">125</text>
+<text x="832" y="433" font-size="15" text-anchor="middle" fill="#476477" font-weight="bold">File pages 131008–131071</text>
+<rect x="686" y="445" width="71" height="29" fill="#ffcc55"/>
+<text x="721.5" y="465" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">131055</text>
+<rect x="759" y="445" width="71" height="29" fill="#c2ebf4"/>
+<text x="794.5" y="465" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">131010</text>
+<rect x="832" y="445" width="71" height="29" fill="#c2ebf4"/>
+<text x="867.5" y="465" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">…</text>
+<rect x="905" y="445" width="71" height="29" fill="#c2ebf4"/>
+<text x="940.5" y="465" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">131027</text>
+<path d="M318 459L347 459" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="666" y="465" font-size="16" text-anchor="middle" fill="#233f53">•••</text>
+<text x="22" y="505" font-size="16" text-anchor="start" fill="#233f53" font-weight="bold">Permute each span.</text>
+<text x="978" y="505" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">Last read   /   page 131027</text>
+</g>
+</g></svg>

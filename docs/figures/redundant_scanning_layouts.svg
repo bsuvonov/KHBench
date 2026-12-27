@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="436" viewBox="0 0 900 436" role="img" aria-labelledby="title desc">
+  <title id="title">Five initial PTE layouts for the same sequential scan</title>
+  <desc id="desc">Seed 42. The first 16-page groups have a single hole at 8, a random hole at 15, four holes at 8 through 11, or four separated holes at 2, 11, 13 and 15. The first mixed quartet contains a dispersed group, a contiguous group, one random hole and an empty group.</desc>
+  <rect width="900" height="436" fill="white"/>
+  <defs>
+    <g id="grid" stroke="#416278" stroke-width="1" fill="none">
+      <path d="M0 0H512V32H0Z M32 0V32 M64 0V32 M96 0V32 M128 0V32 M160 0V32 M192 0V32 M224 0V32 M256 0V32 M288 0V32 M320 0V32 M352 0V32 M384 0V32 M416 0V32 M448 0V32 M480 0V32"/>
+    </g>
+    <rect id="filled" width="512" height="32" fill="#a4d2e8"/>
+    <g id="hole">
+      <rect width="32" height="32" fill="#ffdda9"/>
+      <path d="M9 16h14" stroke="#8b430d" stroke-width="2.5"/>
+    </g>
+    <g id="single"><use xlink:href="#filled"/><use xlink:href="#hole" x="256"/><use xlink:href="#grid"/></g>
+    <g id="random"><use xlink:href="#filled"/><use xlink:href="#hole" x="480"/><use xlink:href="#grid"/></g>
+    <g id="adjacent">
+      <use xlink:href="#filled"/>
+      <use xlink:href="#hole" x="256"/><use xlink:href="#hole" x="288"/>
+      <use xlink:href="#hole" x="320"/><use xlink:href="#hole" x="352"/>
+      <use xlink:href="#grid"/>
+    </g>
+    <g id="separated">
+      <use xlink:href="#filled"/>
+      <use xlink:href="#hole" x="64"/><use xlink:href="#hole" x="352"/>
+      <use xlink:href="#hole" x="416"/><use xlink:href="#hole" x="480"/>
+      <use xlink:href="#grid"/>
+    </g>
+    <g id="empty"><rect width="512" height="32" fill="#ffdda9"/><use xlink:href="#grid"/></g>
+  </defs>
+  <g font-family="DejaVu Sans,sans-serif" fill="#213c51" font-size="14">
+    <text x="18" y="25" font-size="17" font-weight="bold">Initial PTEs in the first 16 pages</text>
+    <rect x="465" y="12" width="16" height="14" fill="#a4d2e8" stroke="#416278"/>
+    <text x="490" y="25">Present</text>
+    <rect x="585" y="12" width="16" height="14" fill="#ffdda9" stroke="#a64f11"/>
+    <text x="610" y="25">Missing</text>
+    <g text-anchor="middle" transform="translate(193 62)">
+      <text x="16">0</text><text x="48">1</text><text x="80">2</text><text x="112">3</text>
+      <text x="144">4</text><text x="176">5</text><text x="208">6</text><text x="240">7</text>
+      <text x="272">8</text><text x="304">9</text><text x="336">10</text><text x="368">11</text>
+      <text x="400">12</text><text x="432">13</text><text x="464">14</text><text x="496">15</text>
+    </g>
+    <text x="18" y="62" font-weight="bold">Layout</text>
+    <text x="798" y="62" text-anchor="middle" font-weight="bold">Aligned cover</text>
+    <text x="18" y="96">Fixed single hole</text><use xlink:href="#single" x="193" y="75"/>
+    <text x="18" y="142">Random single hole</text><use xlink:href="#random" x="193" y="121"/>
+    <text x="18" y="188">Contiguous holes</text><use xlink:href="#adjacent" x="193" y="167"/>
+    <text x="18" y="234">Dispersed holes</text><use xlink:href="#separated" x="193" y="213"/>
+    <g text-anchor="middle">
+      <text x="798" y="96">1 page</text><text x="798" y="142">1 page</text>
+      <text x="798" y="188">4 pages</text><text x="798" y="234">16 pages</text>
+    </g>
+    <path d="M18 266H882" stroke="#b9cad3"/>
+    <text x="18" y="294" font-size="17" font-weight="bold">Variable occupancy</text>
+    <text x="224" y="294">First four groups in file order, seed 42</text>
+    <g text-anchor="middle">
+      <text x="118" y="327">Dispersed</text><text x="339" y="327">Contiguous</text>
+      <text x="560" y="327">One random hole</text><text x="781" y="327">16 missing PTEs</text>
+    </g>
+    <use xlink:href="#separated" transform="translate(18 340) scale(.39 .8)"/>
+    <use xlink:href="#adjacent" transform="translate(239 340) scale(.39 .8)"/>
+    <use xlink:href="#single" transform="translate(460 340) scale(.39 .8)"/>
+    <use xlink:href="#empty" transform="translate(681 340) scale(.39 .8)"/>
+    <path d="M18 387H865" stroke="#213c51" stroke-width="1.6"/>
+    <path d="M880 387l-16-6v12z" fill="#213c51"/>
+    <text x="450" y="417" text-anchor="middle">Both readers visit all 64 pages in order. All pages start in the file cache.</text>
+  </g>
+</svg>

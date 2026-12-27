@@ -1,0 +1,14 @@
+measurement: mapping_cost
+platform: {userspace_bits: 64}
+mapping: {advice: random}
+resources:
+  memory_budget: {source: auto, fraction_of_ram: 0.05, min: 16MiB, max: 128MiB}
+workloads:
+  sparse: {generator: mmap_workload, file_size_fraction: 1.0, sparse_pattern: irregular,
+           sparse_window_pages: 16, stride_pages: 64,
+           access_order: shuffled, seed: 42}
+scales:
+  small: {resources: {memory_budget: {min: 128MiB, max: 128MiB}}}
+  medium: {resources: {memory_budget: {min: 256MiB, max: 256MiB}}}
+  large: {resources: {memory_budget: {min: 512MiB, max: 512MiB}}}
+passes_by_scale: {small: 1002, medium: 1570, large: 2392}

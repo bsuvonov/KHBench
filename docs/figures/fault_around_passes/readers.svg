@@ -1,0 +1,449 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="973" viewBox="0 0 1000 973" role="img" aria-labelledby="title desc">
+<title id="title">Four workers, two layouts, the same work</title><desc id="desc">Each row of symbols belongs to one worker. Dense and sparse roles repeat for 32 regions. The totals are per layout.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" markerWidth="6" markerHeight="6" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#476477"/></marker></defs>
+<g font-family="DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1000" height="973" fill="white"/>
+<text x="22" y="31" font-size="21" text-anchor="start" fill="#233f53" font-weight="bold">Four workers, two layouts, the same work</text>
+<text x="978" y="30" font-size="14" text-anchor="end" fill="#156786" font-weight="bold">SMALL   /   ONE PASS</text>
+<text x="22" y="58" font-size="15" text-anchor="start" fill="#476477">First run regions 0–31 with a shared table per region. Repeat with four independent tables per region.</text>
+<rect x="22" y="78" width="32" height="23" fill="#156786"/>
+<text x="38" y="95" font-size="15" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<text x="65" y="95" font-size="15" text-anchor="start" fill="#233f53">Dense     Read all 128 pages of the slice in ascending order.</text>
+<rect x="22" y="110" width="32" height="23" fill="#ffcc55"/>
+<text x="38" y="127" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">S</text>
+<text x="65" y="127" font-size="15" text-anchor="start" fill="#233f53">Sparse    Read only the first page of the slice.</text>
+<text x="22" y="157" font-size="15" text-anchor="start" fill="#476477">Each column is one region. A vertical line marks a start barrier. Numbers give planned delays in µs.</text>
+<text x="352" y="188" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">Region 0</text>
+<text x="468" y="188" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">Region 1</text>
+<text x="584" y="188" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">Region 2</text>
+<text x="700" y="188" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">Region 3</text>
+<text x="906" y="188" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">Region 31</text>
+<g data-testcases="pte_lock_contention/mixed_readers">
+<path d="M22 200L978 200" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="224" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">mixed_readers</text>
+<text x="978" y="224" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">Per layout    12,320 pages</text>
+<text x="22" y="262" font-size="15" text-anchor="start" fill="#233f53">Start together each region.</text>
+<text x="22" y="285" font-size="15" text-anchor="start" fill="#233f53">Full 128-page slices.</text>
+<path d="M309 235L309 317" stroke="#233f53" stroke-width="3"/>
+<text x="281" y="251" font-size="13" text-anchor="middle" fill="#476477" font-weight="bold">T0</text>
+<rect x="316" y="237" width="72" height="18" fill="#156786"/>
+<text x="352" y="251" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M392 246L417 246" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="281" y="271" font-size="13" text-anchor="middle" fill="#476477" font-weight="bold">T1</text>
+<rect x="316" y="257" width="72" height="18" fill="#156786"/>
+<text x="352" y="271" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M392 266L417 266" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="281" y="291" font-size="13" text-anchor="middle" fill="#476477" font-weight="bold">T2</text>
+<rect x="316" y="277" width="72" height="18" fill="#156786"/>
+<text x="352" y="291" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M392 286L417 286" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="281" y="311" font-size="13" text-anchor="middle" fill="#476477" font-weight="bold">T3</text>
+<rect x="316" y="297" width="72" height="18" fill="#ffcc55"/>
+<text x="352" y="311" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S</text>
+<path d="M392 306L417 306" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M425 235L425 317" stroke="#233f53" stroke-width="3"/>
+<rect x="432" y="237" width="72" height="18" fill="#156786"/>
+<text x="468" y="251" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M508 246L533 246" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="432" y="257" width="72" height="18" fill="#156786"/>
+<text x="468" y="271" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M508 266L533 266" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="432" y="277" width="72" height="18" fill="#156786"/>
+<text x="468" y="291" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M508 286L533 286" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="432" y="297" width="72" height="18" fill="#ffcc55"/>
+<text x="468" y="311" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S</text>
+<path d="M508 306L533 306" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M541 235L541 317" stroke="#233f53" stroke-width="3"/>
+<rect x="548" y="237" width="72" height="18" fill="#156786"/>
+<text x="584" y="251" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M624 246L649 246" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="548" y="257" width="72" height="18" fill="#156786"/>
+<text x="584" y="271" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M624 266L649 266" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="548" y="277" width="72" height="18" fill="#156786"/>
+<text x="584" y="291" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M624 286L649 286" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="548" y="297" width="72" height="18" fill="#ffcc55"/>
+<text x="584" y="311" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S</text>
+<path d="M624 306L649 306" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M657 235L657 317" stroke="#233f53" stroke-width="3"/>
+<rect x="664" y="237" width="72" height="18" fill="#156786"/>
+<text x="700" y="251" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<text x="803" y="251" font-size="14" text-anchor="middle" fill="#476477">•••</text>
+<rect x="664" y="257" width="72" height="18" fill="#156786"/>
+<text x="700" y="271" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<text x="803" y="271" font-size="14" text-anchor="middle" fill="#476477">•••</text>
+<rect x="664" y="277" width="72" height="18" fill="#156786"/>
+<text x="700" y="291" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<text x="803" y="291" font-size="14" text-anchor="middle" fill="#476477">•••</text>
+<rect x="664" y="297" width="72" height="18" fill="#ffcc55"/>
+<text x="700" y="311" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S</text>
+<text x="803" y="311" font-size="14" text-anchor="middle" fill="#476477">•••</text>
+<path d="M863 235L863 317" stroke="#233f53" stroke-width="3"/>
+<rect x="870" y="237" width="72" height="18" fill="#156786"/>
+<text x="906" y="251" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<rect x="870" y="257" width="72" height="18" fill="#156786"/>
+<text x="906" y="271" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<rect x="870" y="277" width="72" height="18" fill="#156786"/>
+<text x="906" y="291" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<rect x="870" y="297" width="72" height="18" fill="#ffcc55"/>
+<text x="906" y="311" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S</text>
+</g>
+<g data-testcases="pte_lock_contention/dense_readers">
+<path d="M22 328L978 328" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="352" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">dense_readers</text>
+<text x="978" y="352" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">Per layout    16,384 pages</text>
+<text x="22" y="390" font-size="15" text-anchor="start" fill="#233f53">Four full scans.</text>
+<text x="22" y="413" font-size="15" text-anchor="start" fill="#233f53">Start together each region.</text>
+<path d="M309 363L309 445" stroke="#233f53" stroke-width="3"/>
+<text x="281" y="379" font-size="13" text-anchor="middle" fill="#476477" font-weight="bold">T0</text>
+<rect x="316" y="365" width="72" height="18" fill="#156786"/>
+<text x="352" y="379" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M392 374L417 374" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="281" y="399" font-size="13" text-anchor="middle" fill="#476477" font-weight="bold">T1</text>
+<rect x="316" y="385" width="72" height="18" fill="#156786"/>
+<text x="352" y="399" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M392 394L417 394" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="281" y="419" font-size="13" text-anchor="middle" fill="#476477" font-weight="bold">T2</text>
+<rect x="316" y="405" width="72" height="18" fill="#156786"/>
+<text x="352" y="419" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M392 414L417 414" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="281" y="439" font-size="13" text-anchor="middle" fill="#476477" font-weight="bold">T3</text>
+<rect x="316" y="425" width="72" height="18" fill="#156786"/>
+<text x="352" y="439" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M392 434L417 434" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M425 363L425 445" stroke="#233f53" stroke-width="3"/>
+<rect x="432" y="365" width="72" height="18" fill="#156786"/>
+<text x="468" y="379" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M508 374L533 374" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="432" y="385" width="72" height="18" fill="#156786"/>
+<text x="468" y="399" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M508 394L533 394" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="432" y="405" width="72" height="18" fill="#156786"/>
+<text x="468" y="419" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M508 414L533 414" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="432" y="425" width="72" height="18" fill="#156786"/>
+<text x="468" y="439" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M508 434L533 434" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M541 363L541 445" stroke="#233f53" stroke-width="3"/>
+<rect x="548" y="365" width="72" height="18" fill="#156786"/>
+<text x="584" y="379" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M624 374L649 374" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="548" y="385" width="72" height="18" fill="#156786"/>
+<text x="584" y="399" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M624 394L649 394" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="548" y="405" width="72" height="18" fill="#156786"/>
+<text x="584" y="419" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M624 414L649 414" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="548" y="425" width="72" height="18" fill="#156786"/>
+<text x="584" y="439" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M624 434L649 434" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M657 363L657 445" stroke="#233f53" stroke-width="3"/>
+<rect x="664" y="365" width="72" height="18" fill="#156786"/>
+<text x="700" y="379" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<text x="803" y="379" font-size="14" text-anchor="middle" fill="#476477">•••</text>
+<rect x="664" y="385" width="72" height="18" fill="#156786"/>
+<text x="700" y="399" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<text x="803" y="399" font-size="14" text-anchor="middle" fill="#476477">•••</text>
+<rect x="664" y="405" width="72" height="18" fill="#156786"/>
+<text x="700" y="419" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<text x="803" y="419" font-size="14" text-anchor="middle" fill="#476477">•••</text>
+<rect x="664" y="425" width="72" height="18" fill="#156786"/>
+<text x="700" y="439" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<text x="803" y="439" font-size="14" text-anchor="middle" fill="#476477">•••</text>
+<path d="M863 363L863 445" stroke="#233f53" stroke-width="3"/>
+<rect x="870" y="365" width="72" height="18" fill="#156786"/>
+<text x="906" y="379" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<rect x="870" y="385" width="72" height="18" fill="#156786"/>
+<text x="906" y="399" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<rect x="870" y="405" width="72" height="18" fill="#156786"/>
+<text x="906" y="419" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<rect x="870" y="425" width="72" height="18" fill="#156786"/>
+<text x="906" y="439" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+</g>
+<g data-testcases="pte_lock_contention/restricted_sparse">
+<path d="M22 456L978 456" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="480" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">restricted_sparse</text>
+<text x="978" y="480" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">Per layout    12,320 pages</text>
+<text x="22" y="518" font-size="15" text-anchor="start" fill="#233f53">One-page VMAs limit the</text>
+<text x="22" y="541" font-size="15" text-anchor="start" fill="#233f53">sparse mappings (S*).</text>
+<path d="M309 491L309 573" stroke="#233f53" stroke-width="3"/>
+<text x="281" y="507" font-size="13" text-anchor="middle" fill="#476477" font-weight="bold">T0</text>
+<rect x="316" y="493" width="72" height="18" fill="#156786"/>
+<text x="352" y="507" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M392 502L417 502" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="281" y="527" font-size="13" text-anchor="middle" fill="#476477" font-weight="bold">T1</text>
+<rect x="316" y="513" width="72" height="18" fill="#156786"/>
+<text x="352" y="527" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M392 522L417 522" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="281" y="547" font-size="13" text-anchor="middle" fill="#476477" font-weight="bold">T2</text>
+<rect x="316" y="533" width="72" height="18" fill="#156786"/>
+<text x="352" y="547" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M392 542L417 542" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="281" y="567" font-size="13" text-anchor="middle" fill="#476477" font-weight="bold">T3</text>
+<rect x="316" y="553" width="72" height="18" fill="#ffcc55"/>
+<text x="352" y="567" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S*</text>
+<path d="M392 562L417 562" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M425 491L425 573" stroke="#233f53" stroke-width="3"/>
+<rect x="432" y="493" width="72" height="18" fill="#156786"/>
+<text x="468" y="507" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M508 502L533 502" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="432" y="513" width="72" height="18" fill="#156786"/>
+<text x="468" y="527" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M508 522L533 522" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="432" y="533" width="72" height="18" fill="#156786"/>
+<text x="468" y="547" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M508 542L533 542" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="432" y="553" width="72" height="18" fill="#ffcc55"/>
+<text x="468" y="567" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S*</text>
+<path d="M508 562L533 562" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M541 491L541 573" stroke="#233f53" stroke-width="3"/>
+<rect x="548" y="493" width="72" height="18" fill="#156786"/>
+<text x="584" y="507" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M624 502L649 502" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="548" y="513" width="72" height="18" fill="#156786"/>
+<text x="584" y="527" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M624 522L649 522" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="548" y="533" width="72" height="18" fill="#156786"/>
+<text x="584" y="547" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M624 542L649 542" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="548" y="553" width="72" height="18" fill="#ffcc55"/>
+<text x="584" y="567" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S*</text>
+<path d="M624 562L649 562" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M657 491L657 573" stroke="#233f53" stroke-width="3"/>
+<rect x="664" y="493" width="72" height="18" fill="#156786"/>
+<text x="700" y="507" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<text x="803" y="507" font-size="14" text-anchor="middle" fill="#476477">•••</text>
+<rect x="664" y="513" width="72" height="18" fill="#156786"/>
+<text x="700" y="527" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<text x="803" y="527" font-size="14" text-anchor="middle" fill="#476477">•••</text>
+<rect x="664" y="533" width="72" height="18" fill="#156786"/>
+<text x="700" y="547" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<text x="803" y="547" font-size="14" text-anchor="middle" fill="#476477">•••</text>
+<rect x="664" y="553" width="72" height="18" fill="#ffcc55"/>
+<text x="700" y="567" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S*</text>
+<text x="803" y="567" font-size="14" text-anchor="middle" fill="#476477">•••</text>
+<path d="M863 491L863 573" stroke="#233f53" stroke-width="3"/>
+<rect x="870" y="493" width="72" height="18" fill="#156786"/>
+<text x="906" y="507" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<rect x="870" y="513" width="72" height="18" fill="#156786"/>
+<text x="906" y="527" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<rect x="870" y="533" width="72" height="18" fill="#156786"/>
+<text x="906" y="547" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<rect x="870" y="553" width="72" height="18" fill="#ffcc55"/>
+<text x="906" y="567" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S*</text>
+</g>
+<g data-testcases="pte_lock_contention/asymmetric_readers">
+<path d="M22 584L978 584" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="608" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">asymmetric_readers</text>
+<text x="978" y="608" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">Per layout    4,192 pages</text>
+<text x="22" y="646" font-size="15" text-anchor="start" fill="#233f53">Three sparse readers.</text>
+<text x="22" y="669" font-size="15" text-anchor="start" fill="#233f53">Full 128-page slices.</text>
+<path d="M309 619L309 701" stroke="#233f53" stroke-width="3"/>
+<text x="281" y="635" font-size="13" text-anchor="middle" fill="#476477" font-weight="bold">T0</text>
+<rect x="316" y="621" width="72" height="18" fill="#156786"/>
+<text x="352" y="635" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M392 630L417 630" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="281" y="655" font-size="13" text-anchor="middle" fill="#476477" font-weight="bold">T1</text>
+<rect x="316" y="641" width="72" height="18" fill="#ffcc55"/>
+<text x="352" y="655" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S</text>
+<path d="M392 650L417 650" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="281" y="675" font-size="13" text-anchor="middle" fill="#476477" font-weight="bold">T2</text>
+<rect x="316" y="661" width="72" height="18" fill="#ffcc55"/>
+<text x="352" y="675" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S</text>
+<path d="M392 670L417 670" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="281" y="695" font-size="13" text-anchor="middle" fill="#476477" font-weight="bold">T3</text>
+<rect x="316" y="681" width="72" height="18" fill="#ffcc55"/>
+<text x="352" y="695" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S</text>
+<path d="M392 690L417 690" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M425 619L425 701" stroke="#233f53" stroke-width="3"/>
+<rect x="432" y="621" width="72" height="18" fill="#156786"/>
+<text x="468" y="635" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M508 630L533 630" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="432" y="641" width="72" height="18" fill="#ffcc55"/>
+<text x="468" y="655" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S</text>
+<path d="M508 650L533 650" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="432" y="661" width="72" height="18" fill="#ffcc55"/>
+<text x="468" y="675" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S</text>
+<path d="M508 670L533 670" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="432" y="681" width="72" height="18" fill="#ffcc55"/>
+<text x="468" y="695" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S</text>
+<path d="M508 690L533 690" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M541 619L541 701" stroke="#233f53" stroke-width="3"/>
+<rect x="548" y="621" width="72" height="18" fill="#156786"/>
+<text x="584" y="635" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M624 630L649 630" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="548" y="641" width="72" height="18" fill="#ffcc55"/>
+<text x="584" y="655" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S</text>
+<path d="M624 650L649 650" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="548" y="661" width="72" height="18" fill="#ffcc55"/>
+<text x="584" y="675" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S</text>
+<path d="M624 670L649 670" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="548" y="681" width="72" height="18" fill="#ffcc55"/>
+<text x="584" y="695" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S</text>
+<path d="M624 690L649 690" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M657 619L657 701" stroke="#233f53" stroke-width="3"/>
+<rect x="664" y="621" width="72" height="18" fill="#156786"/>
+<text x="700" y="635" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<text x="803" y="635" font-size="14" text-anchor="middle" fill="#476477">•••</text>
+<rect x="664" y="641" width="72" height="18" fill="#ffcc55"/>
+<text x="700" y="655" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S</text>
+<text x="803" y="655" font-size="14" text-anchor="middle" fill="#476477">•••</text>
+<rect x="664" y="661" width="72" height="18" fill="#ffcc55"/>
+<text x="700" y="675" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S</text>
+<text x="803" y="675" font-size="14" text-anchor="middle" fill="#476477">•••</text>
+<rect x="664" y="681" width="72" height="18" fill="#ffcc55"/>
+<text x="700" y="695" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S</text>
+<text x="803" y="695" font-size="14" text-anchor="middle" fill="#476477">•••</text>
+<path d="M863 619L863 701" stroke="#233f53" stroke-width="3"/>
+<rect x="870" y="621" width="72" height="18" fill="#156786"/>
+<text x="906" y="635" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<rect x="870" y="641" width="72" height="18" fill="#ffcc55"/>
+<text x="906" y="655" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S</text>
+<rect x="870" y="661" width="72" height="18" fill="#ffcc55"/>
+<text x="906" y="675" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S</text>
+<rect x="870" y="681" width="72" height="18" fill="#ffcc55"/>
+<text x="906" y="695" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S</text>
+</g>
+<g data-testcases="pte_lock_contention/staggered_readers">
+<path d="M22 712L978 712" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="736" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">staggered_readers</text>
+<text x="978" y="736" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">Per layout    12,320 pages</text>
+<text x="22" y="774" font-size="15" text-anchor="start" fill="#233f53">Wait after each barrier.</text>
+<text x="22" y="797" font-size="15" text-anchor="start" fill="#233f53">Rotate the four start slots.</text>
+<path d="M309 747L309 829" stroke="#233f53" stroke-width="3"/>
+<text x="281" y="763" font-size="13" text-anchor="middle" fill="#476477" font-weight="bold">T0</text>
+<rect x="316" y="749" width="72" height="18" fill="#156786"/>
+<text x="352" y="763" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D  +3</text>
+<path d="M392 758L417 758" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="281" y="783" font-size="13" text-anchor="middle" fill="#476477" font-weight="bold">T1</text>
+<rect x="316" y="769" width="72" height="18" fill="#156786"/>
+<text x="352" y="783" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D  +0</text>
+<path d="M392 778L417 778" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="281" y="803" font-size="13" text-anchor="middle" fill="#476477" font-weight="bold">T2</text>
+<rect x="316" y="789" width="72" height="18" fill="#156786"/>
+<text x="352" y="803" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D  +2</text>
+<path d="M392 798L417 798" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="281" y="823" font-size="13" text-anchor="middle" fill="#476477" font-weight="bold">T3</text>
+<rect x="316" y="809" width="72" height="18" fill="#ffcc55"/>
+<text x="352" y="823" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S  +1</text>
+<path d="M392 818L417 818" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M425 747L425 829" stroke="#233f53" stroke-width="3"/>
+<rect x="432" y="749" width="72" height="18" fill="#156786"/>
+<text x="468" y="763" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D  +2</text>
+<path d="M508 758L533 758" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="432" y="769" width="72" height="18" fill="#156786"/>
+<text x="468" y="783" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D  +3</text>
+<path d="M508 778L533 778" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="432" y="789" width="72" height="18" fill="#156786"/>
+<text x="468" y="803" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D  +1</text>
+<path d="M508 798L533 798" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="432" y="809" width="72" height="18" fill="#ffcc55"/>
+<text x="468" y="823" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S  +0</text>
+<path d="M508 818L533 818" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M541 747L541 829" stroke="#233f53" stroke-width="3"/>
+<rect x="548" y="749" width="72" height="18" fill="#156786"/>
+<text x="584" y="763" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D  +0</text>
+<path d="M624 758L649 758" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="548" y="769" width="72" height="18" fill="#156786"/>
+<text x="584" y="783" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D  +1</text>
+<path d="M624 778L649 778" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="548" y="789" width="72" height="18" fill="#156786"/>
+<text x="584" y="803" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D  +3</text>
+<path d="M624 798L649 798" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="548" y="809" width="72" height="18" fill="#ffcc55"/>
+<text x="584" y="823" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S  +2</text>
+<path d="M624 818L649 818" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M657 747L657 829" stroke="#233f53" stroke-width="3"/>
+<rect x="664" y="749" width="72" height="18" fill="#156786"/>
+<text x="700" y="763" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D  +1</text>
+<text x="803" y="763" font-size="14" text-anchor="middle" fill="#476477">•••</text>
+<rect x="664" y="769" width="72" height="18" fill="#156786"/>
+<text x="700" y="783" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D  +2</text>
+<text x="803" y="783" font-size="14" text-anchor="middle" fill="#476477">•••</text>
+<rect x="664" y="789" width="72" height="18" fill="#156786"/>
+<text x="700" y="803" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D  +0</text>
+<text x="803" y="803" font-size="14" text-anchor="middle" fill="#476477">•••</text>
+<rect x="664" y="809" width="72" height="18" fill="#ffcc55"/>
+<text x="700" y="823" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S  +3</text>
+<text x="803" y="823" font-size="14" text-anchor="middle" fill="#476477">•••</text>
+<path d="M863 747L863 829" stroke="#233f53" stroke-width="3"/>
+<rect x="870" y="749" width="72" height="18" fill="#156786"/>
+<text x="906" y="763" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D  +2</text>
+<rect x="870" y="769" width="72" height="18" fill="#156786"/>
+<text x="906" y="783" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D  +0</text>
+<rect x="870" y="789" width="72" height="18" fill="#156786"/>
+<text x="906" y="803" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D  +3</text>
+<rect x="870" y="809" width="72" height="18" fill="#ffcc55"/>
+<text x="906" y="823" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S  +1</text>
+</g>
+<g data-testcases="pte_lock_contention/free_running_readers">
+<path d="M22 840L978 840" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="864" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">free_running_readers</text>
+<text x="978" y="864" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">Per layout    12,320 pages</text>
+<text x="22" y="902" font-size="15" text-anchor="start" fill="#233f53">Start together only once.</text>
+<text x="22" y="925" font-size="15" text-anchor="start" fill="#233f53">Then advance independently.</text>
+<path d="M309 875L309 957" stroke="#233f53" stroke-width="3"/>
+<text x="281" y="891" font-size="13" text-anchor="middle" fill="#476477" font-weight="bold">T0</text>
+<rect x="316" y="877" width="72" height="18" fill="#156786"/>
+<text x="352" y="891" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M392 886L417 886" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="281" y="911" font-size="13" text-anchor="middle" fill="#476477" font-weight="bold">T1</text>
+<rect x="316" y="897" width="72" height="18" fill="#156786"/>
+<text x="352" y="911" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M392 906L417 906" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="281" y="931" font-size="13" text-anchor="middle" fill="#476477" font-weight="bold">T2</text>
+<rect x="316" y="917" width="72" height="18" fill="#156786"/>
+<text x="352" y="931" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M392 926L417 926" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="281" y="951" font-size="13" text-anchor="middle" fill="#476477" font-weight="bold">T3</text>
+<rect x="316" y="937" width="72" height="18" fill="#ffcc55"/>
+<text x="352" y="951" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S</text>
+<path d="M392 946L417 946" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="432" y="877" width="72" height="18" fill="#156786"/>
+<text x="468" y="891" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M508 886L533 886" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="432" y="897" width="72" height="18" fill="#156786"/>
+<text x="468" y="911" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M508 906L533 906" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="432" y="917" width="72" height="18" fill="#156786"/>
+<text x="468" y="931" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M508 926L533 926" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="432" y="937" width="72" height="18" fill="#ffcc55"/>
+<text x="468" y="951" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S</text>
+<path d="M508 946L533 946" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="548" y="877" width="72" height="18" fill="#156786"/>
+<text x="584" y="891" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M624 886L649 886" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="548" y="897" width="72" height="18" fill="#156786"/>
+<text x="584" y="911" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M624 906L649 906" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="548" y="917" width="72" height="18" fill="#156786"/>
+<text x="584" y="931" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<path d="M624 926L649 926" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="548" y="937" width="72" height="18" fill="#ffcc55"/>
+<text x="584" y="951" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S</text>
+<path d="M624 946L649 946" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="664" y="877" width="72" height="18" fill="#156786"/>
+<text x="700" y="891" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<text x="803" y="891" font-size="14" text-anchor="middle" fill="#476477">•••</text>
+<rect x="664" y="897" width="72" height="18" fill="#156786"/>
+<text x="700" y="911" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<text x="803" y="911" font-size="14" text-anchor="middle" fill="#476477">•••</text>
+<rect x="664" y="917" width="72" height="18" fill="#156786"/>
+<text x="700" y="931" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<text x="803" y="931" font-size="14" text-anchor="middle" fill="#476477">•••</text>
+<rect x="664" y="937" width="72" height="18" fill="#ffcc55"/>
+<text x="700" y="951" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S</text>
+<text x="803" y="951" font-size="14" text-anchor="middle" fill="#476477">•••</text>
+<rect x="870" y="877" width="72" height="18" fill="#156786"/>
+<text x="906" y="891" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<rect x="870" y="897" width="72" height="18" fill="#156786"/>
+<text x="906" y="911" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<rect x="870" y="917" width="72" height="18" fill="#156786"/>
+<text x="906" y="931" font-size="14" text-anchor="middle" fill="white" font-weight="bold">D</text>
+<rect x="870" y="937" width="72" height="18" fill="#ffcc55"/>
+<text x="906" y="951" font-size="14" text-anchor="middle" fill="#233f53" font-weight="bold">S</text>
+</g>
+</g></svg>

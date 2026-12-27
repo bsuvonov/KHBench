@@ -1,0 +1,261 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="976" height="851" viewBox="0 0 976 851" role="img" aria-labelledby="title desc">
+  <title id="title">Six dense access patterns</title>
+  <desc id="desc">The forward and backward scans cross the boundary between pages 15 and 16 in opposite directions. The other rows show ordered clusters, shuffled regions, shuffled clusters and variable-length runs.</desc>
+  <rect width="976" height="851" fill="white"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#233f53"/></marker>
+    <path id="boundary" d="M0 -5V32" fill="none" stroke="#233f53" stroke-width="2"/>
+  </defs>
+  <g font-family="DejaVu Sans,sans-serif" fill="#233f53" font-size="14">
+    <text x="20" y="29" font-size="18" font-weight="bold" text-anchor="start">Dense access on a 16-page grid</text>
+    <rect x="698" y="15" width="20" height="14" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <text x="727" y="28" font-size="14" font-weight="normal" text-anchor="start">Read</text>
+    <rect x="815" y="15" width="20" height="14" fill="#cef0f6" stroke="#476477" stroke-width="0.85"/>
+    <text x="845" y="28" font-size="14" font-weight="normal" text-anchor="start">Untouched</text>
+    <path d="M20 47H956" stroke="#bacad2"/>
+    <text x="20" y="99" font-size="16" font-weight="bold" text-anchor="start">Forward</text>
+    <path d="M230 72H912" fill="none" stroke="#233f53" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="571" y="141" text-anchor="middle">First 32 reads of the file sweep, from page 0 to 31</text>
+  </g>
+  <g id="sequential-pages" font-family="DejaVu Sans,sans-serif" fill="#233f53">
+    <text x="20" y="120" font-size="13" font-weight="normal" text-anchor="start">1 page per cell</text>
+    <g transform="translate(219 91)">
+    <rect x="0" y="0" width="704" height="27" fill="#cef0f6" stroke="#476477" stroke-width="0.85"/>
+    <rect x="0" y="0" width="704" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+      <path d="M22 0v27 M44 0v27 M66 0v27 M88 0v27 M110 0v27 M132 0v27 M154 0v27 M176 0v27 M198 0v27 M220 0v27 M242 0v27 M264 0v27 M286 0v27 M308 0v27 M330 0v27 M352 0v27 M374 0v27 M396 0v27 M418 0v27 M440 0v27 M462 0v27 M484 0v27 M506 0v27 M528 0v27 M550 0v27 M572 0v27 M594 0v27 M616 0v27 M638 0v27 M660 0v27 M682 0v27" fill="none" stroke="#476477" stroke-width="0.8"/>
+    </g>
+    <use xlink:href="#boundary" x="571" y="91"/>
+    <text x="230" y="109" font-size="12" font-weight="normal" text-anchor="middle">0</text>
+    <text x="252" y="109" font-size="12" font-weight="normal" text-anchor="middle">1</text>
+    <text x="274" y="109" font-size="12" font-weight="normal" text-anchor="middle">2</text>
+    <text x="296" y="109" font-size="12" font-weight="normal" text-anchor="middle">3</text>
+    <text x="318" y="109" font-size="12" font-weight="normal" text-anchor="middle">4</text>
+    <text x="340" y="109" font-size="12" font-weight="normal" text-anchor="middle">5</text>
+    <text x="362" y="109" font-size="12" font-weight="normal" text-anchor="middle">6</text>
+    <text x="384" y="109" font-size="12" font-weight="normal" text-anchor="middle">7</text>
+    <text x="406" y="109" font-size="12" font-weight="normal" text-anchor="middle">8</text>
+    <text x="428" y="109" font-size="12" font-weight="normal" text-anchor="middle">9</text>
+    <text x="450" y="109" font-size="12" font-weight="normal" text-anchor="middle">10</text>
+    <text x="472" y="109" font-size="12" font-weight="normal" text-anchor="middle">11</text>
+    <text x="494" y="109" font-size="12" font-weight="normal" text-anchor="middle">12</text>
+    <text x="516" y="109" font-size="12" font-weight="normal" text-anchor="middle">13</text>
+    <text x="538" y="109" font-size="12" font-weight="normal" text-anchor="middle">14</text>
+    <text x="560" y="109" font-size="12" font-weight="normal" text-anchor="middle">15</text>
+    <text x="582" y="109" font-size="12" font-weight="normal" text-anchor="middle">16</text>
+    <text x="604" y="109" font-size="12" font-weight="normal" text-anchor="middle">17</text>
+    <text x="626" y="109" font-size="12" font-weight="normal" text-anchor="middle">18</text>
+    <text x="648" y="109" font-size="12" font-weight="normal" text-anchor="middle">19</text>
+    <text x="670" y="109" font-size="12" font-weight="normal" text-anchor="middle">20</text>
+    <text x="692" y="109" font-size="12" font-weight="normal" text-anchor="middle">21</text>
+    <text x="714" y="109" font-size="12" font-weight="normal" text-anchor="middle">22</text>
+    <text x="736" y="109" font-size="12" font-weight="normal" text-anchor="middle">23</text>
+    <text x="758" y="109" font-size="12" font-weight="normal" text-anchor="middle">24</text>
+    <text x="780" y="109" font-size="12" font-weight="normal" text-anchor="middle">25</text>
+    <text x="802" y="109" font-size="12" font-weight="normal" text-anchor="middle">26</text>
+    <text x="824" y="109" font-size="12" font-weight="normal" text-anchor="middle">27</text>
+    <text x="846" y="109" font-size="12" font-weight="normal" text-anchor="middle">28</text>
+    <text x="868" y="109" font-size="12" font-weight="normal" text-anchor="middle">29</text>
+    <text x="890" y="109" font-size="12" font-weight="normal" text-anchor="middle">30</text>
+    <text x="912" y="109" font-size="12" font-weight="normal" text-anchor="middle">31</text>
+    <path d="M20 158H956" stroke="#bacad2"/>
+  </g>
+  <g transform="translate(0 111)" font-family="DejaVu Sans,sans-serif" fill="#233f53" font-size="14">
+    <text x="20" y="99" font-size="16" font-weight="bold" text-anchor="start">Backward</text>
+    <use xlink:href="#sequential-pages"/>
+    <path d="M912 72H230" fill="none" stroke="#233f53" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="571" y="141" font-size="14" font-weight="normal" text-anchor="middle">Last 32 reads of the file sweep, from page 31 down to 0</text>
+    <text x="20" y="210" font-size="16" font-weight="bold" text-anchor="start">Clustered</text>
+    <text x="20" y="231" font-size="13" font-weight="normal" text-anchor="start">16 pages per cell</text>
+    <g transform="translate(219 201)">
+    <rect x="0" y="0" width="352" height="27" fill="#cef0f6" stroke="#476477" stroke-width="0.85"/>
+      <path d="M22 0v27 M44 0v27 M66 0v27 M88 0v27 M110 0v27 M132 0v27 M154 0v27 M176 0v27 M198 0v27 M220 0v27 M242 0v27 M264 0v27 M286 0v27 M308 0v27 M330 0v27" fill="none" stroke="#476477" stroke-width="0.8"/>
+    </g>
+    <rect x="373" y="201" width="22" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="395" y="201" width="22" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="417" y="201" width="22" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="439" y="201" width="22" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <text x="417" y="190" font-size="13" font-weight="normal" text-anchor="middle">112–175</text>
+    <g transform="translate(571 201)">
+    <rect x="0" y="0" width="352" height="27" fill="#cef0f6" stroke="#476477" stroke-width="0.85"/>
+      <path d="M22 0v27 M44 0v27 M66 0v27 M88 0v27 M110 0v27 M132 0v27 M154 0v27 M176 0v27 M198 0v27 M220 0v27 M242 0v27 M264 0v27 M286 0v27 M308 0v27 M330 0v27" fill="none" stroke="#476477" stroke-width="0.8"/>
+    </g>
+    <rect x="747" y="201" width="22" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="769" y="201" width="22" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="791" y="201" width="22" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="813" y="201" width="22" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <text x="791" y="190" font-size="13" font-weight="normal" text-anchor="middle">384–447</text>
+    <use xlink:href="#boundary" x="571" y="201"/>
+    <text x="571" y="253" font-size="14" font-weight="normal" text-anchor="middle">The first run crosses a 64-page boundary at 128. The second starts at 384.</text>
+    <path d="M20 271H956" stroke="#bacad2"/>
+    <text x="20" y="327" font-size="16" font-weight="bold" text-anchor="start">Shuffled</text>
+    <text x="20" y="348" font-size="13" font-weight="normal" text-anchor="start">1 page per cell</text>
+    <g transform="translate(219 317)">
+    <rect x="0" y="0" width="704" height="27" fill="#cef0f6" stroke="#476477" stroke-width="0.85"/>
+    <rect x="0" y="0" width="704" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+      <path d="M11 0v27 M22 0v27 M33 0v27 M44 0v27 M55 0v27 M66 0v27 M77 0v27 M88 0v27 M99 0v27 M110 0v27 M121 0v27 M132 0v27 M143 0v27 M154 0v27 M165 0v27 M176 0v27 M187 0v27 M198 0v27 M209 0v27 M220 0v27 M231 0v27 M242 0v27 M253 0v27 M264 0v27 M275 0v27 M286 0v27 M297 0v27 M308 0v27 M319 0v27 M330 0v27 M341 0v27 M352 0v27 M363 0v27 M374 0v27 M385 0v27 M396 0v27 M407 0v27 M418 0v27 M429 0v27 M440 0v27 M451 0v27 M462 0v27 M473 0v27 M484 0v27 M495 0v27 M506 0v27 M517 0v27 M528 0v27 M539 0v27 M550 0v27 M561 0v27 M572 0v27 M583 0v27 M594 0v27 M605 0v27 M616 0v27 M627 0v27 M638 0v27 M649 0v27 M660 0v27 M671 0v27 M682 0v27 M693 0v27" fill="none" stroke="#476477" stroke-width="0.8"/>
+    </g>
+    <use xlink:href="#boundary" x="395" y="317"/>
+    <use xlink:href="#boundary" x="571" y="317"/>
+    <use xlink:href="#boundary" x="747" y="317"/>
+    <text x="307" y="302" font-size="13" font-weight="normal" text-anchor="middle">0–15</text>
+    <text x="483" y="302" font-size="13" font-weight="normal" text-anchor="middle">16–31</text>
+    <text x="659" y="302" font-size="13" font-weight="normal" text-anchor="middle">32–47</text>
+    <text x="835" y="302" font-size="13" font-weight="normal" text-anchor="middle">48–63</text>
+    <text x="543.5" y="335" font-size="12" font-weight="bold" text-anchor="middle">1</text>
+    <text x="565.5" y="335" font-size="12" font-weight="bold" text-anchor="middle">2</text>
+    <text x="631.5" y="335" font-size="12" font-weight="bold" text-anchor="middle">3</text>
+    <text x="466.5" y="335" font-size="12" font-weight="bold" text-anchor="middle">4</text>
+    <text x="587.5" y="335" font-size="12" font-weight="bold" text-anchor="middle">5</text>
+    <text x="246.5" y="335" font-size="12" font-weight="bold" text-anchor="middle">6</text>
+    <text x="653.5" y="335" font-size="12" font-weight="bold" text-anchor="middle">7</text>
+    <text x="862.5" y="335" font-size="12" font-weight="bold" text-anchor="middle">8</text>
+    <text x="571" y="368" font-size="14" font-weight="normal" text-anchor="middle">First eight reads    29   31   37   22   33   2   39   58</text>
+    <text x="571" y="390" font-size="13" font-weight="normal" text-anchor="middle">The reader eventually covers the whole file.</text>
+    <path d="M20 405H956" stroke="#bacad2"/>
+    <text x="20" y="470" font-size="16" font-weight="bold" text-anchor="start">Shuffled clusters</text>
+    <text x="20" y="491" font-size="13" font-weight="normal" text-anchor="start">1 page per cell</text>
+    <g transform="translate(219 451)">
+    <rect x="0" y="0" width="703.999968" height="27" fill="#cef0f6" stroke="#476477" stroke-width="0.85"/>
+      <path d="M7.333333 0v27 M14.666666 0v27 M21.999999 0v27 M29.333332 0v27 M36.666664999999995 0v27 M43.999998 0v27 M51.333331 0v27 M58.666664 0v27 M65.999997 0v27 M73.33332999999999 0v27 M80.666663 0v27 M87.999996 0v27 M95.33332899999999 0v27 M102.666662 0v27 M109.999995 0v27 M117.333328 0v27 M124.66666099999999 0v27 M131.999994 0v27 M139.333327 0v27 M146.66665999999998 0v27 M153.999993 0v27 M161.333326 0v27 M168.66665899999998 0v27 M175.999992 0v27 M183.333325 0v27 M190.66665799999998 0v27 M197.999991 0v27 M205.333324 0v27 M212.666657 0v27 M219.99999 0v27 M227.33332299999998 0v27 M234.666656 0v27 M241.999989 0v27 M249.33332199999998 0v27 M256.666655 0v27 M263.999988 0v27 M271.333321 0v27 M278.666654 0v27 M285.999987 0v27 M293.33331999999996 0v27 M300.666653 0v27 M307.999986 0v27 M315.33331899999996 0v27 M322.666652 0v27 M329.999985 0v27 M337.33331799999996 0v27 M344.666651 0v27 M351.999984 0v27 M359.33331699999997 0v27 M366.66665 0v27 M373.999983 0v27 M381.33331599999997 0v27 M388.666649 0v27 M395.999982 0v27 M403.33331499999997 0v27 M410.666648 0v27 M417.999981 0v27 M425.333314 0v27 M432.66664699999995 0v27 M439.99998 0v27 M447.333313 0v27 M454.66664599999996 0v27 M461.999979 0v27 M469.333312 0v27 M476.66664499999996 0v27 M483.999978 0v27 M491.333311 0v27 M498.66664399999996 0v27 M505.999977 0v27 M513.33331 0v27 M520.666643 0v27 M527.999976 0v27 M535.333309 0v27 M542.666642 0v27 M549.999975 0v27 M557.333308 0v27 M564.666641 0v27 M571.999974 0v27 M579.333307 0v27 M586.6666399999999 0v27 M593.999973 0v27 M601.333306 0v27 M608.6666389999999 0v27 M615.999972 0v27 M623.333305 0v27 M630.6666379999999 0v27 M637.999971 0v27 M645.333304 0v27 M652.6666369999999 0v27 M659.99997 0v27 M667.333303 0v27 M674.6666359999999 0v27 M681.999969 0v27 M689.333302 0v27 M696.6666349999999 0v27" fill="none" stroke="#476477" stroke-width="0.8"/>
+    </g>
+    <rect x="336.333328" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="343.666661" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="350.999994" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="358.333327" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="365.66666" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="372.999993" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="380.333326" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="387.666659" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="394.999992" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="402.333325" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="409.666658" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="416.999991" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="424.333324" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="431.666657" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="438.99999" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="446.33332299999995" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="453.666656" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="460.999989" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="468.33332199999995" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="475.666655" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="482.999988" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="490.333321" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="497.666654" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="504.999987" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="512.33332" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="519.666653" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="526.999986" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="534.333319" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="541.666652" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="548.9999849999999" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="556.333318" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="563.666651" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="570.999984" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="578.333317" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="585.66665" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="592.9999829999999" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="600.333316" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="607.666649" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="614.999982" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="622.333315" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="629.666648" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="636.9999809999999" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="644.333314" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="651.666647" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="658.99998" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="666.333313" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="673.6666459999999" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="680.9999789999999" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="688.333312" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="695.666645" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="702.999978" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="710.333311" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="717.6666439999999" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="724.999977" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="732.33331" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="739.666643" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="746.999976" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="754.333309" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="761.666642" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="768.999975" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="776.333308" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="783.666641" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="790.999974" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="798.333307" y="451" width="7.333333" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <use xlink:href="#boundary" x="336.3333333333333" y="451"/>
+    <use xlink:href="#boundary" x="453.66666666666663" y="451"/>
+    <use xlink:href="#boundary" x="571.0" y="451"/>
+    <use xlink:href="#boundary" x="688.3333333333333" y="451"/>
+    <use xlink:href="#boundary" x="805.6666666666666" y="451"/>
+    <text x="277.6666666666667" y="438" font-size="13" font-weight="normal" text-anchor="middle">96–111</text>
+    <text x="395.0" y="438" font-size="13" font-weight="normal" text-anchor="middle">112–127</text>
+    <text x="512.3333333333333" y="438" font-size="13" font-weight="normal" text-anchor="middle">128–143</text>
+    <text x="629.6666666666667" y="438" font-size="13" font-weight="normal" text-anchor="middle">144–159</text>
+    <text x="747.0" y="438" font-size="13" font-weight="normal" text-anchor="middle">160–175</text>
+    <text x="864.3333333333334" y="438" font-size="13" font-weight="normal" text-anchor="middle">176–191</text>
+    <text x="552.6666666666666" y="469" font-size="10" font-weight="bold" text-anchor="middle">1</text>
+    <text x="567.3333333333333" y="469" font-size="10" font-weight="bold" text-anchor="middle">2</text>
+    <text x="611.3333333333333" y="469" font-size="10" font-weight="bold" text-anchor="middle">3</text>
+    <text x="501.3333333333333" y="469" font-size="10" font-weight="bold" text-anchor="middle">4</text>
+    <text x="582.0" y="469" font-size="10" font-weight="bold" text-anchor="middle">5</text>
+    <text x="354.66666666666663" y="469" font-size="10" font-weight="bold" text-anchor="middle">6</text>
+    <text x="626.0" y="469" font-size="10" font-weight="bold" text-anchor="middle">7</text>
+    <text x="765.3333333333333" y="469" font-size="10" font-weight="bold" text-anchor="middle">8</text>
+    <text x="571" y="504" font-size="14" font-weight="normal" text-anchor="middle">First eight reads    141   143   149   134   145   114   151   170</text>
+    <text x="571" y="525" font-size="13" font-weight="normal" text-anchor="middle">After all 64 visits to pages 112–175, the reader jumps to the cluster at 384–447.</text>
+    <path d="M20 542H956" stroke="#bacad2"/>
+    <text x="20" y="607" font-size="16" font-weight="bold" text-anchor="start">Variable density</text>
+    <text x="20" y="628" font-size="13" font-weight="normal" text-anchor="start">16 pages per cell</text>
+    <g transform="translate(219 556)">
+    <rect x="0" y="0" width="544" height="27" fill="#cef0f6" stroke="#476477" stroke-width="0.85"/>
+      <path d="M17 0v27 M34 0v27 M51 0v27 M68 0v27 M85 0v27 M102 0v27 M119 0v27 M136 0v27 M153 0v27 M170 0v27 M187 0v27 M204 0v27 M221 0v27 M238 0v27 M255 0v27 M272 0v27 M289 0v27 M306 0v27 M323 0v27 M340 0v27 M357 0v27 M374 0v27 M391 0v27 M408 0v27 M425 0v27 M442 0v27 M459 0v27 M476 0v27 M493 0v27 M510 0v27 M527 0v27" fill="none" stroke="#476477" stroke-width="0.8"/>
+    </g>
+    <rect x="270" y="556" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="287" y="556" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="304" y="556" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="321" y="556" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="338" y="556" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="355" y="556" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="372" y="556" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="389" y="556" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="406" y="556" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="423" y="556" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="440" y="556" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="457" y="556" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="474" y="556" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="491" y="556" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="508" y="556" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="525" y="556" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <text x="777" y="575" font-size="14" font-weight="normal" text-anchor="start">256 pages at 48</text>
+    <g transform="translate(219 594)">
+    <rect x="0" y="0" width="544" height="27" fill="#cef0f6" stroke="#476477" stroke-width="0.85"/>
+      <path d="M17 0v27 M34 0v27 M51 0v27 M68 0v27 M85 0v27 M102 0v27 M119 0v27 M136 0v27 M153 0v27 M170 0v27 M187 0v27 M204 0v27 M221 0v27 M238 0v27 M255 0v27 M272 0v27 M289 0v27 M306 0v27 M323 0v27 M340 0v27 M357 0v27 M374 0v27 M391 0v27 M408 0v27 M425 0v27 M442 0v27 M459 0v27 M476 0v27 M493 0v27 M510 0v27 M527 0v27" fill="none" stroke="#476477" stroke-width="0.8"/>
+    </g>
+    <rect x="559" y="594" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="576" y="594" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="593" y="594" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="610" y="594" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="627" y="594" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="644" y="594" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="661" y="594" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="678" y="594" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <text x="777" y="613" font-size="14" font-weight="normal" text-anchor="start">128 pages at 832</text>
+    <g transform="translate(219 632)">
+    <rect x="0" y="0" width="544" height="27" fill="#cef0f6" stroke="#476477" stroke-width="0.85"/>
+      <path d="M17 0v27 M34 0v27 M51 0v27 M68 0v27 M85 0v27 M102 0v27 M119 0v27 M136 0v27 M153 0v27 M170 0v27 M187 0v27 M204 0v27 M221 0v27 M238 0v27 M255 0v27 M272 0v27 M289 0v27 M306 0v27 M323 0v27 M340 0v27 M357 0v27 M374 0v27 M391 0v27 M408 0v27 M425 0v27 M442 0v27 M459 0v27 M476 0v27 M493 0v27 M510 0v27 M527 0v27" fill="none" stroke="#476477" stroke-width="0.8"/>
+    </g>
+    <rect x="372" y="632" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="389" y="632" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="406" y="632" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="423" y="632" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <text x="777" y="651" font-size="14" font-weight="normal" text-anchor="start">64 pages at 1,168</text>
+    <g transform="translate(219 670)">
+    <rect x="0" y="0" width="544" height="27" fill="#cef0f6" stroke="#476477" stroke-width="0.85"/>
+      <path d="M17 0v27 M34 0v27 M51 0v27 M68 0v27 M85 0v27 M102 0v27 M119 0v27 M136 0v27 M153 0v27 M170 0v27 M187 0v27 M204 0v27 M221 0v27 M238 0v27 M255 0v27 M272 0v27 M289 0v27 M306 0v27 M323 0v27 M340 0v27 M357 0v27 M374 0v27 M391 0v27 M408 0v27 M425 0v27 M442 0v27 M459 0v27 M476 0v27 M493 0v27 M510 0v27 M527 0v27" fill="none" stroke="#476477" stroke-width="0.8"/>
+    </g>
+    <rect x="627" y="670" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <rect x="644" y="670" width="17" height="27" fill="#ffcc55" stroke="#476477" stroke-width="0.85"/>
+    <text x="777" y="689" font-size="14" font-weight="normal" text-anchor="start">32 pages at 1,920</text>
+    <text x="20" y="728" font-size="13" text-anchor="start">Forward and backward cells show page numbers. Shuffled cells show the first eight visit ranks for seed 42.</text>
+  </g>
+</svg>

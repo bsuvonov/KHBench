@@ -1,0 +1,288 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="875" viewBox="0 0 1000 875" role="img" aria-labelledby="title desc">
+<title id="title">Sparse reads in visit order</title><desc id="desc">The first four and last groups show absolute file pages. A detail shows the first 24 four-page clusters. Their start offsets rise, fall and repeat.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" markerWidth="6" markerHeight="6" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#476477"/></marker></defs>
+<g font-family="DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1000" height="875" fill="white"/>
+<text x="22" y="31" font-size="21" text-anchor="start" fill="#233f53" font-weight="bold">Sparse reads in visit order</text>
+<text x="978" y="30" font-size="14" text-anchor="end" fill="#156786" font-weight="bold">SMALL   /   ONE PASS</text>
+<text x="22" y="58" font-size="15" text-anchor="start" fill="#476477">Each strip spans 16 pages. Read the marked pages from left to right, then jump to the next group.</text>
+<rect x="22" y="74" width="17" height="13" fill="#ffcc55"/>
+<text x="46" y="86" font-size="14" text-anchor="start" fill="#233f53">Read</text>
+<rect x="126" y="74" width="17" height="13" fill="#edf2f5"/>
+<text x="150" y="86" font-size="14" text-anchor="start" fill="#233f53">Skipped</text>
+<text x="308" y="86" font-size="15" text-anchor="start" fill="#233f53">Read the marker byte on each selected page.</text>
+<text x="102" y="116" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">First group</text>
+<text x="292" y="116" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">Second</text>
+<text x="482" y="116" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">Third</text>
+<text x="672" y="116" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">Fourth</text>
+<text x="898" y="116" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">Last group</text>
+<g data-testcases="sparse_access/fixed_stride">
+<path d="M22 127L978 127" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="151" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">fixed_stride</text>
+<text x="978" y="151" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">8,192 groups   /   8,192 pages</text>
+<path d="M185 177L209 177" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M375 177L399 177" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M565 177L589 177" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="785" y="183" font-size="16" text-anchor="middle" fill="#476477">•••</text>
+<rect x="22" y="167" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M102 167h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M22 167h160v20h-160ZM32 167v20M42 167v20M52 167v20M62 167v20M72 167v20M82 167v20M92 167v20M102 167v20M112 167v20M122 167v20M132 167v20M142 167v20M152 167v20M162 167v20M172 167v20"/>
+<text x="102" y="212" font-size="15" text-anchor="middle" fill="#233f53">296328</text>
+<rect x="212" y="167" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M292 167h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M212 167h160v20h-160ZM222 167v20M232 167v20M242 167v20M252 167v20M262 167v20M272 167v20M282 167v20M292 167v20M302 167v20M312 167v20M322 167v20M332 167v20M342 167v20M352 167v20M362 167v20"/>
+<text x="292" y="212" font-size="15" text-anchor="middle" fill="#233f53">224520</text>
+<rect x="402" y="167" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M482 167h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M402 167h160v20h-160ZM412 167v20M422 167v20M432 167v20M442 167v20M452 167v20M462 167v20M472 167v20M482 167v20M492 167v20M502 167v20M512 167v20M522 167v20M532 167v20M542 167v20M552 167v20"/>
+<text x="482" y="212" font-size="15" text-anchor="middle" fill="#233f53">318856</text>
+<rect x="592" y="167" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M672 167h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M592 167h160v20h-160ZM602 167v20M612 167v20M622 167v20M632 167v20M642 167v20M652 167v20M662 167v20M672 167v20M682 167v20M692 167v20M702 167v20M712 167v20M722 167v20M732 167v20M742 167v20"/>
+<text x="672" y="212" font-size="15" text-anchor="middle" fill="#233f53">524040</text>
+<rect x="818" y="167" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M898 167h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M818 167h160v20h-160ZM828 167v20M838 167v20M848 167v20M858 167v20M868 167v20M878 167v20M888 167v20M898 167v20M908 167v20M918 167v20M928 167v20M938 167v20M948 167v20M958 167v20M968 167v20"/>
+<text x="898" y="212" font-size="15" text-anchor="middle" fill="#233f53">238920</text>
+</g>
+<g data-testcases="sparse_access/irregular">
+<path d="M22 229L978 229" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="253" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">irregular</text>
+<text x="978" y="253" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">512 groups   /   512 pages</text>
+<path d="M185 279L209 279" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M375 279L399 279" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M565 279L589 279" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="785" y="285" font-size="16" text-anchor="middle" fill="#476477">•••</text>
+<rect x="22" y="269" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M82 269h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M22 269h160v20h-160ZM32 269v20M42 269v20M52 269v20M62 269v20M72 269v20M82 269v20M92 269v20M102 269v20M112 269v20M122 269v20M132 269v20M142 269v20M152 269v20M162 269v20M172 269v20"/>
+<text x="102" y="314" font-size="15" text-anchor="middle" fill="#233f53">17590</text>
+<rect x="212" y="269" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M262 269h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M212 269h160v20h-160ZM222 269v20M232 269v20M242 269v20M252 269v20M262 269v20M272 269v20M282 269v20M292 269v20M302 269v20M312 269v20M322 269v20M332 269v20M342 269v20M352 269v20M362 269v20"/>
+<text x="292" y="314" font-size="15" text-anchor="middle" fill="#233f53">28549</text>
+<rect x="402" y="269" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M532 269h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M402 269h160v20h-160ZM412 269v20M422 269v20M432 269v20M442 269v20M452 269v20M462 269v20M472 269v20M482 269v20M492 269v20M502 269v20M512 269v20M522 269v20M532 269v20M542 269v20M552 269v20"/>
+<text x="482" y="314" font-size="15" text-anchor="middle" fill="#233f53">9389</text>
+<rect x="592" y="269" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M732 269h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M592 269h160v20h-160ZM602 269v20M612 269v20M622 269v20M632 269v20M642 269v20M652 269v20M662 269v20M672 269v20M682 269v20M692 269v20M702 269v20M712 269v20M722 269v20M732 269v20M742 269v20"/>
+<text x="672" y="314" font-size="15" text-anchor="middle" fill="#233f53">29774</text>
+<rect x="818" y="269" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M928 269h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M818 269h160v20h-160ZM828 269v20M838 269v20M848 269v20M858 269v20M868 269v20M878 269v20M888 269v20M898 269v20M908 269v20M918 269v20M928 269v20M938 269v20M948 269v20M958 269v20M968 269v20"/>
+<text x="898" y="314" font-size="15" text-anchor="middle" fill="#233f53">16843</text>
+</g>
+<g data-testcases="sparse_access/clustered">
+<path d="M22 331L978 331" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="355" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">clustered</text>
+<text x="978" y="355" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">512 groups   /   2,048 pages</text>
+<path d="M185 381L209 381" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M375 381L399 381" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M565 381L589 381" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="785" y="387" font-size="16" text-anchor="middle" fill="#476477">•••</text>
+<rect x="22" y="371" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M72 371h10v20h-10ZM82 371h10v20h-10ZM92 371h10v20h-10ZM102 371h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M22 371h160v20h-160ZM32 371v20M42 371v20M52 371v20M62 371v20M72 371v20M82 371v20M92 371v20M102 371v20M112 371v20M122 371v20M132 371v20M142 371v20M152 371v20M162 371v20M172 371v20"/>
+<text x="102" y="416" font-size="15" text-anchor="middle" fill="#233f53">17589–17592</text>
+<rect x="212" y="371" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M272 371h10v20h-10ZM282 371h10v20h-10ZM292 371h10v20h-10ZM302 371h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M212 371h160v20h-160ZM222 371v20M232 371v20M242 371v20M252 371v20M262 371v20M272 371v20M282 371v20M292 371v20M302 371v20M312 371v20M322 371v20M332 371v20M342 371v20M352 371v20M362 371v20"/>
+<text x="292" y="416" font-size="15" text-anchor="middle" fill="#233f53">28550–28553</text>
+<rect x="402" y="371" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M472 371h10v20h-10ZM482 371h10v20h-10ZM492 371h10v20h-10ZM502 371h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M402 371h160v20h-160ZM412 371v20M422 371v20M432 371v20M442 371v20M452 371v20M462 371v20M472 371v20M482 371v20M492 371v20M502 371v20M512 371v20M522 371v20M532 371v20M542 371v20M552 371v20"/>
+<text x="482" y="416" font-size="15" text-anchor="middle" fill="#233f53">9383–9386</text>
+<rect x="592" y="371" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M682 371h10v20h-10ZM692 371h10v20h-10ZM702 371h10v20h-10ZM712 371h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M592 371h160v20h-160ZM602 371v20M612 371v20M622 371v20M632 371v20M642 371v20M652 371v20M662 371v20M672 371v20M682 371v20M692 371v20M702 371v20M712 371v20M722 371v20M732 371v20M742 371v20"/>
+<text x="672" y="416" font-size="15" text-anchor="middle" fill="#233f53">29769–29772</text>
+<rect x="818" y="371" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M898 371h10v20h-10ZM908 371h10v20h-10ZM918 371h10v20h-10ZM928 371h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M818 371h160v20h-160ZM828 371v20M838 371v20M848 371v20M858 371v20M868 371v20M878 371v20M888 371v20M898 371v20M908 371v20M918 371v20M928 371v20M938 371v20M948 371v20M958 371v20M968 371v20"/>
+<text x="898" y="416" font-size="15" text-anchor="middle" fill="#233f53">16840–16843</text>
+<text x="22" y="450" font-size="16" text-anchor="start" fill="#233f53" font-weight="bold">First 24 clusters in visit order</text>
+<text x="978" y="450" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">Seed 42   /   random start 0–12   /   4 pages per cluster</text>
+<text x="22" y="478" font-size="14" text-anchor="start" fill="#476477" font-weight="bold">Visit</text>
+<text x="22" y="540" font-size="14" text-anchor="start" fill="#476477" font-weight="bold">Page</text>
+<text x="22" y="558" font-size="14" text-anchor="start" fill="#476477" font-weight="bold">offset</text>
+<text x="22" y="641" font-size="14" text-anchor="start" fill="#233f53" font-weight="bold">Start</text>
+<text x="94" y="496" font-size="13" text-anchor="end" fill="#476477">0</text>
+<text x="94" y="528" font-size="13" text-anchor="end" fill="#476477">4</text>
+<text x="94" y="560" font-size="13" text-anchor="end" fill="#476477">8</text>
+<text x="94" y="592" font-size="13" text-anchor="end" fill="#476477">12</text>
+<text x="94" y="616" font-size="13" text-anchor="end" fill="#476477">15</text>
+<text x="120" y="478" font-size="14" text-anchor="middle" fill="#476477">1</text>
+<rect x="105" y="487" width="30" height="128" fill="#edf2f5"/>
+<rect x="105" y="527" width="30" height="32" fill="#ffcc55"/>
+<text x="120" y="641" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">5</text>
+<text x="156" y="478" font-size="14" text-anchor="middle" fill="#476477">2</text>
+<rect x="141" y="487" width="30" height="128" fill="#edf2f5"/>
+<rect x="141" y="535" width="30" height="32" fill="#ffcc55"/>
+<text x="156" y="641" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">6</text>
+<text x="192" y="478" font-size="14" text-anchor="middle" fill="#476477">3</text>
+<rect x="177" y="487" width="30" height="128" fill="#edf2f5"/>
+<rect x="177" y="543" width="30" height="32" fill="#ffcc55"/>
+<text x="192" y="641" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">7</text>
+<text x="228" y="478" font-size="14" text-anchor="middle" fill="#476477">4</text>
+<rect x="213" y="487" width="30" height="128" fill="#edf2f5"/>
+<rect x="213" y="559" width="30" height="32" fill="#ffcc55"/>
+<text x="228" y="641" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">9</text>
+<text x="264" y="478" font-size="14" text-anchor="middle" fill="#476477">5</text>
+<rect x="249" y="487" width="30" height="128" fill="#edf2f5"/>
+<rect x="249" y="575" width="30" height="32" fill="#ffcc55"/>
+<text x="264" y="641" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">11</text>
+<text x="300" y="478" font-size="14" text-anchor="middle" fill="#476477">6</text>
+<rect x="285" y="487" width="30" height="128" fill="#edf2f5"/>
+<rect x="285" y="583" width="30" height="32" fill="#ffcc55"/>
+<text x="300" y="641" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">12</text>
+<text x="336" y="478" font-size="14" text-anchor="middle" fill="#476477">7</text>
+<rect x="321" y="487" width="30" height="128" fill="#edf2f5"/>
+<rect x="321" y="567" width="30" height="32" fill="#ffcc55"/>
+<text x="336" y="641" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">10</text>
+<text x="372" y="478" font-size="14" text-anchor="middle" fill="#476477">8</text>
+<rect x="357" y="487" width="30" height="128" fill="#edf2f5"/>
+<rect x="357" y="583" width="30" height="32" fill="#ffcc55"/>
+<text x="372" y="641" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">12</text>
+<text x="408" y="478" font-size="14" text-anchor="middle" fill="#476477">9</text>
+<rect x="393" y="487" width="30" height="128" fill="#edf2f5"/>
+<rect x="393" y="559" width="30" height="32" fill="#ffcc55"/>
+<text x="408" y="641" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">9</text>
+<text x="444" y="478" font-size="14" text-anchor="middle" fill="#476477">10</text>
+<rect x="429" y="487" width="30" height="128" fill="#edf2f5"/>
+<rect x="429" y="527" width="30" height="32" fill="#ffcc55"/>
+<text x="444" y="641" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">5</text>
+<text x="480" y="478" font-size="14" text-anchor="middle" fill="#476477">11</text>
+<rect x="465" y="487" width="30" height="128" fill="#edf2f5"/>
+<rect x="465" y="575" width="30" height="32" fill="#ffcc55"/>
+<text x="480" y="641" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">11</text>
+<text x="516" y="478" font-size="14" text-anchor="middle" fill="#476477">12</text>
+<rect x="501" y="487" width="30" height="128" fill="#edf2f5"/>
+<rect x="501" y="567" width="30" height="32" fill="#ffcc55"/>
+<text x="516" y="641" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">10</text>
+<text x="552" y="478" font-size="14" text-anchor="middle" fill="#476477">13</text>
+<rect x="537" y="487" width="30" height="128" fill="#edf2f5"/>
+<rect x="537" y="567" width="30" height="32" fill="#ffcc55"/>
+<text x="552" y="641" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">10</text>
+<text x="588" y="478" font-size="14" text-anchor="middle" fill="#476477">14</text>
+<rect x="573" y="487" width="30" height="128" fill="#edf2f5"/>
+<rect x="573" y="527" width="30" height="32" fill="#ffcc55"/>
+<text x="588" y="641" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">5</text>
+<text x="624" y="478" font-size="14" text-anchor="middle" fill="#476477">15</text>
+<rect x="609" y="487" width="30" height="128" fill="#edf2f5"/>
+<rect x="609" y="575" width="30" height="32" fill="#ffcc55"/>
+<text x="624" y="641" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">11</text>
+<text x="660" y="478" font-size="14" text-anchor="middle" fill="#476477">16</text>
+<rect x="645" y="487" width="30" height="128" fill="#edf2f5"/>
+<rect x="645" y="511" width="30" height="32" fill="#ffcc55"/>
+<text x="660" y="641" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">3</text>
+<text x="696" y="478" font-size="14" text-anchor="middle" fill="#476477">17</text>
+<rect x="681" y="487" width="30" height="128" fill="#edf2f5"/>
+<rect x="681" y="535" width="30" height="32" fill="#ffcc55"/>
+<text x="696" y="641" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">6</text>
+<text x="732" y="478" font-size="14" text-anchor="middle" fill="#476477">18</text>
+<rect x="717" y="487" width="30" height="128" fill="#edf2f5"/>
+<rect x="717" y="495" width="30" height="32" fill="#ffcc55"/>
+<text x="732" y="641" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">1</text>
+<text x="768" y="478" font-size="14" text-anchor="middle" fill="#476477">19</text>
+<rect x="753" y="487" width="30" height="128" fill="#edf2f5"/>
+<rect x="753" y="551" width="30" height="32" fill="#ffcc55"/>
+<text x="768" y="641" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">8</text>
+<text x="804" y="478" font-size="14" text-anchor="middle" fill="#476477">20</text>
+<rect x="789" y="487" width="30" height="128" fill="#edf2f5"/>
+<rect x="789" y="495" width="30" height="32" fill="#ffcc55"/>
+<text x="804" y="641" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">1</text>
+<text x="840" y="478" font-size="14" text-anchor="middle" fill="#476477">21</text>
+<rect x="825" y="487" width="30" height="128" fill="#edf2f5"/>
+<rect x="825" y="495" width="30" height="32" fill="#ffcc55"/>
+<text x="840" y="641" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">1</text>
+<text x="876" y="478" font-size="14" text-anchor="middle" fill="#476477">22</text>
+<rect x="861" y="487" width="30" height="128" fill="#edf2f5"/>
+<rect x="861" y="583" width="30" height="32" fill="#ffcc55"/>
+<text x="876" y="641" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">12</text>
+<text x="912" y="478" font-size="14" text-anchor="middle" fill="#476477">23</text>
+<rect x="897" y="487" width="30" height="128" fill="#edf2f5"/>
+<rect x="897" y="583" width="30" height="32" fill="#ffcc55"/>
+<text x="912" y="641" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">12</text>
+<text x="948" y="478" font-size="14" text-anchor="middle" fill="#476477">24</text>
+<rect x="933" y="487" width="30" height="128" fill="#edf2f5"/>
+<rect x="933" y="495" width="30" height="32" fill="#ffcc55"/>
+<text x="948" y="641" font-size="15" text-anchor="middle" fill="#233f53" font-weight="bold">1</text>
+<path d="M105 487L963 487" stroke="#bacad2" stroke-width="1"/>
+<path d="M105 495L963 495" stroke="white" stroke-width="1"/>
+<path d="M105 503L963 503" stroke="white" stroke-width="1"/>
+<path d="M105 511L963 511" stroke="white" stroke-width="1"/>
+<path d="M105 519L963 519" stroke="#bacad2" stroke-width="1"/>
+<path d="M105 527L963 527" stroke="white" stroke-width="1"/>
+<path d="M105 535L963 535" stroke="white" stroke-width="1"/>
+<path d="M105 543L963 543" stroke="white" stroke-width="1"/>
+<path d="M105 551L963 551" stroke="#bacad2" stroke-width="1"/>
+<path d="M105 559L963 559" stroke="white" stroke-width="1"/>
+<path d="M105 567L963 567" stroke="white" stroke-width="1"/>
+<path d="M105 575L963 575" stroke="white" stroke-width="1"/>
+<path d="M105 583L963 583" stroke="#bacad2" stroke-width="1"/>
+<path d="M105 591L963 591" stroke="white" stroke-width="1"/>
+<path d="M105 599L963 599" stroke="white" stroke-width="1"/>
+<path d="M105 607L963 607" stroke="white" stroke-width="1"/>
+<path d="M105 615L963 615" stroke="#bacad2" stroke-width="1"/>
+</g>
+<g data-testcases="sparse_access/dispersed_intra_window">
+<path d="M22 660L978 660" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="684" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">dispersed_intra_window</text>
+<text x="978" y="684" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">2,048 groups   /   6,144 pages</text>
+<path d="M185 710L209 710" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M375 710L399 710" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M565 710L589 710" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="785" y="716" font-size="16" text-anchor="middle" fill="#476477">•••</text>
+<rect x="22" y="700" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M52 700h10v20h-10ZM72 700h10v20h-10ZM112 700h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M22 700h160v20h-160ZM32 700v20M42 700v20M52 700v20M62 700v20M72 700v20M82 700v20M92 700v20M102 700v20M112 700v20M122 700v20M132 700v20M142 700v20M152 700v20M162 700v20M172 700v20"/>
+<text x="102" y="745" font-size="14" text-anchor="middle" fill="#233f53">13827  13829  13833</text>
+<rect x="212" y="700" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M212 700h10v20h-10ZM252 700h10v20h-10ZM362 700h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M212 700h160v20h-160ZM222 700v20M232 700v20M242 700v20M252 700v20M262 700v20M272 700v20M282 700v20M292 700v20M302 700v20M312 700v20M322 700v20M332 700v20M342 700v20M352 700v20M362 700v20"/>
+<text x="292" y="745" font-size="14" text-anchor="middle" fill="#233f53">3264  3268  3279</text>
+<rect x="402" y="700" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M412 700h10v20h-10ZM522 700h10v20h-10ZM552 700h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M402 700h160v20h-160ZM412 700v20M422 700v20M432 700v20M442 700v20M452 700v20M462 700v20M472 700v20M482 700v20M492 700v20M502 700v20M512 700v20M522 700v20M532 700v20M542 700v20M552 700v20"/>
+<text x="482" y="745" font-size="14" text-anchor="middle" fill="#233f53">20865  20876  20879</text>
+<rect x="592" y="700" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M592 700h10v20h-10ZM682 700h10v20h-10ZM732 700h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M592 700h160v20h-160ZM602 700v20M612 700v20M622 700v20M632 700v20M642 700v20M652 700v20M662 700v20M672 700v20M682 700v20M692 700v20M702 700v20M712 700v20M722 700v20M732 700v20M742 700v20"/>
+<text x="672" y="745" font-size="14" text-anchor="middle" fill="#233f53">9952  9961  9966</text>
+<rect x="818" y="700" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M848 700h10v20h-10ZM878 700h10v20h-10ZM948 700h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M818 700h160v20h-160ZM828 700v20M838 700v20M848 700v20M858 700v20M868 700v20M878 700v20M888 700v20M898 700v20M908 700v20M918 700v20M928 700v20M938 700v20M948 700v20M958 700v20M968 700v20"/>
+<text x="898" y="745" font-size="14" text-anchor="middle" fill="#233f53">30067  30070  30077</text>
+</g>
+<g data-testcases="sparse_access/variable_density">
+<path d="M22 762L978 762" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="786" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">variable_density</text>
+<text x="978" y="786" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">512 groups   /   1,920 pages</text>
+<path d="M185 812L209 812" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M375 812L399 812" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M565 812L589 812" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="785" y="818" font-size="16" text-anchor="middle" fill="#476477">•••</text>
+<rect x="22" y="802" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M32 802h10v20h-10ZM42 802h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M22 802h160v20h-160ZM32 802v20M42 802v20M52 802v20M62 802v20M72 802v20M82 802v20M92 802v20M102 802v20M112 802v20M122 802v20M132 802v20M142 802v20M152 802v20M162 802v20M172 802v20"/>
+<text x="102" y="847" font-size="15" text-anchor="middle" fill="#233f53">26801–26802</text>
+<rect x="212" y="802" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M222 802h10v20h-10ZM232 802h10v20h-10ZM242 802h10v20h-10ZM252 802h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M212 802h160v20h-160ZM222 802v20M232 802v20M242 802v20M252 802v20M262 802v20M272 802v20M282 802v20M292 802v20M302 802v20M312 802v20M322 802v20M332 802v20M342 802v20M352 802v20M362 802v20"/>
+<text x="292" y="847" font-size="15" text-anchor="middle" fill="#233f53">14465–14468</text>
+<rect x="402" y="802" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M462 802h10v20h-10ZM472 802h10v20h-10ZM482 802h10v20h-10ZM492 802h10v20h-10ZM502 802h10v20h-10ZM512 802h10v20h-10ZM522 802h10v20h-10ZM532 802h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M402 802h160v20h-160ZM412 802v20M422 802v20M432 802v20M442 802v20M452 802v20M462 802v20M472 802v20M482 802v20M492 802v20M502 802v20M512 802v20M522 802v20M532 802v20M542 802v20M552 802v20"/>
+<text x="482" y="847" font-size="15" text-anchor="middle" fill="#233f53">7558–7565</text>
+<rect x="592" y="802" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M682 802h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M592 802h160v20h-160ZM602 802v20M612 802v20M622 802v20M632 802v20M642 802v20M652 802v20M662 802v20M672 802v20M682 802v20M692 802v20M702 802v20M712 802v20M722 802v20M732 802v20M742 802v20"/>
+<text x="672" y="847" font-size="15" text-anchor="middle" fill="#233f53">31433</text>
+<rect x="818" y="802" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M848 802h10v20h-10ZM858 802h10v20h-10ZM868 802h10v20h-10ZM878 802h10v20h-10ZM888 802h10v20h-10ZM898 802h10v20h-10ZM908 802h10v20h-10ZM918 802h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M818 802h160v20h-160ZM828 802v20M838 802v20M848 802v20M858 802v20M868 802v20M878 802v20M888 802v20M898 802v20M908 802v20M918 802v20M928 802v20M938 802v20M948 802v20M958 802v20M968 802v20"/>
+<text x="898" y="847" font-size="15" text-anchor="middle" fill="#233f53">21731–21738</text>
+</g>
+</g></svg>

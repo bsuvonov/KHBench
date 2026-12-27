@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="753" viewBox="0 0 1000 753" role="img" aria-labelledby="title desc">
+<title id="title">One selected tile per raster row</title><desc id="desc">The pass visits 128 rows. The first three schedules change page order, the fourth changes column, and the last varies coverage.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" markerWidth="6" markerHeight="6" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#476477"/></marker></defs>
+<g font-family="DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1000" height="753" fill="white"/>
+<text x="22" y="31" font-size="21" text-anchor="start" fill="#233f53" font-weight="bold">One selected tile per raster row</text>
+<text x="978" y="30" font-size="14" text-anchor="end" fill="#156786" font-weight="bold">SMALL   /   ONE PASS</text>
+<text x="22" y="58" font-size="15" text-anchor="start" fill="#476477">The reader advances by 256 pages per row. Each cell is a 16-page tile. Labels give the selected file pages.</text>
+<rect x="22" y="74" width="17" height="13" fill="#ffcc55"/>
+<text x="46" y="86" font-size="14" text-anchor="start" fill="#233f53">Read</text>
+<rect x="129" y="74" width="17" height="13" fill="#edf2f5"/>
+<text x="153" y="86" font-size="14" text-anchor="start" fill="#233f53">Skip</text>
+<rect x="235" y="74" width="17" height="13" fill="#c2ebf4"/>
+<text x="259" y="86" font-size="14" text-anchor="start" fill="#233f53">Unused part of the selected tile</text>
+<text x="102" y="118" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">Row 0</text>
+<text x="292" y="118" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">Row 1</text>
+<text x="482" y="118" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">Row 2</text>
+<text x="672" y="118" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">Row 3</text>
+<text x="898" y="118" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">Row 127</text>
+<g data-testcases="normal/tile_column">
+<path d="M22 130L978 130" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="154" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">tile_column</text>
+<text x="978" y="154" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">128 rows   /   2,048 pages</text>
+<path d="M185 180L209 180" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M375 180L399 180" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M565 180L589 180" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="785" y="186" font-size="16" text-anchor="middle" fill="#476477">•••</text>
+<rect x="22" y="170" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M22 170h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M22 170h160v20h-160ZM32 170v20M42 170v20M52 170v20M62 170v20M72 170v20M82 170v20M92 170v20M102 170v20M112 170v20M122 170v20M132 170v20M142 170v20M152 170v20M162 170v20M172 170v20"/>
+<text x="102" y="212" font-size="15" text-anchor="middle" fill="#233f53">0 → 15</text>
+<rect x="212" y="170" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M212 170h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M212 170h160v20h-160ZM222 170v20M232 170v20M242 170v20M252 170v20M262 170v20M272 170v20M282 170v20M292 170v20M302 170v20M312 170v20M322 170v20M332 170v20M342 170v20M352 170v20M362 170v20"/>
+<text x="292" y="212" font-size="15" text-anchor="middle" fill="#233f53">256 → 271</text>
+<rect x="402" y="170" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M402 170h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M402 170h160v20h-160ZM412 170v20M422 170v20M432 170v20M442 170v20M452 170v20M462 170v20M472 170v20M482 170v20M492 170v20M502 170v20M512 170v20M522 170v20M532 170v20M542 170v20M552 170v20"/>
+<text x="482" y="212" font-size="15" text-anchor="middle" fill="#233f53">512 → 527</text>
+<rect x="592" y="170" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M592 170h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M592 170h160v20h-160ZM602 170v20M612 170v20M622 170v20M632 170v20M642 170v20M652 170v20M662 170v20M672 170v20M682 170v20M692 170v20M702 170v20M712 170v20M722 170v20M732 170v20M742 170v20"/>
+<text x="672" y="212" font-size="15" text-anchor="middle" fill="#233f53">768 → 783</text>
+<rect x="818" y="170" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M818 170h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M818 170h160v20h-160ZM828 170v20M838 170v20M848 170v20M858 170v20M868 170v20M878 170v20M888 170v20M898 170v20M908 170v20M918 170v20M928 170v20M938 170v20M948 170v20M958 170v20M968 170v20"/>
+<text x="898" y="212" font-size="15" text-anchor="middle" fill="#233f53">32512 → 32527</text>
+<text x="22" y="238" font-size="15" text-anchor="start" fill="#476477">Read forward and sum one marker byte per page.</text>
+</g>
+<g data-testcases="normal/reverse_tile">
+<path d="M22 253L978 253" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="277" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">reverse_tile</text>
+<text x="978" y="277" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">128 rows   /   2,048 pages</text>
+<path d="M185 303L209 303" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M375 303L399 303" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M565 303L589 303" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="785" y="309" font-size="16" text-anchor="middle" fill="#476477">•••</text>
+<rect x="22" y="293" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M22 293h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M22 293h160v20h-160ZM32 293v20M42 293v20M52 293v20M62 293v20M72 293v20M82 293v20M92 293v20M102 293v20M112 293v20M122 293v20M132 293v20M142 293v20M152 293v20M162 293v20M172 293v20"/>
+<text x="102" y="335" font-size="15" text-anchor="middle" fill="#233f53">15 → 0</text>
+<rect x="212" y="293" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M212 293h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M212 293h160v20h-160ZM222 293v20M232 293v20M242 293v20M252 293v20M262 293v20M272 293v20M282 293v20M292 293v20M302 293v20M312 293v20M322 293v20M332 293v20M342 293v20M352 293v20M362 293v20"/>
+<text x="292" y="335" font-size="15" text-anchor="middle" fill="#233f53">271 → 256</text>
+<rect x="402" y="293" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M402 293h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M402 293h160v20h-160ZM412 293v20M422 293v20M432 293v20M442 293v20M452 293v20M462 293v20M472 293v20M482 293v20M492 293v20M502 293v20M512 293v20M522 293v20M532 293v20M542 293v20M552 293v20"/>
+<text x="482" y="335" font-size="15" text-anchor="middle" fill="#233f53">527 → 512</text>
+<rect x="592" y="293" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M592 293h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M592 293h160v20h-160ZM602 293v20M612 293v20M622 293v20M632 293v20M642 293v20M652 293v20M662 293v20M672 293v20M682 293v20M692 293v20M702 293v20M712 293v20M722 293v20M732 293v20M742 293v20"/>
+<text x="672" y="335" font-size="15" text-anchor="middle" fill="#233f53">783 → 768</text>
+<rect x="818" y="293" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M818 293h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M818 293h160v20h-160ZM828 293v20M838 293v20M848 293v20M858 293v20M868 293v20M878 293v20M888 293v20M898 293v20M908 293v20M918 293v20M928 293v20M938 293v20M948 293v20M958 293v20M968 293v20"/>
+<text x="898" y="335" font-size="15" text-anchor="middle" fill="#233f53">32527 → 32512</text>
+<text x="22" y="361" font-size="15" text-anchor="start" fill="#476477">Read backward inside each tile. The next row still follows in file order.</text>
+</g>
+<g data-testcases="normal/shuffled_tile">
+<path d="M22 376L978 376" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="400" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">shuffled_tile</text>
+<text x="978" y="400" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">128 rows   /   2,048 pages</text>
+<path d="M185 426L209 426" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M375 426L399 426" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M565 426L589 426" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="785" y="432" font-size="16" text-anchor="middle" fill="#476477">•••</text>
+<rect x="22" y="416" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M22 416h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M22 416h160v20h-160ZM32 416v20M42 416v20M52 416v20M62 416v20M72 416v20M82 416v20M92 416v20M102 416v20M112 416v20M122 416v20M132 416v20M142 416v20M152 416v20M162 416v20M172 416v20"/>
+<text x="102" y="458" font-size="15" text-anchor="middle" fill="#233f53">15 … 8</text>
+<rect x="212" y="416" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M212 416h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M212 416h160v20h-160ZM222 416v20M232 416v20M242 416v20M252 416v20M262 416v20M272 416v20M282 416v20M292 416v20M302 416v20M312 416v20M322 416v20M332 416v20M342 416v20M352 416v20M362 416v20"/>
+<text x="292" y="458" font-size="15" text-anchor="middle" fill="#233f53">270 … 265</text>
+<rect x="402" y="416" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M402 416h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M402 416h160v20h-160ZM412 416v20M422 416v20M432 416v20M442 416v20M452 416v20M462 416v20M472 416v20M482 416v20M492 416v20M502 416v20M512 416v20M522 416v20M532 416v20M542 416v20M552 416v20"/>
+<text x="482" y="458" font-size="15" text-anchor="middle" fill="#233f53">525 … 514</text>
+<rect x="592" y="416" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M592 416h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M592 416h160v20h-160ZM602 416v20M612 416v20M622 416v20M632 416v20M642 416v20M652 416v20M662 416v20M672 416v20M682 416v20M692 416v20M702 416v20M712 416v20M722 416v20M732 416v20M742 416v20"/>
+<text x="672" y="458" font-size="15" text-anchor="middle" fill="#233f53">772 … 779</text>
+<rect x="818" y="416" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M818 416h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M818 416h160v20h-160ZM828 416v20M838 416v20M848 416v20M858 416v20M868 416v20M878 416v20M888 416v20M898 416v20M908 416v20M918 416v20M928 416v20M938 416v20M948 416v20M958 416v20M968 416v20"/>
+<text x="898" y="458" font-size="15" text-anchor="middle" fill="#233f53">32515 … 32524</text>
+<text x="22" y="484" font-size="15" text-anchor="start" fill="#476477">First tile    15   1   5   9   2   6   10   3   7   11   12   0   4   14   13   8      /      Reshuffle for each row.</text>
+</g>
+<g data-testcases="normal/irregular_tiles">
+<path d="M22 499L978 499" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="523" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">irregular_tiles</text>
+<text x="978" y="523" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">128 rows   /   2,048 pages</text>
+<path d="M185 549L209 549" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M375 549L399 549" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M565 549L589 549" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="785" y="555" font-size="16" text-anchor="middle" fill="#476477">•••</text>
+<rect x="22" y="539" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M142 539h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M22 539h160v20h-160ZM32 539v20M42 539v20M52 539v20M62 539v20M72 539v20M82 539v20M92 539v20M102 539v20M112 539v20M122 539v20M132 539v20M142 539v20M152 539v20M162 539v20M172 539v20"/>
+<text x="102" y="581" font-size="15" text-anchor="middle" fill="#233f53">192 → 207</text>
+<rect x="212" y="539" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M342 539h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M212 539h160v20h-160ZM222 539v20M232 539v20M242 539v20M252 539v20M262 539v20M272 539v20M282 539v20M292 539v20M302 539v20M312 539v20M322 539v20M332 539v20M342 539v20M352 539v20M362 539v20"/>
+<text x="292" y="581" font-size="15" text-anchor="middle" fill="#233f53">464 → 479</text>
+<rect x="402" y="539" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M492 539h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M402 539h160v20h-160ZM412 539v20M422 539v20M432 539v20M442 539v20M452 539v20M462 539v20M472 539v20M482 539v20M492 539v20M502 539v20M512 539v20M522 539v20M532 539v20M542 539v20M552 539v20"/>
+<text x="482" y="581" font-size="15" text-anchor="middle" fill="#233f53">656 → 671</text>
+<rect x="592" y="539" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M702 539h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M592 539h160v20h-160ZM602 539v20M612 539v20M622 539v20M632 539v20M642 539v20M652 539v20M662 539v20M672 539v20M682 539v20M692 539v20M702 539v20M712 539v20M722 539v20M732 539v20M742 539v20"/>
+<text x="672" y="581" font-size="15" text-anchor="middle" fill="#233f53">944 → 959</text>
+<rect x="818" y="539" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M898 539h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M818 539h160v20h-160ZM828 539v20M838 539v20M848 539v20M858 539v20M868 539v20M878 539v20M888 539v20M898 539v20M908 539v20M918 539v20M928 539v20M938 539v20M948 539v20M958 539v20M968 539v20"/>
+<text x="898" y="581" font-size="15" text-anchor="middle" fill="#233f53">32640 → 32655</text>
+<text x="22" y="607" font-size="15" text-anchor="start" fill="#476477">Read forward in columns 12, 13, 9, 11, …, 8. Leave column 15 untouched.</text>
+</g>
+<g data-testcases="normal/variable_density">
+<path d="M22 622L978 622" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="646" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">variable_density</text>
+<text x="978" y="646" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">128 rows   /   1,280 pages</text>
+<path d="M185 672L209 672" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M375 672L399 672" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M565 672L589 672" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="785" y="678" font-size="16" text-anchor="middle" fill="#476477">•••</text>
+<rect x="22" y="662" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M22 662h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M22 662h160v20h-160ZM32 662v20M42 662v20M52 662v20M62 662v20M72 662v20M82 662v20M92 662v20M102 662v20M112 662v20M122 662v20M132 662v20M142 662v20M152 662v20M162 662v20M172 662v20"/>
+<text x="102" y="704" font-size="15" text-anchor="middle" fill="#233f53">0 → 15</text>
+<rect x="212" y="662" width="160" height="20" fill="#edf2f5"/>
+<path fill="#c2ebf4" d="M212 662h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M212 662h160v20h-160ZM222 662v20M232 662v20M242 662v20M252 662v20M262 662v20M272 662v20M282 662v20M292 662v20M302 662v20M312 662v20M322 662v20M332 662v20M342 662v20M352 662v20M362 662v20"/>
+<rect x="212.5" y="663.25" width="9" height="15" fill="#ffcc55"/>
+<text x="292" y="704" font-size="15" text-anchor="middle" fill="#233f53">257 → 268</text>
+<rect x="402" y="662" width="160" height="20" fill="#edf2f5"/>
+<path fill="#c2ebf4" d="M402 662h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M402 662h160v20h-160ZM412 662v20M422 662v20M432 662v20M442 662v20M452 662v20M462 662v20M472 662v20M482 662v20M492 662v20M502 662v20M512 662v20M522 662v20M532 662v20M542 662v20M552 662v20"/>
+<rect x="402.5" y="669.5" width="9" height="10" fill="#ffcc55"/>
+<text x="482" y="704" font-size="15" text-anchor="middle" fill="#233f53">518 → 525</text>
+<rect x="592" y="662" width="160" height="20" fill="#edf2f5"/>
+<path fill="#c2ebf4" d="M592 662h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M592 662h160v20h-160ZM602 662v20M612 662v20M622 662v20M632 662v20M642 662v20M652 662v20M662 662v20M672 662v20M682 662v20M692 662v20M702 662v20M712 662v20M722 662v20M732 662v20M742 662v20"/>
+<rect x="592.5" y="668.25" width="9" height="5" fill="#ffcc55"/>
+<text x="672" y="704" font-size="15" text-anchor="middle" fill="#233f53">773 → 776</text>
+<rect x="818" y="662" width="160" height="20" fill="#edf2f5"/>
+<path fill="#ffcc55" d="M818 662h10v20h-10Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M818 662h160v20h-160ZM828 662v20M838 662v20M848 662v20M858 662v20M868 662v20M878 662v20M888 662v20M898 662v20M908 662v20M918 662v20M928 662v20M938 662v20M948 662v20M958 662v20M968 662v20"/>
+<text x="898" y="704" font-size="15" text-anchor="middle" fill="#233f53">32512 → 32527</text>
+<text x="22" y="730" font-size="15" text-anchor="start" fill="#476477">Read forward. The first four tiles supply 16, 12, 8 and 4 pages.</text>
+</g>
+</g></svg>

@@ -1,0 +1,6 @@
+base_case: do_fault_around/dense_access/forward
+workloads:
+  sparse: {generator: mmap_workload, file_size_fraction: 0.50, dense_pattern: shuffled,
+           stride_pages: 64, target_offset_pages: 0, pages_per_region: all,
+           access_order: sequential, seed: 42, reference_window_pages: 16}
+passes_by_scale: {small: 54, medium: 81, large: 131}

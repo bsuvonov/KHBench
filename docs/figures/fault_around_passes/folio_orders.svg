@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="467" viewBox="0 0 1000 467" role="img" aria-labelledby="title desc">
+<title id="title">One hole per window, four file folio sizes</title><desc id="desc">Dark outlines enclose individual folios. The four missing PTEs are at pages 8, 24, 40 and 56.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" markerWidth="6" markerHeight="6" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#476477"/></marker></defs>
+<g font-family="DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1000" height="467" fill="white"/>
+<text x="22" y="31" font-size="21" text-anchor="start" fill="#233f53" font-weight="bold">One hole per window, four file folio sizes</text>
+<text x="978" y="30" font-size="14" text-anchor="end" fill="#156786" font-weight="bold">SMALL   /   ONE PASS</text>
+<text x="22" y="58" font-size="15" text-anchor="start" fill="#476477">The reader visits pages 0–63 in order. Each group of 16 pages starts with one missing PTE.</text>
+<rect x="22" y="76" width="17" height="13" fill="#c2ebf4"/>
+<text x="46" y="88" font-size="14" text-anchor="start" fill="#233f53">PTE present</text>
+<rect x="202" y="76" width="17" height="13" fill="#ffcc55"/>
+<text x="226" y="88" font-size="14" text-anchor="start" fill="#233f53">PTE missing</text>
+<rect x="392" y="76" width="17" height="13" fill="#156786"/>
+<text x="416" y="88" font-size="14" text-anchor="start" fill="#233f53">Folio boundary</text>
+<text x="140" y="121" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">0–15</text>
+<text x="380" y="121" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">16–31</text>
+<text x="620" y="121" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">32–47</text>
+<text x="860" y="121" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">48–63</text>
+<g data-testcases="redundant_scanning/single_hole" data-folio-order="0">
+<path d="M22 134L978 134" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="158" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">single_hole   /   order 0</text>
+<text x="978" y="158" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">1 page per folio</text>
+<rect x="20" y="169" width="960" height="28" fill="#c2ebf4"/>
+<path fill="#ffcc55" d="M140 169h15v28h-15ZM380 169h15v28h-15ZM620 169h15v28h-15ZM860 169h15v28h-15Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M20 169h960v28h-960ZM35 169v28M50 169v28M65 169v28M80 169v28M95 169v28M110 169v28M125 169v28M140 169v28M155 169v28M170 169v28M185 169v28M200 169v28M215 169v28M230 169v28M245 169v28M260 169v28M275 169v28M290 169v28M305 169v28M320 169v28M335 169v28M350 169v28M365 169v28M380 169v28M395 169v28M410 169v28M425 169v28M440 169v28M455 169v28M470 169v28M485 169v28M500 169v28M515 169v28M530 169v28M545 169v28M560 169v28M575 169v28M590 169v28M605 169v28M620 169v28M635 169v28M650 169v28M665 169v28M680 169v28M695 169v28M710 169v28M725 169v28M740 169v28M755 169v28M770 169v28M785 169v28M800 169v28M815 169v28M830 169v28M845 169v28M860 169v28M875 169v28M890 169v28M905 169v28M920 169v28M935 169v28M950 169v28M965 169v28"/>
+<rect x="20" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="35" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="50" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="65" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="80" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="95" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="110" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="125" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="140" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="155" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="170" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="185" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="200" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="215" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="230" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="245" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="260" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="275" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="290" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="305" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="320" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="335" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="350" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="365" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="380" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="395" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="410" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="425" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="440" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="455" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="470" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="485" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="500" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="515" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="530" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="545" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="560" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="575" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="590" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="605" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="620" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="635" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="650" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="665" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="680" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="695" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="710" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="725" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="740" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="755" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="770" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="785" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="800" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="815" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="830" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="845" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="860" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="875" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="890" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="905" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="920" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="935" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="950" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="965" y="169" width="15" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+</g>
+<g data-testcases="redundant_scanning/single_hole" data-folio-order="2">
+<path d="M22 216L978 216" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="240" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">single_hole   /   order 2</text>
+<text x="978" y="240" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">4 pages per folio</text>
+<rect x="20" y="251" width="960" height="28" fill="#c2ebf4"/>
+<path fill="#ffcc55" d="M140 251h15v28h-15ZM380 251h15v28h-15ZM620 251h15v28h-15ZM860 251h15v28h-15Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M20 251h960v28h-960ZM35 251v28M50 251v28M65 251v28M80 251v28M95 251v28M110 251v28M125 251v28M140 251v28M155 251v28M170 251v28M185 251v28M200 251v28M215 251v28M230 251v28M245 251v28M260 251v28M275 251v28M290 251v28M305 251v28M320 251v28M335 251v28M350 251v28M365 251v28M380 251v28M395 251v28M410 251v28M425 251v28M440 251v28M455 251v28M470 251v28M485 251v28M500 251v28M515 251v28M530 251v28M545 251v28M560 251v28M575 251v28M590 251v28M605 251v28M620 251v28M635 251v28M650 251v28M665 251v28M680 251v28M695 251v28M710 251v28M725 251v28M740 251v28M755 251v28M770 251v28M785 251v28M800 251v28M815 251v28M830 251v28M845 251v28M860 251v28M875 251v28M890 251v28M905 251v28M920 251v28M935 251v28M950 251v28M965 251v28"/>
+<rect x="20" y="251" width="60" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="80" y="251" width="60" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="140" y="251" width="60" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="200" y="251" width="60" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="260" y="251" width="60" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="320" y="251" width="60" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="380" y="251" width="60" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="440" y="251" width="60" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="500" y="251" width="60" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="560" y="251" width="60" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="620" y="251" width="60" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="680" y="251" width="60" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="740" y="251" width="60" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="800" y="251" width="60" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="860" y="251" width="60" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="920" y="251" width="60" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+</g>
+<g data-testcases="redundant_scanning/single_hole" data-folio-order="4">
+<path d="M22 298L978 298" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="322" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">single_hole   /   order 4</text>
+<text x="978" y="322" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">16 pages per folio</text>
+<rect x="20" y="333" width="960" height="28" fill="#c2ebf4"/>
+<path fill="#ffcc55" d="M140 333h15v28h-15ZM380 333h15v28h-15ZM620 333h15v28h-15ZM860 333h15v28h-15Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M20 333h960v28h-960ZM35 333v28M50 333v28M65 333v28M80 333v28M95 333v28M110 333v28M125 333v28M140 333v28M155 333v28M170 333v28M185 333v28M200 333v28M215 333v28M230 333v28M245 333v28M260 333v28M275 333v28M290 333v28M305 333v28M320 333v28M335 333v28M350 333v28M365 333v28M380 333v28M395 333v28M410 333v28M425 333v28M440 333v28M455 333v28M470 333v28M485 333v28M500 333v28M515 333v28M530 333v28M545 333v28M560 333v28M575 333v28M590 333v28M605 333v28M620 333v28M635 333v28M650 333v28M665 333v28M680 333v28M695 333v28M710 333v28M725 333v28M740 333v28M755 333v28M770 333v28M785 333v28M800 333v28M815 333v28M830 333v28M845 333v28M860 333v28M875 333v28M890 333v28M905 333v28M920 333v28M935 333v28M950 333v28M965 333v28"/>
+<rect x="20" y="333" width="240" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="260" y="333" width="240" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="500" y="333" width="240" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+<rect x="740" y="333" width="240" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+</g>
+<g data-testcases="redundant_scanning/single_hole" data-folio-order="6">
+<path d="M22 380L978 380" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="404" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">single_hole   /   order 6</text>
+<text x="978" y="404" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">64 pages per folio</text>
+<rect x="20" y="415" width="960" height="28" fill="#c2ebf4"/>
+<path fill="#ffcc55" d="M140 415h15v28h-15ZM380 415h15v28h-15ZM620 415h15v28h-15ZM860 415h15v28h-15Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M20 415h960v28h-960ZM35 415v28M50 415v28M65 415v28M80 415v28M95 415v28M110 415v28M125 415v28M140 415v28M155 415v28M170 415v28M185 415v28M200 415v28M215 415v28M230 415v28M245 415v28M260 415v28M275 415v28M290 415v28M305 415v28M320 415v28M335 415v28M350 415v28M365 415v28M380 415v28M395 415v28M410 415v28M425 415v28M440 415v28M455 415v28M470 415v28M485 415v28M500 415v28M515 415v28M530 415v28M545 415v28M560 415v28M575 415v28M590 415v28M605 415v28M620 415v28M635 415v28M650 415v28M665 415v28M680 415v28M695 415v28M710 415v28M725 415v28M740 415v28M755 415v28M770 415v28M785 415v28M800 415v28M815 415v28M830 415v28M845 415v28M860 415v28M875 415v28M890 415v28M905 415v28M920 415v28M935 415v28M950 415v28M965 415v28"/>
+<rect x="20" y="415" width="960" height="28" fill="none" stroke="#156786" stroke-width="2.5"/>
+</g>
+</g></svg>

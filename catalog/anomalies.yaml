@@ -1,0 +1,381 @@
+heuristics:
+  do_fault_around:
+    callbacks: select_fault_around_pages
+    description: |
+      Chooses how many nearby cached pages Linux may map on an eligible file-backed
+      page fault. Both a data read and an instruction fetch can take this path.
+    ext: memory_ext
+    applications:
+      - name: applications
+        description: |
+          Short-lived processes share executable and library pages. An etcd member
+          revisits mapped database windows as ordinary writes grow its cache.
+        benchmark_protocol: docs/do_fault_around.md#applications
+        benchmarks:
+          - case_file: testcases/do_fault_around/applications/kernel_rebuild.yaml
+            case_type: application
+            evaluation_scope: application
+            workload: Repeat make on a completed x86_64_defconfig Linux build.
+            qualifies_when: Source and object metadata, configuration and kernel images remain unchanged.
+          - case_file: testcases/do_fault_around/applications/git_test_suite.yaml
+            case_type: application
+            evaluation_scope: application
+            workload: Run the upstream Git test target, including all supported t/ scripts.
+            qualifies_when: The full script list runs with zero failures and identical outcomes across invocations.
+          - case_file: testcases/do_fault_around/applications/etcd.yaml
+            case_type: application
+            evaluation_scope: application
+            workload: Serve a fixed mix of point reads, namespace lists and updates, with physical compaction during traffic.
+            qualifies_when: All requests and snapshot revisions verify, physical compaction removes 4,096 obsolete records and all 2,048 current keys remain correct.
+    normal_cases:
+      - name: normal
+        classification: normal_control
+        description: |
+          Check for regressions on ordinary cached mappings. Tile readers use
+          a selected portion of each raster row. Short-lived programs execute
+          common and command-specific code in fresh address spaces.
+        benchmark_protocol: docs/do_fault_around.md#normal
+        benchmarks:
+          - case_file: testcases/do_fault_around/normal/tile_column.yaml
+            case_type: workload_dependent
+            workload: One byte per page in a single tile column, in row order.
+            qualifies_when: Verified base-page folios, at least three rows per reader, at most max(rows per reader × readers, floor(total touches / 4)) completed faults (minor plus major) and at most two installed PTEs per touch.
+          - case_file: testcases/do_fault_around/normal/reverse_tile.yaml
+            case_type: workload_dependent
+            workload: Read each selected tile in descending page order while rows advance in file order.
+            qualifies_when: The same row, folio, fault and PTE checks as tile_column.
+          - case_file: testcases/do_fault_around/normal/shuffled_tile.yaml
+            case_type: workload_dependent
+            workload: Read each selected tile in a seeded permutation while rows advance in file order.
+            qualifies_when: The same row, folio, fault and PTE checks as tile_column.
+          - case_file: testcases/do_fault_around/normal/irregular_tiles.yaml
+            case_type: workload_dependent
+            workload: Read one complete tile at a seeded location within each row and leave a gap between selected tiles.
+            qualifies_when: The same row, folio, fault and PTE checks as tile_column.
+          - case_file: testcases/do_fault_around/normal/variable_density.yaml
+            case_type: workload_dependent
+            workload: Read one, two, three or four quarters of a tile at seeded locations. Two-page tiles use one or two pages.
+            qualifies_when: The same row, folio, fault and PTE checks as tile_column.
+          - case_file: testcases/do_fault_around/normal/repeated_exec.yaml
+            case_type: normal_control
+            workload: Launch a cached executable repeatedly, varying the instruction path across fresh address spaces.
+            qualifies_when: All child computations succeed and separate replays verify fresh code PTEs and the demanded pages for each command.
+    anomalies:
+      - name: partial_cache_residency
+        description: |
+          A sequential reader can use every page yet pay extra CPU time for a
+          wide window. Only resident, eligible neighbors can be mapped.
+          Successive faults can revisit the same mapped folios while the
+          gaps fill. A warm window can save many faults. Normal readahead
+          can change which neighbors are ready during the scan.
+        workload: Sequential page reads with no initial file PTEs.
+        benchmark_protocol: docs/do_fault_around.md#partial_cache_residency
+        benchmarks:
+          - case_file: testcases/do_fault_around/partial_cache_residency/prefix_residency.yaml
+            case_type: os_state_dependent
+            workload: Cache the first 4, 8 or 12 pages of every window. Read every page sequentially in C.
+            qualifies_when: Verify the initial masks, absent PTEs, full checksum and input bytes. Compare CPU by density for the same pass schedule. Evaluate normal readahead separately.
+          - case_file: testcases/do_fault_around/partial_cache_residency/suffix_residency.yaml
+            case_type: os_state_dependent
+            workload: Cache the last 4, 8 or 12 pages of every window. Read every page sequentially in C.
+            qualifies_when: Verify the initial masks, absent PTEs, full checksum and input bytes. Compare CPU by density for the same pass schedule. Evaluate normal readahead separately.
+          - case_file: testcases/do_fault_around/partial_cache_residency/center_residency.yaml
+            case_type: os_state_dependent
+            workload: Center 4, 8 or 12 cached pages between equal cold gaps. Read every page sequentially in C.
+            qualifies_when: Verify the initial masks, absent PTEs, full checksum and input bytes. Compare CPU by density for the same pass schedule. Evaluate normal readahead separately.
+          - case_file: testcases/do_fault_around/partial_cache_residency/dispersed_residency.yaml
+            case_type: os_state_dependent
+            workload: Space 4, 8 or 12 cached pages regularly across each window. Read every page sequentially in C.
+            qualifies_when: Verify the initial masks, absent PTEs, full checksum and input bytes. Compare CPU by density for the same pass schedule. Evaluate normal readahead separately.
+          - case_file: testcases/do_fault_around/partial_cache_residency/random_residency.yaml
+            case_type: os_state_dependent
+            workload: Choose 4, 8 or 12 cached positions per window without replacement. Read every page sequentially in C.
+            qualifies_when: Verify the initial masks, absent PTEs, full checksum and input bytes. Compare CPU by density for the same pass schedule. Evaluate normal readahead separately.
+          - case_file: testcases/do_fault_around/partial_cache_residency/variable_residency.yaml
+            case_type: os_state_dependent
+            workload: Shuffle all five densities within each group of five windows. Read every page sequentially in C.
+            qualifies_when: Verify the initial masks, absent PTEs, full checksum and input bytes. Compare the two window orders at equal mask populations. Evaluate normal readahead separately.
+          - case_file: testcases/do_fault_around/partial_cache_residency/phased_residency.yaml
+            case_type: os_state_dependent
+            workload: Regroup the variable masks by density into five consecutive phases in seeded order. Read every page sequentially in C.
+            qualifies_when: Verify the initial masks, absent PTEs, full checksum and input bytes. Compare the two window orders at equal mask populations. Evaluate normal readahead separately.
+      - name: pte_lock_contention
+        classification: utility_cost_tradeoff
+        description: |
+          A wider fault-around window can save dense readers faults while keeping
+          the PTE lock busy longer. When readers fault together on disjoint ranges
+          in the same PTE table, installing unused neighbors for a sparse reader
+          can delay dense readers. Long dense mappings can also delay a lookup.
+          A width that helps on separate tables can hurt on a shared table.
+        benchmark_protocol: docs/do_fault_around.md#pte_lock_contention
+        benchmarks:
+          - case_file: testcases/do_fault_around/pte_lock_contention/mixed_readers.yaml
+            case_type: utility_cost_tradeoff
+            workload: Three readers consume 128 pages each while a fourth reads one page. Repeat the same synchronized work on shared and independent PTE tables.
+            qualifies_when: The readers fault concurrently on fresh mappings. A paired width comparison must show a throughput reversal or a sparse latency cost specific to sharing. Native runs report the exposure only.
+          - case_file: testcases/do_fault_around/pte_lock_contention/dense_readers.yaml
+            case_type: utility_cost_tradeoff
+            workload: Four synchronized readers consume their entire slices. Repeat with a shared table and with independent tables.
+            comparison: Throughput-oriented normal control with first-load latency when all mapped pages are useful.
+          - case_file: testcases/do_fault_around/pte_lock_contention/restricted_sparse.yaml
+            case_type: utility_cost_tradeoff
+            workload: Three synchronized scans compete with a single-page load. The sparse reader maps only the page it uses.
+            comparison: This paired control preserves demand while removing unused sparse mappings from the fault path.
+          - case_file: testcases/do_fault_around/pte_lock_contention/asymmetric_readers.yaml
+            case_type: utility_cost_tradeoff
+            workload: One dense scan and three sparse loads start together on shared and independent tables.
+            comparison: Changing the number of readers in each role changes how often each competes for the table lock.
+          - case_file: testcases/do_fault_around/pte_lock_contention/staggered_readers.yaml
+            case_type: utility_cost_tradeoff
+            workload: Three dense readers and one sparse reader take turns at four start offsets one microsecond apart. Each reader gets every offset once per four regions.
+            comparison: Vary start order and spacing. Check observed read starts, overlap and sparse tail latency on both layouts.
+          - case_file: testcases/do_fault_around/pte_lock_contention/free_running_readers.yaml
+            case_type: utility_cost_tradeoff
+            workload: Three dense readers and one sparse reader start together once and advance through regions at their own pace.
+            comparison: Measure the read overlap that occurs without per-region synchronization and the associated paired throughput.
+      - name: redundant_scanning
+        description: |
+          A file fault can lead Linux to examine cached pages whose PTEs already
+          exist. A narrower window can avoid checks when the missing entries
+          lie close together. When they span the window, narrowing can add
+          faults. Every reader uses every page in the same order.
+        workload: Sequential scans of a warm file after partial PTE population
+        benchmark_protocol: docs/do_fault_around.md#redundant_scanning
+        benchmarks:
+          - case_file: testcases/do_fault_around/redundant_scanning/single_hole.yaml
+            case_type: os_state_dependent
+            workload: A C reader drops PTE 8 in each 16-page group and reads one byte per page. By default it runs separately at folio orders 0, 2, 4 and 6.
+            qualifies_when: At least three aligned native windows each have exactly one hole before a verified complete scan of order-0 pages. This identifies exposure. Counting redundant checks requires tracing.
+            comparison: Compare CPU cost, faults and traced folio acquisitions at orders 0 and 2. Orders 4 and 6 serve as controls because each folio contains at least one missing PTE.
+          - case_file: testcases/do_fault_around/redundant_scanning/random_holes.yaml
+            case_type: os_state_dependent
+            workload: Remove 1, 2, 4 or 8 PTEs per 16 pages in a seeded pass schedule. Sample positions without replacement and read every page sequentially.
+            qualifies_when: Verify the hole count and mask for every pass. Compare CPU and faults by hole count with the observed aligned cover distribution.
+          - case_file: testcases/do_fault_around/redundant_scanning/contiguous_holes.yaml
+            case_type: os_state_dependent
+            workload: Remove entries 8 through 11 in each group before the same C scan. By default it runs separately at folio orders 0, 2, 4 and 6.
+            qualifies_when: The verified holes form one run per group. Its smallest aligned cover is four pages at the defaults.
+          - case_file: testcases/do_fault_around/redundant_scanning/dispersed_holes.yaml
+            case_type: os_state_dependent
+            workload: Remove four nonadjacent entries per group at seeded positions before the same C scan.
+            qualifies_when: The initial mask matches the separated holes. Compare faults and CPU cost with the contiguous case at equal occupancy.
+          - case_file: testcases/do_fault_around/redundant_scanning/variable_occupancy.yaml
+            case_type: os_state_dependent
+            workload: Shuffle empty groups, random single holes, contiguous holes and dispersed holes throughout one C scan.
+            qualifies_when: Each complete set of four groups contains one of each layout. The measured initial mask and final scan agree with the seeded plan.
+      - name: misaligned_window
+        description: |
+          The pages a reader needs in each row fit in one fault-around window.
+          An aligned boundary divides them between two windows. A second minor
+          fault and unused mappings can raise CPU cost even at the right width.
+        workload: Ordered page reads from a warm file
+        benchmark_protocol: docs/do_fault_around.md#misaligned_window
+        benchmarks:
+          - case_file: testcases/do_fault_around/misaligned_window/forward.yaml
+            case_type: workload_dependent
+            workload: The C reader visits 16 consecutive file pages in ascending order. The span starts at a seeded random offset from 1 to 15 in each 64-page row.
+            qualifies_when: At least three rows cross a measured window boundary. Each fits in one window, yet the scan averages two minor faults per row and maps exactly both aligned windows on verified base pages.
+          - case_file: testcases/do_fault_around/misaligned_window/reverse.yaml
+            case_type: workload_dependent
+            workload: The C reader visits 16 consecutive file pages in descending order. The span starts at a seeded random offset from 1 to 15 in each 64-page row.
+            qualifies_when: At least three rows cross a measured window boundary. Each fits in one window, yet the scan averages two minor faults per row and maps exactly both aligned windows on verified base pages.
+          - case_file: testcases/do_fault_around/misaligned_window/alternating.yaml
+            case_type: workload_dependent
+            workload: The C reader visits 16 consecutive file pages in ascending order on even rows and descending order on odd rows. The span starts at a seeded random offset from 1 to 15 in each 64-page row.
+            qualifies_when: At least three rows cross a measured window boundary. Each fits in one window, yet the scan averages two minor faults per row and maps exactly both aligned windows on verified base pages.
+          - case_file: testcases/do_fault_around/misaligned_window/shuffled.yaml
+            case_type: workload_dependent
+            workload: The C reader visits 16 consecutive file pages in a seeded permutation within each row. The span starts at a seeded random offset from 1 to 15 in each 64-page row.
+            qualifies_when: At least three rows cross a measured window boundary. Each fits in one window, yet the scan averages two minor faults per row and maps exactly both aligned windows on verified base pages.
+      - name: sparse_access
+        description: |
+          A sparse reader can leave many of the PTEs installed by fault-around unused.
+          Shorter windows save mapping work but can cause extra faults when the reader
+          also visits nearby pages. The balance depends on their spacing and density.
+        workload: mmap_workload (warm sparse scan)
+        benchmark_protocol: docs/do_fault_around.md#sparse_access
+        benchmarks:
+          - case_file: testcases/do_fault_around/sparse_access/fixed_stride.yaml
+            case_type: workload_dependent
+            workload: sparse
+            qualifies_when: |
+              A wider window installs more unused entries and raises CPU time for the
+              same sparse mmap reads of a warm file, with zero reclaim.
+          - case_file: testcases/do_fault_around/sparse_access/irregular.yaml
+            case_type: workload_dependent
+            workload: C loads of isolated pages with variable spacing and offsets
+            qualifies_when: |
+              Each selected window has one demand page and at least one untouched window separates successive selections in file order.
+              Full mapped windows with unused neighbors establish the signature. Measure CPU cost separately.
+          - case_file: testcases/do_fault_around/sparse_access/clustered.yaml
+            case_type: workload_dependent
+            workload: C loads of fixed-length consecutive runs at seeded random locations
+            qualifies_when: |
+              Each group fits inside one window. Compare the faults and mapping cost at the group width and at narrower and wider widths.
+              Full mapped windows with unused neighbors establish the signature. Measure CPU cost separately.
+          - case_file: testcases/do_fault_around/sparse_access/dispersed_intra_window.yaml
+            case_type: workload_dependent
+            workload: C loads of randomly selected nonadjacent pages in each window
+            qualifies_when: |
+              The reader skips pages between demands in the same window. Check whether extra faults outweigh the savings from a smaller mapping.
+              Full mapped windows with unused neighbors establish the signature. Measure CPU cost separately.
+          - case_file: testcases/do_fault_around/sparse_access/variable_density.yaml
+            case_type: workload_dependent
+            workload: C loads of groups of different lengths at seeded random locations
+            qualifies_when: |
+              The histogram includes every configured group length. A fixed width can cover short and long groups with different costs.
+              Full mapped windows with unused neighbors establish the signature. Measure CPU cost separately.
+      - name: dense_access
+        description: |
+          Insufficient mapping coverage occurs when the fault-around window
+          is too narrow to exploit spatial locality. The reader incurs avoidable
+          minor faults on cached pages and pays a higher execution cost.
+          Dense access can expose this decision. A wider window may also cross
+          a gap and install unused entries. Require fewer faults and a reproducible
+          cost reduction for the same ordered demand.
+          These classifications describe the default inputs. An experiment
+          must establish the performance consequence separately.
+        workload: mmap_workload (warm dense scans)
+        benchmark_protocol: docs/do_fault_around.md#dense_access
+        benchmarks:
+          - case_file: testcases/do_fault_around/dense_access/forward.yaml
+            case_type: workload_dependent
+            evaluation_scope: single_anomaly
+            reporting_group: continuous
+            access_pattern: {spatial_demand: dense, access_order: forward, run_length: full_file, placement: aligned}
+            workload: every base page of a warm mmap file touched once in ascending order
+            qualifies_when: |
+              The reader consumes all pages in adjacent reference windows.
+              Require fewer minor faults and lower reader CPU per touch than native on the same input.
+          - case_file: testcases/do_fault_around/dense_access/backward.yaml
+            case_type: workload_dependent
+            evaluation_scope: single_anomaly
+            reporting_group: continuous
+            access_pattern: {spatial_demand: dense, access_order: backward, run_length: full_file, placement: aligned}
+            workload: C loads of every page in descending file order
+            qualifies_when: |
+              Verify a continuous descending sweep and fully read neighboring windows.
+              Require fewer faults and lower reader CPU per touch than native on the same input.
+          - case_file: testcases/do_fault_around/dense_access/clustered.yaml
+            case_type: workload_dependent
+            evaluation_scope: single_anomaly
+            reporting_group: aligned_clusters
+            access_pattern: {spatial_demand: dense, access_order: forward, run_length: fixed, placement: aligned}
+            workload: C loads of 64 consecutive pages at a seeded 64-page boundary in each 256-page region
+            qualifies_when: |
+              Each run covers four full 16-page windows and fits in one aligned 64-page window.
+              Require fewer faults and lower reader CPU per touch than native on the same input.
+          - case_file: testcases/do_fault_around/dense_access/shuffled.yaml
+            case_type: workload_dependent
+            evaluation_scope: single_anomaly
+            reporting_group: continuous
+            access_pattern: {spatial_demand: dense, access_order: shuffled, run_length: full_file, placement: aligned}
+            workload: C loads of all pages in a different seeded permutation within each 64-page region
+            qualifies_when: |
+              Check complete neighboring windows by file offset and verify the within-region permutation.
+              Require fewer faults and lower reader CPU per touch than native on the same input.
+          - case_file: testcases/do_fault_around/dense_access/shuffled_clusters.yaml
+            case_type: workload_dependent
+            evaluation_scope: single_anomaly
+            reporting_group: aligned_clusters
+            access_pattern: {spatial_demand: dense, access_order: shuffled, run_length: fixed, placement: aligned}
+            workload: C loads of the same aligned 64-page clusters in shuffled order, with gaps
+            qualifies_when: |
+              Verify the same page set as clustered, in a different order within each run.
+              Require fewer faults and lower reader CPU per touch than native on the same input.
+          - case_file: testcases/do_fault_around/dense_access/variable_density.yaml
+            case_type: workload_dependent
+            evaluation_scope: single_anomaly
+            reporting_group: aligned_variable
+            access_pattern: {spatial_demand: dense, access_order: forward, run_length: variable, placement: aligned}
+            workload: C loads of seeded runs of 32, 64, 128 and 256 pages, each aligned to its length in a 512-page region
+            qualifies_when: |
+              Verify zero splits at each run’s own width. Count unused mappings at fixed widths.
+              Require fewer faults and lower reader CPU per touch than native on the same input.
+    interactions:
+      - name: contended_pte_holes
+        description: |
+          Four readers encounter partially populated windows in one PTE table.
+          Examining already mapped pages under the lock may delay other readers.
+          Use independent tables to measure how much narrowing helps without contention.
+        benchmark_protocol: docs/do_fault_around.md#interactions
+        benchmarks:
+          - case_file: testcases/do_fault_around/interactions/contended_pte_holes.yaml
+            case_type: os_state_dependent
+            evaluation_scope: interaction
+            reporting_group: contended_pte_holes
+            anomalies: [redundant_scanning, pte_lock_contention]
+            access_pattern: {spatial_demand: dense, access_order: sequential, pte_layout: contiguous_holes}
+            workload: Four synchronized readers each read 128 pages with offsets 8 through 11 absent in each 16-page window
+            qualifies_when: |
+              Check initial and final PTEs and compare the change in throughput under
+              both layouts at matched fault counts. Attribute contention separately
+              with lock observations. Reader overlap alone cannot establish a lock wait.
+      - name: sparse_dense
+        description: |
+          A single reader visits dense and sparse regions in one file mapping.
+          Both visit eight 16-page windows per region, using 128 and eight pages
+          respectively. Each starting offset occurs equally often in both streams.
+          Compare the same regions in sustained phases and in alternation.
+        benchmark_protocol: docs/do_fault_around.md#interactions
+        benchmarks:
+          - case_file: testcases/do_fault_around/interactions/sparse_dense_phased.yaml
+            case_type: workload_dependent
+            evaluation_scope: interaction
+            reporting_group: sparse_dense
+            anomalies: [sparse_access, dense_access]
+            access_pattern: {spatial_demand: mixed, access_order: phased}
+            workload: Dense first quarter, sparse middle half, dense last quarter in visit order
+            qualifies_when: |
+              Check demand, mapping utilization and faults by region. Compare CPU per touch
+              across policies and inspect both switches in each separate diagnostic replay.
+          - case_file: testcases/do_fault_around/interactions/sparse_dense_interleaved.yaml
+            case_type: workload_dependent
+            evaluation_scope: interaction
+            reporting_group: sparse_dense
+            anomalies: [sparse_access, dense_access]
+            access_pattern: {spatial_demand: mixed, access_order: interleaved}
+            workload: Alternate one dense and one sparse region, preserving the order within each stream
+            qualifies_when: |
+              Match the demanded page set with the phased scan and verify a switch at every
+              boundary. Compare whole-scan CPU per touch and costs in each switch direction.
+      - name: dense_access_misaligned_window
+        description: |
+          Each run fills adjacent 16-page windows. Widening the window can reduce
+          faults but also split a run across wider boundaries and map unused pages.
+          Compare each reader with its aligned counterpart at the same widths.
+        benchmark_protocol: docs/do_fault_around.md#interactions
+        benchmarks:
+          - case_file: testcases/do_fault_around/interactions/clustered_mixed_alignment.yaml
+            case_type: workload_dependent
+            evaluation_scope: interaction
+            reporting_group: mixed_alignment
+            anomalies: [dense_access, misaligned_window]
+            access_pattern: {spatial_demand: dense, access_order: forward, run_length: fixed, placement: mixed_alignment}
+            aligned_reference: do_fault_around/dense_access/clustered
+            workload: C loads of 64 pages in order per 256-page region, starting on a seeded 16-page boundary
+            qualifies_when: |
+              Verify full reference windows and runs that split at their own width.
+              Compare unused mappings, minor faults and CPU per touch against the aligned reference at both widths.
+          - case_file: testcases/do_fault_around/interactions/shuffled_clusters_mixed_alignment.yaml
+            case_type: workload_dependent
+            evaluation_scope: interaction
+            reporting_group: mixed_alignment
+            anomalies: [dense_access, misaligned_window]
+            access_pattern: {spatial_demand: dense, access_order: shuffled, run_length: fixed, placement: mixed_alignment}
+            aligned_reference: do_fault_around/dense_access/shuffled_clusters
+            workload: C loads of the same 64 pages per 256-page region in shuffled order, starting on a seeded 16-page boundary
+            qualifies_when: |
+              Verify full reference windows and runs that split at their own width.
+              Compare unused mappings, minor faults and CPU per touch against the aligned reference at both widths.
+          - case_file: testcases/do_fault_around/interactions/variable_density_mixed_alignment.yaml
+            case_type: workload_dependent
+            evaluation_scope: interaction
+            reporting_group: mixed_alignment
+            anomalies: [dense_access, misaligned_window]
+            access_pattern: {spatial_demand: dense, access_order: forward, run_length: variable, placement: mixed_alignment}
+            aligned_reference: do_fault_around/dense_access/variable_density
+            workload: C loads of 32, 64, 128 or 256 pages per 512-page region, starting on a seeded 16-page boundary
+            qualifies_when: |
+              Verify full reference windows and runs that split at their own width.
+              Compare unused mappings, minor faults and CPU per touch against the aligned reference at both widths.

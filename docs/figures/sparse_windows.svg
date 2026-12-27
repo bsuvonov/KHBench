@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="966" height="458" viewBox="0 0 966 458" role="img" aria-labelledby="title desc">
+  <title id="title">Five sparse access patterns</title>
+  <desc id="desc">Fixed stride selects pages 8, 72, 136 and 200 in the first four regions.
+    The other rows show irregular, clustered, dispersed and variable-density reads.
+    Yellow marks demand and blue marks unused neighbors in each selected 16-page window.
+    The example uses seed 42 and a 32,768-page file.</desc>
+  <rect width="966" height="458" fill="white"/>
+  <defs>
+    <rect id="bg" width="176" height="25" fill="#cef0f6"/>
+    <path id="grid" d="M0 0H176V25H0Z M11 0V25 M22 0V25 M33 0V25 M44 0V25 M55 0V25 M66 0V25 M77 0V25 M88 0V25 M99 0V25 M110 0V25 M121 0V25 M132 0V25 M143 0V25 M154 0V25 M165 0V25" fill="none" stroke="#476477" stroke-width="0.9"/>
+    <rect id="read" width="11" height="25" fill="#ffcc55"/>
+    <g id="fixed-window">
+      <use xlink:href="#bg"/>
+      <use xlink:href="#read" x="88"/>
+      <use xlink:href="#grid"/>
+    </g>
+  </defs>
+  <g font-family="DejaVu Sans, sans-serif" font-size="14" fill="#233f53">
+    <text x="18" y="28" font-size="16" font-weight="bold">First four selected windows in file order</text>
+    <rect x="548" y="14" width="18" height="16" fill="#ffcc55" stroke="#476477"/>
+    <text x="575" y="28">Read</text>
+    <rect x="649" y="14" width="18" height="16" fill="#cef0f6" stroke="#476477"/>
+    <text x="676" y="28">Mapped but unused at width 16</text>
+    <g transform="translate(0 77)">
+      <text x="18" y="17" font-weight="bold">Fixed stride</text>
+      <g font-size="13" text-anchor="middle">
+        <g transform="translate(162 0)">
+          <text x="88" y="-8">Pages 0–15</text>
+          <use xlink:href="#fixed-window"/>
+        </g>
+        <g transform="translate(365 0)">
+          <text x="88" y="-8">Pages 64–79</text>
+          <use xlink:href="#fixed-window"/>
+        </g>
+        <g transform="translate(568 0)">
+          <text x="88" y="-8">Pages 128–143</text>
+          <use xlink:href="#fixed-window"/>
+        </g>
+        <g transform="translate(771 0)">
+          <text x="88" y="-8">Pages 192–207</text>
+          <use xlink:href="#fixed-window"/>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(0 155)">
+      <text x="18" y="17" font-weight="bold">Irregular</text>
+      <g transform="translate(162 0)">
+        <text x="88" y="-8" text-anchor="middle" font-size="13">Pages 0–15</text>
+        <use xlink:href="#bg"/>
+        <use xlink:href="#read" x="132"/>
+        <use xlink:href="#grid"/>
+      </g>
+      <g transform="translate(365 0)">
+        <text x="88" y="-8" text-anchor="middle" font-size="13">Pages 48–63</text>
+        <use xlink:href="#bg"/>
+        <use xlink:href="#read" x="44"/>
+        <use xlink:href="#grid"/>
+      </g>
+      <g transform="translate(568 0)">
+        <text x="88" y="-8" text-anchor="middle" font-size="13">Pages 112–127</text>
+        <use xlink:href="#bg"/>
+        <use xlink:href="#read" x="33"/>
+        <use xlink:href="#grid"/>
+      </g>
+      <g transform="translate(771 0)">
+        <text x="88" y="-8" text-anchor="middle" font-size="13">Pages 160–175</text>
+        <use xlink:href="#bg"/>
+        <use xlink:href="#read" x="33"/>
+        <use xlink:href="#grid"/>
+      </g>
+    </g>
+    <g transform="translate(0 233)">
+      <text x="18" y="17" font-weight="bold">Clustered</text>
+      <g transform="translate(162 0)">
+        <text x="88" y="-8" text-anchor="middle" font-size="13">Pages 0–15</text>
+        <use xlink:href="#bg"/>
+        <use xlink:href="#read" x="77"/>
+        <use xlink:href="#read" x="88"/>
+        <use xlink:href="#read" x="99"/>
+        <use xlink:href="#read" x="110"/>
+        <use xlink:href="#grid"/>
+      </g>
+      <g transform="translate(365 0)">
+        <text x="88" y="-8" text-anchor="middle" font-size="13">Pages 48–63</text>
+        <use xlink:href="#bg"/>
+        <use xlink:href="#read" x="44"/>
+        <use xlink:href="#read" x="55"/>
+        <use xlink:href="#read" x="66"/>
+        <use xlink:href="#read" x="77"/>
+        <use xlink:href="#grid"/>
+      </g>
+      <g transform="translate(568 0)">
+        <text x="88" y="-8" text-anchor="middle" font-size="13">Pages 112–127</text>
+        <use xlink:href="#bg"/>
+        <use xlink:href="#read" x="99"/>
+        <use xlink:href="#read" x="110"/>
+        <use xlink:href="#read" x="121"/>
+        <use xlink:href="#read" x="132"/>
+        <use xlink:href="#grid"/>
+      </g>
+      <g transform="translate(771 0)">
+        <text x="88" y="-8" text-anchor="middle" font-size="13">Pages 160–175</text>
+        <use xlink:href="#bg"/>
+        <use xlink:href="#read" x="132"/>
+        <use xlink:href="#read" x="143"/>
+        <use xlink:href="#read" x="154"/>
+        <use xlink:href="#read" x="165"/>
+        <use xlink:href="#grid"/>
+      </g>
+    </g>
+    <g transform="translate(0 311)">
+      <text x="18" y="17" font-weight="bold">Dispersed</text>
+      <g transform="translate(162 0)">
+        <text x="88" y="-8" text-anchor="middle" font-size="13">Pages 0–15</text>
+        <use xlink:href="#bg"/>
+        <use xlink:href="#read" x="66"/>
+        <use xlink:href="#read" x="88"/>
+        <use xlink:href="#read" x="154"/>
+        <use xlink:href="#grid"/>
+      </g>
+      <g transform="translate(365 0)">
+        <text x="88" y="-8" text-anchor="middle" font-size="13">Pages 16–31</text>
+        <use xlink:href="#bg"/>
+        <use xlink:href="#read" x="0"/>
+        <use xlink:href="#read" x="55"/>
+        <use xlink:href="#read" x="165"/>
+        <use xlink:href="#grid"/>
+      </g>
+      <g transform="translate(568 0)">
+        <text x="88" y="-8" text-anchor="middle" font-size="13">Pages 32–47</text>
+        <use xlink:href="#bg"/>
+        <use xlink:href="#read" x="55"/>
+        <use xlink:href="#read" x="88"/>
+        <use xlink:href="#read" x="110"/>
+        <use xlink:href="#grid"/>
+      </g>
+      <g transform="translate(771 0)">
+        <text x="88" y="-8" text-anchor="middle" font-size="13">Pages 48–63</text>
+        <use xlink:href="#bg"/>
+        <use xlink:href="#read" x="11"/>
+        <use xlink:href="#read" x="44"/>
+        <use xlink:href="#read" x="88"/>
+        <use xlink:href="#grid"/>
+      </g>
+    </g>
+    <g transform="translate(0 389)">
+      <text x="18" y="17" font-weight="bold">Variable density</text>
+      <g transform="translate(162 0)">
+        <text x="88" y="-8" text-anchor="middle" font-size="13">Pages 0–15</text>
+        <use xlink:href="#bg"/>
+        <use xlink:href="#read" x="33"/>
+        <use xlink:href="#read" x="44"/>
+        <use xlink:href="#read" x="55"/>
+        <use xlink:href="#read" x="66"/>
+        <use xlink:href="#read" x="77"/>
+        <use xlink:href="#read" x="88"/>
+        <use xlink:href="#read" x="99"/>
+        <use xlink:href="#read" x="110"/>
+        <use xlink:href="#grid"/>
+      </g>
+      <g transform="translate(365 0)">
+        <text x="88" y="-8" text-anchor="middle" font-size="13">Pages 64–79</text>
+        <use xlink:href="#bg"/>
+        <use xlink:href="#read" x="110"/>
+        <use xlink:href="#read" x="121"/>
+        <use xlink:href="#read" x="132"/>
+        <use xlink:href="#read" x="143"/>
+        <use xlink:href="#grid"/>
+      </g>
+      <g transform="translate(568 0)">
+        <text x="88" y="-8" text-anchor="middle" font-size="13">Pages 128–143</text>
+        <use xlink:href="#bg"/>
+        <use xlink:href="#read" x="110"/>
+        <use xlink:href="#read" x="121"/>
+        <use xlink:href="#grid"/>
+      </g>
+      <g transform="translate(771 0)">
+        <text x="88" y="-8" text-anchor="middle" font-size="13">Pages 176–191</text>
+        <use xlink:href="#bg"/>
+        <use xlink:href="#read" x="33"/>
+        <use xlink:href="#grid"/>
+      </g>
+    </g>
+    <text x="18" y="444" font-size="13">Each cell is one page. Readers shuffle the groups and read the selected pages within each group in ascending order.</text>
+  </g>
+</svg>

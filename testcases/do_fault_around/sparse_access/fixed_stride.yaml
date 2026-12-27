@@ -1,0 +1,20 @@
+former_case: excessive_mapping_overhead
+measurement: mapping_cost
+mapping: {advice: random}
+resources:
+  memory_budget: {source: auto, fraction_of_ram: 0.32, min: 4GiB, max: 40GiB}
+workloads:
+  sparse:
+    generator: mmap_workload
+    file_size_fraction: 0.20
+    stride_pages: 64
+    target_offset_pages: 8
+    pages_per_region: 1
+    access_order: shuffled
+    seed: 42
+platform: {userspace_bits: 64}
+scales:
+  small: {resources: {memory_budget: {min: 10GiB, max: 10GiB}}}
+  medium: {resources: {memory_budget: {min: 20GiB, max: 20GiB}}}
+  large: {resources: {memory_budget: {min: 40GiB, max: 40GiB}}}
+passes_by_scale: {small: 56, medium: 90, large: 144}

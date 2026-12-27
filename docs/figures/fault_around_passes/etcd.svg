@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="166" viewBox="0 0 1000 166" role="img" aria-labelledby="title desc">
+<title id="title">etcd mixed traffic and physical compaction</title>
+<desc id="desc">Four paced clients issue reads and writes after seeding. Compaction overlaps traffic near the end. The runner verifies the final store.</desc>
+<g font-family="DejaVu Sans, sans-serif" fill="#233f53" data-testcases="applications/etcd">
+<rect width="1000" height="166" fill="white"/>
+<text x="22" y="31" font-size="21" font-weight="bold">etcd mixed traffic</text>
+<text x="22" y="56" font-size="15" fill="#476477">Four local clients share a single member at a combined target of 160 requests/s.</text>
+<rect x="22" y="78" width="164" height="55" fill="#c2ebf4"/>
+<rect x="186" y="78" width="555" height="55" fill="#ffcc55"/>
+<rect x="741" y="78" width="95" height="55" fill="#ffe4a0"/>
+<rect x="836" y="78" width="142" height="55" fill="#edf2f5"/>
+<g text-anchor="middle" font-size="14">
+<text x="104" y="102">Seed a fresh store</text><text x="104" y="121">2,048 objects</text>
+<text x="463" y="102">Point reads, namespace lists and updates</text><text x="463" y="121">300 seconds before compaction</text>
+<text x="788" y="102">Continue</text><text x="788" y="121">10 seconds</text>
+<text x="907" y="102">Verify the store</text><text x="907" y="121">Outside timing</text>
+<text x="741" y="154">Start physical compaction</text>
+</g>
+<path d="M741 73v64" stroke="#476477" stroke-width="2"/>
+</g>
+</svg>

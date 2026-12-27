@@ -1,0 +1,15 @@
+base_case: do_fault_around/redundant_scanning/single_hole
+folio_orders: [0, 2, 4, 6]
+workloads:
+  sparse:
+    generator: mmap_workload
+    file_size_fraction: 1.0
+    stride_pages: 16
+    target_offset_pages: 0
+    pages_per_region: all
+    access_order: sequential
+    pte_layout: contiguous
+    present_pages: 12
+    hole_start: 8
+    seed: 42
+passes_by_scale: {small: 368, medium: 572, large: 904}

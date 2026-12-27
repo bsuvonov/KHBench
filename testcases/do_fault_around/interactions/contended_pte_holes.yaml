@@ -1,0 +1,4 @@
+base_case: do_fault_around/pte_lock_contention/mixed_readers
+readers: {dense: 4, sparse: 0, sparse_vma_pages: 0, arrival: synchronized, stagger_ns: 0,
+          pte_layout: contiguous_holes}
+passes_by_scale: {small: 64, medium: 64, large: 64}

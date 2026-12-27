@@ -1,0 +1,12 @@
+base_case: do_fault_around/normal/tile_column
+workloads:
+  sparse:
+    generator: mmap_workload
+    file_size_fraction: 1.0
+    stride_tiles: 16
+    target_offset_pages: 0
+    pages_per_region: native
+    access_order: sequential
+    seed: 42
+    tile_pattern: reverse_tile
+passes_by_scale: {small: 2774, medium: 4259, large: 6661}

@@ -1,0 +1,13 @@
+measurement: mapping_cost
+platform: {userspace_bits: 64}
+mapping: {advice: normal, tile_column: true}
+resources:
+  memory_budget: {source: auto, fraction_of_ram: 0.05, min: 16MiB, max: 128MiB}
+workloads:
+  sparse: {generator: mmap_workload, file_size_fraction: 1.0, stride_tiles: 16,
+           target_offset_pages: 0, pages_per_region: native, access_order: sequential, seed: 42}
+scales:
+  small: {resources: {memory_budget: {min: 128MiB, max: 128MiB}}}
+  medium: {resources: {memory_budget: {min: 256MiB, max: 256MiB}}}
+  large: {resources: {memory_budget: {min: 512MiB, max: 512MiB}}}
+passes_by_scale: {small: 2974, medium: 4723, large: 7416}

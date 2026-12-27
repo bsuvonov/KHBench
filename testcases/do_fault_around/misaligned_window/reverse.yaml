@@ -1,0 +1,6 @@
+base_case: do_fault_around/misaligned_window/forward
+workloads:
+  sparse: {generator: mmap_workload, file_size_fraction: 1.0, stride_pages: 64,
+           target_offset_pages: random, pages_per_region: 16, access_order: sequential,
+           page_order: reverse, seed: 42}
+passes_by_scale: {small: 1632, medium: 2686, large: 4128}

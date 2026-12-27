@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="680" height="216" viewBox="0 0 680 216" role="img" aria-labelledby="title desc">
+  <title id="title">Page demand in one column of a tiled raster</title>
+  <desc id="desc">The reader touches sixteen contiguous pages, skips 240 pages and repeats. An aligned native window covers exactly the selected tile. A 32-page window also maps an unused tile.</desc>
+  <defs>
+    <pattern id="pages" width="8" height="28" patternUnits="userSpaceOnUse"><path d="M0 0V28" stroke="#536879" stroke-width="1"/></pattern>
+    <g id="tile"><rect width="128" height="28" fill="#a6cee3"/><rect width="128" height="28" fill="url(#pages)" stroke="#425866"/></g>
+    <g id="unused"><rect width="128" height="28" fill="#f1f1f1"/><rect width="128" height="28" fill="url(#pages)" stroke="#55616a"/></g>
+  </defs>
+  <rect width="680" height="216" fill="white"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#222" font-size="14">
+    <text x="18" y="24" font-weight="bold">Warm raster in file order</text>
+    <text x="54" y="55">Row 0 · tile 0</text><text x="210" y="55">tile 1</text><text x="360" y="55">tiles 2–15</text><text x="510" y="55">Row 1 · tile 0</text>
+    <use xlink:href="#tile" x="32" y="66"/><use xlink:href="#unused" x="160" y="66"/><text x="385" y="86">···</text><use xlink:href="#tile" x="488" y="66"/>
+    <path d="M32 100v8h128v-8" fill="none" stroke="#21618c" stroke-width="2"/><text x="35" y="128">Native · 16 pages</text>
+    <path d="M32 138v8h256v-8" fill="none" stroke="#a84922" stroke-width="2"/><text x="35" y="166">32-page window · 16 unused entries</text>
+    <text x="18" y="197"><tspan font-weight="bold">Microbenchmark</tspan>    One byte per selected page</text>
+  </g>
+</svg>

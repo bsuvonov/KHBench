@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 976 510" width="976" height="510" role="img" aria-labelledby="title desc">
+  <title id="title">How placement changes the work per fault</title>
+  <desc id="desc">Ordered and shuffled clusters touch the same pages. A 64-page window covers an aligned run with one fault. Two windows cover the run starting at page 112, mapping 64 extra pages. Below, each of four run lengths has both an aligned and a mixed position, relative to its own 512-page region.</desc>
+  <defs>
+    <pattern id="grid" width="20" height="22" patternUnits="userSpaceOnUse">
+      <rect width="20" height="22" fill="none" stroke="#476477" stroke-width="1.2"/>
+    </pattern>
+    <g id="cells">
+      <rect width="640" height="22" fill="url(#grid)" stroke="#476477"/>
+    </g>
+    <pattern id="wide" width="40" height="22" patternUnits="userSpaceOnUse">
+      <rect width="40" height="22" fill="none" stroke="#476477" stroke-width="1.2"/>
+    </pattern>
+    <g id="cluster">
+      <rect width="640" height="22" fill="url(#wide)" stroke="#476477"/>
+      <path d="M0 -4v30M160 -4v30M320 -4v30M480 -4v30M640 -4v30" stroke="#233f53" stroke-width="2"/>
+    </g>
+    <rect id="region" width="640" height="22" fill="#cef0f6"/>
+  </defs>
+  <rect width="976" height="510" fill="white"/>
+  <g font-family="DejaVu Sans,sans-serif" fill="#233f53" font-size="14">
+    <text x="20" y="29" font-size="18" font-weight="bold">Clustered and shuffled clusters</text>
+    <rect x="426" y="15" width="20" height="14" fill="#ffcc55" stroke="#476477"/>
+    <text x="455" y="28">Read</text>
+    <rect x="521" y="15" width="20" height="14" fill="#f4b8ac" stroke="#476477"/>
+    <text x="550" y="28">Mapped but unused</text>
+    <rect x="756" y="15" width="20" height="14" fill="#cef0f6" stroke="#476477"/>
+    <text x="785" y="28">Untouched</text>
+    <path d="M20 45H956M20 207H956" stroke="#bacad2"/>
+    <g transform="translate(184 69)" text-anchor="middle">
+      <text>0</text><text x="160">64</text><text x="320">128</text>
+      <text x="480">192</text><text x="640">256</text>
+    </g>
+    <text x="20" y="102" font-weight="bold">Aligned</text>
+    <text x="20" y="151" font-weight="bold">Mixed</text>
+    <g transform="translate(184 85)">
+      <use xlink:href="#region"/>
+      <rect x="480" width="160" height="22" fill="#ffcc55"/>
+      <use xlink:href="#cluster"/>
+    </g>
+    <g transform="translate(184 134)">
+      <use xlink:href="#region"/>
+      <rect x="160" width="320" height="22" fill="#f4b8ac"/>
+      <rect x="280" width="160" height="22" fill="#ffcc55"/>
+      <use xlink:href="#cluster"/>
+    </g>
+    <text x="849" y="102">1 fault</text><text x="849" y="151">2 faults</text>
+    <text x="184" y="188">Width 64 pages. The first run spans 192–255 or 112–175. Dark ticks mark window boundaries.</text>
+    <text x="20" y="239" font-size="18" font-weight="bold">Variable density</text>
+    <text x="258" y="238">Demand only. Each cell represents 16 pages of a 512-page region.</text>
+    <g transform="translate(184 266)" text-anchor="middle">
+      <text>0</text><text x="160">128</text><text x="320">256</text>
+      <text x="480">384</text><text x="640">512</text>
+    </g>
+    <g transform="translate(184 279)">
+      <g><use xlink:href="#region"/><rect x="320" width="320" height="22" fill="#ffcc55"/><use xlink:href="#cells"/></g>
+      <g transform="translate(0 25)"><use xlink:href="#region"/><rect x="480" width="160" height="22" fill="#ffcc55"/><use xlink:href="#cells"/></g>
+      <g transform="translate(0 50)"><use xlink:href="#region"/><rect x="240" width="80" height="22" fill="#ffcc55"/><use xlink:href="#cells"/></g>
+      <g transform="translate(0 75)"><use xlink:href="#region"/><rect x="400" width="40" height="22" fill="#ffcc55"/><use xlink:href="#cells"/></g>
+    </g>
+    <g transform="translate(184 394)">
+      <g><use xlink:href="#region"/><rect x="60" width="320" height="22" fill="#ffcc55"/><use xlink:href="#cells"/></g>
+      <g transform="translate(0 25)"><use xlink:href="#region"/><rect x="400" width="160" height="22" fill="#ffcc55"/><use xlink:href="#cells"/></g>
+      <g transform="translate(0 50)"><use xlink:href="#region"/><rect x="180" width="80" height="22" fill="#ffcc55"/><use xlink:href="#cells"/></g>
+      <g transform="translate(0 75)"><use xlink:href="#region"/><rect x="480" width="40" height="22" fill="#ffcc55"/><use xlink:href="#cells"/></g>
+    </g>
+    <text x="20" y="332" font-weight="bold">Aligned</text>
+    <text x="20" y="447" font-weight="bold">Mixed</text>
+    <g id="lengths" transform="translate(849 296)">
+      <text>256 pages</text><text y="25">128 pages</text><text y="50">64 pages</text><text y="75">32 pages</text>
+    </g>
+    <use xlink:href="#lengths" y="115"/>
+  </g>
+</svg>

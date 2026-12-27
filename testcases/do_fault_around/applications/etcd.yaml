@@ -1,0 +1,7 @@
+measurement: etcd_application
+repetitions: 1
+workloads:
+  application:
+    generator: etcd_application
+    interval_s: 300
+    after_s: 10

@@ -1,0 +1,24 @@
+measurement: mapping_cost
+folio_orders: [0, 2, 4, 6]
+former_case: partial_window
+platform: {userspace_bits: 64}
+mapping: {advice: random}
+resources:
+  memory_budget: {source: auto, fraction_of_ram: 0.025, min: 16MiB, max: 128MiB}
+workloads:
+  sparse:
+    generator: mmap_workload
+    file_size_fraction: 1.0
+    stride_pages: 16
+    target_offset_pages: 0
+    pages_per_region: all
+    access_order: sequential
+    pte_layout: contiguous
+    present_pages: 15
+    hole_start: 8
+    seed: 42
+scales:
+  small: {resources: {memory_budget: {min: 128MiB, max: 128MiB}}}
+  medium: {resources: {memory_budget: {min: 256MiB, max: 256MiB}}}
+  large: {resources: {memory_budget: {min: 512MiB, max: 512MiB}}}
+passes_by_scale: {small: 453, medium: 722, large: 1101}

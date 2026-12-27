@@ -1,0 +1,3 @@
+base_case: do_fault_around/pte_lock_contention/mixed_readers
+readers: {dense: 3, sparse: 1, sparse_vma_pages: 1, arrival: synchronized, stagger_ns: 0}
+passes_by_scale: {small: 482, medium: 907, large: 1446}

@@ -1,0 +1,6 @@
+base_case: do_fault_around/sparse_access/irregular
+workloads:
+  sparse: {generator: mmap_workload, file_size_fraction: 1.0, sparse_pattern: clustered,
+           sparse_window_pages: 16, stride_pages: 64, target_offset_pages: random, pages_per_region: 4,
+           access_order: shuffled, seed: 42}
+passes_by_scale: {small: 923, medium: 1450, large: 2204}

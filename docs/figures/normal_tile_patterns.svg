@@ -1,0 +1,328 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="388" viewBox="0 0 800 388" role="img" aria-labelledby="title desc">
+  <title id="title">Page sequences in five warm raster patterns</title>
+  <desc id="desc">Each row shows one of five patterns across three raster rows. Blue cells are demanded pages within one tile. Gray cells are untouched. Numbers in the first tile give local read order. Irregular tiles have varying gaps. Variable density includes a fourth tile with sixteen touches.</desc>
+  <rect width="800" height="388" fill="#fff"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#222">
+    <text x="20" y="30" font-size="17" font-weight="bold">Selected pages in a warm file</text>
+    <text x="277" y="59" font-size="13">Raster row 0</text>
+    <text x="451" y="59" font-size="13">Raster row 1</text>
+    <text x="625" y="59" font-size="13">Raster row 2</text>
+    <text x="20" y="87" font-size="15" font-weight="bold">Forward tile</text>
+    <text x="20" y="107" font-size="12">Consecutive ascending</text>
+    <rect x="255" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="259.5" y="89" text-anchor="middle" font-size="7">1</text>
+    <rect x="264" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="268.5" y="89" text-anchor="middle" font-size="7">2</text>
+    <rect x="273" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="277.5" y="89" text-anchor="middle" font-size="7">3</text>
+    <rect x="282" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="286.5" y="89" text-anchor="middle" font-size="7">4</text>
+    <rect x="291" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="295.5" y="89" text-anchor="middle" font-size="7">5</text>
+    <rect x="300" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="304.5" y="89" text-anchor="middle" font-size="7">6</text>
+    <rect x="309" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="313.5" y="89" text-anchor="middle" font-size="7">7</text>
+    <rect x="318" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="322.5" y="89" text-anchor="middle" font-size="7">8</text>
+    <rect x="327" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="331.5" y="89" text-anchor="middle" font-size="7">9</text>
+    <rect x="336" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="340.5" y="89" text-anchor="middle" font-size="7">10</text>
+    <rect x="345" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="349.5" y="89" text-anchor="middle" font-size="7">11</text>
+    <rect x="354" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="358.5" y="89" text-anchor="middle" font-size="7">12</text>
+    <rect x="363" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="367.5" y="89" text-anchor="middle" font-size="7">13</text>
+    <rect x="372" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="376.5" y="89" text-anchor="middle" font-size="7">14</text>
+    <rect x="381" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="385.5" y="89" text-anchor="middle" font-size="7">15</text>
+    <rect x="390" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="394.5" y="89" text-anchor="middle" font-size="7">16</text>
+    <text x="255" y="112" font-size="11">Tile 0 · 16 touches</text>
+    <rect x="429" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="438" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="447" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="456" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="465" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="474" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="483" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="492" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="501" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="510" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="519" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="528" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="537" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="546" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="555" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="564" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="429" y="112" font-size="11">Tile 0 · 16 touches</text>
+    <rect x="603" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="612" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="621" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="630" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="639" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="648" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="657" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="666" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="675" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="684" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="693" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="702" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="711" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="720" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="729" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="738" y="76" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="603" y="112" font-size="11">Tile 0 · 16 touches</text>
+    <text x="20" y="142" font-size="15" font-weight="bold">Reverse tile</text>
+    <text x="20" y="162" font-size="12">Consecutive descending</text>
+    <rect x="255" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="259.5" y="144" text-anchor="middle" font-size="7">16</text>
+    <rect x="264" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="268.5" y="144" text-anchor="middle" font-size="7">15</text>
+    <rect x="273" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="277.5" y="144" text-anchor="middle" font-size="7">14</text>
+    <rect x="282" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="286.5" y="144" text-anchor="middle" font-size="7">13</text>
+    <rect x="291" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="295.5" y="144" text-anchor="middle" font-size="7">12</text>
+    <rect x="300" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="304.5" y="144" text-anchor="middle" font-size="7">11</text>
+    <rect x="309" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="313.5" y="144" text-anchor="middle" font-size="7">10</text>
+    <rect x="318" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="322.5" y="144" text-anchor="middle" font-size="7">9</text>
+    <rect x="327" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="331.5" y="144" text-anchor="middle" font-size="7">8</text>
+    <rect x="336" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="340.5" y="144" text-anchor="middle" font-size="7">7</text>
+    <rect x="345" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="349.5" y="144" text-anchor="middle" font-size="7">6</text>
+    <rect x="354" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="358.5" y="144" text-anchor="middle" font-size="7">5</text>
+    <rect x="363" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="367.5" y="144" text-anchor="middle" font-size="7">4</text>
+    <rect x="372" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="376.5" y="144" text-anchor="middle" font-size="7">3</text>
+    <rect x="381" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="385.5" y="144" text-anchor="middle" font-size="7">2</text>
+    <rect x="390" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="394.5" y="144" text-anchor="middle" font-size="7">1</text>
+    <text x="255" y="167" font-size="11">Tile 0 · 16 touches</text>
+    <rect x="429" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="438" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="447" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="456" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="465" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="474" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="483" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="492" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="501" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="510" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="519" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="528" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="537" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="546" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="555" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="564" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="429" y="167" font-size="11">Tile 0 · 16 touches</text>
+    <rect x="603" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="612" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="621" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="630" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="639" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="648" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="657" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="666" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="675" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="684" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="693" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="702" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="711" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="720" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="729" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="738" y="131" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="603" y="167" font-size="11">Tile 0 · 16 touches</text>
+    <text x="20" y="197" font-size="15" font-weight="bold">Shuffled tile</text>
+    <text x="20" y="217" font-size="12">Seeded page permutation</text>
+    <rect x="255" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="259.5" y="199" text-anchor="middle" font-size="7">12</text>
+    <rect x="264" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="268.5" y="199" text-anchor="middle" font-size="7">2</text>
+    <rect x="273" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="277.5" y="199" text-anchor="middle" font-size="7">5</text>
+    <rect x="282" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="286.5" y="199" text-anchor="middle" font-size="7">8</text>
+    <rect x="291" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="295.5" y="199" text-anchor="middle" font-size="7">13</text>
+    <rect x="300" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="304.5" y="199" text-anchor="middle" font-size="7">3</text>
+    <rect x="309" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="313.5" y="199" text-anchor="middle" font-size="7">6</text>
+    <rect x="318" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="322.5" y="199" text-anchor="middle" font-size="7">9</text>
+    <rect x="327" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="331.5" y="199" text-anchor="middle" font-size="7">16</text>
+    <rect x="336" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="340.5" y="199" text-anchor="middle" font-size="7">4</text>
+    <rect x="345" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="349.5" y="199" text-anchor="middle" font-size="7">7</text>
+    <rect x="354" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="358.5" y="199" text-anchor="middle" font-size="7">10</text>
+    <rect x="363" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="367.5" y="199" text-anchor="middle" font-size="7">11</text>
+    <rect x="372" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="376.5" y="199" text-anchor="middle" font-size="7">15</text>
+    <rect x="381" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="385.5" y="199" text-anchor="middle" font-size="7">14</text>
+    <rect x="390" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="394.5" y="199" text-anchor="middle" font-size="7">1</text>
+    <text x="255" y="222" font-size="11">Tile 0 · 16 touches</text>
+    <rect x="429" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="438" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="447" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="456" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="465" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="474" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="483" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="492" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="501" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="510" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="519" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="528" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="537" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="546" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="555" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="564" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="429" y="222" font-size="11">Tile 0 · 16 touches</text>
+    <rect x="603" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="612" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="621" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="630" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="639" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="648" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="657" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="666" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="675" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="684" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="693" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="702" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="711" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="720" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="729" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="738" y="186" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="603" y="222" font-size="11">Tile 0 · 16 touches</text>
+    <text x="20" y="252" font-size="15" font-weight="bold">Irregular tiles</text>
+    <text x="20" y="272" font-size="12">Seeded tile locations within rows</text>
+    <rect x="255" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="264" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="273" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="282" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="291" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="300" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="309" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="318" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="327" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="336" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="345" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="354" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="363" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="372" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="381" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="390" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="255" y="277" font-size="11">Tile 12 · 16 touches</text>
+    <rect x="429" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="438" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="447" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="456" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="465" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="474" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="483" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="492" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="501" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="510" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="519" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="528" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="537" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="546" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="555" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="564" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="429" y="277" font-size="11">Tile 13 · 16 touches</text>
+    <rect x="603" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="612" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="621" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="630" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="639" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="648" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="657" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="666" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="675" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="684" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="693" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="702" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="711" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="720" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="729" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="738" y="241" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="603" y="277" font-size="11">Tile 9 · 16 touches</text>
+    <text x="20" y="307" font-size="15" font-weight="bold">Variable density</text>
+    <text x="20" y="327" font-size="12">Full and partial tiles</text>
+    <rect x="255" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="264" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="273" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="282" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="291" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="300" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="309" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="318" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="327" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="336" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="345" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="354" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="363" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="372" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="381" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="390" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <text x="255" y="332" font-size="11">Tile 0 · 16 touches</text>
+    <rect x="429" y="296" width="9" height="20" fill="#f1f1f1" stroke="#536879" stroke-width=".6"/>
+    <rect x="438" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="447" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="456" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="465" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="474" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="483" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="492" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="501" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="510" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="519" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="528" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="537" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="546" y="296" width="9" height="20" fill="#f1f1f1" stroke="#536879" stroke-width=".6"/>
+    <rect x="555" y="296" width="9" height="20" fill="#f1f1f1" stroke="#536879" stroke-width=".6"/>
+    <rect x="564" y="296" width="9" height="20" fill="#f1f1f1" stroke="#536879" stroke-width=".6"/>
+    <text x="429" y="332" font-size="11">Tile 0 · 12 touches</text>
+    <rect x="603" y="296" width="9" height="20" fill="#f1f1f1" stroke="#536879" stroke-width=".6"/>
+    <rect x="612" y="296" width="9" height="20" fill="#f1f1f1" stroke="#536879" stroke-width=".6"/>
+    <rect x="621" y="296" width="9" height="20" fill="#f1f1f1" stroke="#536879" stroke-width=".6"/>
+    <rect x="630" y="296" width="9" height="20" fill="#f1f1f1" stroke="#536879" stroke-width=".6"/>
+    <rect x="639" y="296" width="9" height="20" fill="#f1f1f1" stroke="#536879" stroke-width=".6"/>
+    <rect x="648" y="296" width="9" height="20" fill="#f1f1f1" stroke="#536879" stroke-width=".6"/>
+    <rect x="657" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="666" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="675" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="684" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="693" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="702" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="711" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="720" y="296" width="9" height="20" fill="#a6cee3" stroke="#536879" stroke-width=".6"/>
+    <rect x="729" y="296" width="9" height="20" fill="#f1f1f1" stroke="#536879" stroke-width=".6"/>
+    <rect x="738" y="296" width="9" height="20" fill="#f1f1f1" stroke="#536879" stroke-width=".6"/>
+    <text x="603" y="332" font-size="11">Tile 0 · 8 touches</text>
+    <rect x="255" y="356" width="14" height="14" fill="#a6cee3" stroke="#536879"/>
+    <text x="277" y="368" font-size="12">Demanded</text>
+    <rect x="387" y="356" width="14" height="14" fill="#f1f1f1" stroke="#536879"/>
+    <text x="409" y="368" font-size="12">Untouched within tile</text>
+  </g>
+</svg>

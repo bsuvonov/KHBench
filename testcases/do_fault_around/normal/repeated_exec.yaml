@@ -1,0 +1,12 @@
+measurement: repeated_exec
+repetitions: 1
+observe_calls: false
+path_order_version: 2
+mapping_sharing: shared
+workloads:
+  program: {generator: repeated_exec, launches: 32, seed: 42}
+scales:
+  small: {workloads: {program: {launches: 32}}}
+  medium: {workloads: {program: {launches: 64}}}
+  large: {workloads: {program: {launches: 128}}}
+passes_by_scale: {small: 32, medium: 32, large: 32}

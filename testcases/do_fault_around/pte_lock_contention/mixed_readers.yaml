@@ -1,0 +1,12 @@
+measurement: pte_lock_contention
+latency_passes: 16
+readers: {dense: 3, sparse: 1, sparse_vma_pages: 0, arrival: synchronized, stagger_ns: 0}
+resources:
+  memory_budget: {fraction_of_ram: 0.025, min: 16MiB, max: 128MiB}
+workloads:
+  readers: {generator: pte_readers}
+scales:
+  small: {resources: {memory_budget: {min: 64MiB, max: 64MiB}}}
+  medium: {resources: {memory_budget: {min: 128MiB, max: 128MiB}}}
+  large: {resources: {memory_budget: {min: 256MiB, max: 256MiB}}}
+passes_by_scale: {small: 439, medium: 898, large: 1352}

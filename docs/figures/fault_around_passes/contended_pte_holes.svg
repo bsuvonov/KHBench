@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="377" viewBox="0 0 1000 377" role="img" aria-labelledby="title desc">
+<title id="title">Do already mapped pages slow other readers?</title><desc id="desc">Each slice has eight windows with pages 8 through 11 missing. The control separates the four page tables.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" markerWidth="6" markerHeight="6" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#476477"/></marker></defs>
+<g font-family="DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1000" height="377" fill="white"/>
+<text x="22" y="31" font-size="21" text-anchor="start" fill="#233f53" font-weight="bold">Do already mapped pages slow other readers?</text>
+<text x="978" y="30" font-size="14" text-anchor="end" fill="#156786" font-weight="bold">ONE REGION   /   512 PAGES</text>
+<text x="22" y="58" font-size="15" text-anchor="start" fill="#476477">Four readers start together. Each reads all 128 pages of its slice, from left to right.</text>
+<g data-testcases="interactions/contended_pte_holes">
+<path d="M22 78L978 78" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="102" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">contended_pte_holes</text>
+<text x="978" y="102" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">32 windows per region</text>
+<rect x="22" y="122" width="17" height="13" fill="#156786"/>
+<text x="46" y="134" font-size="14" text-anchor="start" fill="#233f53">Present PTE</text>
+<rect x="177" y="122" width="17" height="13" fill="#ffcc55"/>
+<text x="201" y="134" font-size="14" text-anchor="start" fill="#233f53">Missing PTE</text>
+<text x="391" y="134" font-size="14" text-anchor="start" fill="#233f53" font-weight="bold">One 16-page window of eight in each slice</text>
+<text x="412" y="159" font-size="12" text-anchor="middle" fill="#476477">0</text>
+<text x="446" y="159" font-size="12" text-anchor="middle" fill="#476477">1</text>
+<text x="480" y="159" font-size="12" text-anchor="middle" fill="#476477">2</text>
+<text x="514" y="159" font-size="12" text-anchor="middle" fill="#476477">3</text>
+<text x="548" y="159" font-size="12" text-anchor="middle" fill="#476477">4</text>
+<text x="582" y="159" font-size="12" text-anchor="middle" fill="#476477">5</text>
+<text x="616" y="159" font-size="12" text-anchor="middle" fill="#476477">6</text>
+<text x="650" y="159" font-size="12" text-anchor="middle" fill="#476477">7</text>
+<text x="684" y="159" font-size="12" text-anchor="middle" fill="#476477">8</text>
+<text x="718" y="159" font-size="12" text-anchor="middle" fill="#476477">9</text>
+<text x="752" y="159" font-size="12" text-anchor="middle" fill="#476477">10</text>
+<text x="786" y="159" font-size="12" text-anchor="middle" fill="#476477">11</text>
+<text x="820" y="159" font-size="12" text-anchor="middle" fill="#476477">12</text>
+<text x="854" y="159" font-size="12" text-anchor="middle" fill="#476477">13</text>
+<text x="888" y="159" font-size="12" text-anchor="middle" fill="#476477">14</text>
+<text x="922" y="159" font-size="12" text-anchor="middle" fill="#476477">15</text>
+<text x="22" y="183" font-size="15" text-anchor="start" fill="#233f53" font-weight="bold">T0</text>
+<text x="88" y="183" font-size="15" text-anchor="start" fill="#233f53">Pages 0–127</text>
+<path d="M244 177L372 177" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="395" y="167" width="544" height="20" fill="#ffcc55"/>
+<path fill="#156786" d="M395 167h34v20h-34ZM429 167h34v20h-34ZM463 167h34v20h-34ZM497 167h34v20h-34ZM531 167h34v20h-34ZM565 167h34v20h-34ZM599 167h34v20h-34ZM633 167h34v20h-34ZM803 167h34v20h-34ZM837 167h34v20h-34ZM871 167h34v20h-34ZM905 167h34v20h-34Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M395 167h544v20h-544ZM429 167v20M463 167v20M497 167v20M531 167v20M565 167v20M599 167v20M633 167v20M667 167v20M701 167v20M735 167v20M769 167v20M803 167v20M837 167v20M871 167v20M905 167v20"/>
+<text x="22" y="212" font-size="15" text-anchor="start" fill="#233f53" font-weight="bold">T1</text>
+<text x="88" y="212" font-size="15" text-anchor="start" fill="#233f53">Pages 128–255</text>
+<path d="M244 206L372 206" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="395" y="196" width="544" height="20" fill="#ffcc55"/>
+<path fill="#156786" d="M395 196h34v20h-34ZM429 196h34v20h-34ZM463 196h34v20h-34ZM497 196h34v20h-34ZM531 196h34v20h-34ZM565 196h34v20h-34ZM599 196h34v20h-34ZM633 196h34v20h-34ZM803 196h34v20h-34ZM837 196h34v20h-34ZM871 196h34v20h-34ZM905 196h34v20h-34Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M395 196h544v20h-544ZM429 196v20M463 196v20M497 196v20M531 196v20M565 196v20M599 196v20M633 196v20M667 196v20M701 196v20M735 196v20M769 196v20M803 196v20M837 196v20M871 196v20M905 196v20"/>
+<text x="22" y="241" font-size="15" text-anchor="start" fill="#233f53" font-weight="bold">T2</text>
+<text x="88" y="241" font-size="15" text-anchor="start" fill="#233f53">Pages 256–383</text>
+<path d="M244 235L372 235" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="395" y="225" width="544" height="20" fill="#ffcc55"/>
+<path fill="#156786" d="M395 225h34v20h-34ZM429 225h34v20h-34ZM463 225h34v20h-34ZM497 225h34v20h-34ZM531 225h34v20h-34ZM565 225h34v20h-34ZM599 225h34v20h-34ZM633 225h34v20h-34ZM803 225h34v20h-34ZM837 225h34v20h-34ZM871 225h34v20h-34ZM905 225h34v20h-34Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M395 225h544v20h-544ZM429 225v20M463 225v20M497 225v20M531 225v20M565 225v20M599 225v20M633 225v20M667 225v20M701 225v20M735 225v20M769 225v20M803 225v20M837 225v20M871 225v20M905 225v20"/>
+<text x="22" y="270" font-size="15" text-anchor="start" fill="#233f53" font-weight="bold">T3</text>
+<text x="88" y="270" font-size="15" text-anchor="start" fill="#233f53">Pages 384–511</text>
+<path d="M244 264L372 264" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="395" y="254" width="544" height="20" fill="#ffcc55"/>
+<path fill="#156786" d="M395 254h34v20h-34ZM429 254h34v20h-34ZM463 254h34v20h-34ZM497 254h34v20h-34ZM531 254h34v20h-34ZM565 254h34v20h-34ZM599 254h34v20h-34ZM633 254h34v20h-34ZM803 254h34v20h-34ZM837 254h34v20h-34ZM871 254h34v20h-34ZM905 254h34v20h-34Z"/>
+<path fill="none" stroke="#476477" stroke-width=".75" d="M395 254h544v20h-544ZM429 254v20M463 254v20M497 254v20M531 254v20M565 254v20M599 254v20M633 254v20M667 254v20M701 254v20M735 254v20M769 254v20M803 254v20M837 254v20M871 254v20M905 254v20"/>
+<path d="M22 294L978 294" stroke="#bacad2" stroke-width="1"/>
+<text x="22" y="321" font-size="16" text-anchor="start" fill="#233f53" font-weight="bold">Shared table</text>
+<text x="22" y="348" font-size="15" text-anchor="start" fill="#233f53">All four readers acquire the same PTE lock.</text>
+<text x="517" y="321" font-size="16" text-anchor="start" fill="#233f53" font-weight="bold">Independent tables</text>
+<text x="517" y="348" font-size="15" text-anchor="start" fill="#233f53">Each reader acquires a separate PTE lock.</text>
+</g>
+</g></svg>
