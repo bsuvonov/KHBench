@@ -4,7 +4,7 @@ former_case: partial_window
 platform: {userspace_bits: 64}
 mapping: {advice: random}
 resources:
-  memory_budget: {source: auto, fraction_of_ram: 0.025, min: 16MiB, max: 128MiB}
+  memory_budget: {source: auto, fraction_of_ram: 0.025, min: 2MiB, max: 128MiB}
 workloads:
   sparse:
     generator: mmap_workload
@@ -18,7 +18,7 @@ workloads:
     hole_start: 8
     seed: 42
 scales:
-  small: {resources: {memory_budget: {min: 128MiB, max: 128MiB}}}
-  medium: {resources: {memory_budget: {min: 256MiB, max: 256MiB}}}
-  large: {resources: {memory_budget: {min: 512MiB, max: 512MiB}}}
+  small: {resources: {memory_budget: {min: 2MiB, max: 2MiB}}}
+  medium: {resources: {memory_budget: {min: 16MiB, max: 16MiB}}}
+  large: {resources: {memory_budget: {min: 128MiB, max: 128MiB}}}
 passes_by_scale: {small: 453, medium: 722, large: 1101}

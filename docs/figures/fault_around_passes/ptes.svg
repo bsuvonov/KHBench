@@ -15,11 +15,11 @@
 <text x="292" y="122" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">16–31</text>
 <text x="482" y="122" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">32–47</text>
 <text x="672" y="122" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">48–63</text>
-<text x="898" y="122" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">32752–32767</text>
+<text x="898" y="122" font-size="14" text-anchor="middle" fill="#476477" font-weight="bold">496–511</text>
 <g data-testcases="redundant_scanning/single_hole">
 <path d="M22 135L978 135" stroke="#bacad2" stroke-width="1"/>
 <text x="22" y="159" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">single_hole</text>
-<text x="978" y="159" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">2,048 missing PTEs at start</text>
+<text x="978" y="159" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">32 missing PTEs at start</text>
 <rect x="22" y="172" width="160" height="22" fill="#ffcc55"/>
 <path fill="#c2ebf4" d="M22 172h10v22h-10ZM32 172h10v22h-10ZM42 172h10v22h-10ZM52 172h10v22h-10ZM62 172h10v22h-10ZM72 172h10v22h-10ZM82 172h10v22h-10ZM92 172h10v22h-10ZM112 172h10v22h-10ZM122 172h10v22h-10ZM132 172h10v22h-10ZM142 172h10v22h-10ZM152 172h10v22h-10ZM162 172h10v22h-10ZM172 172h10v22h-10Z"/>
 <path fill="none" stroke="#476477" stroke-width=".75" d="M22 172h160v22h-160ZM32 172v22M42 172v22M52 172v22M62 172v22M72 172v22M82 172v22M92 172v22M102 172v22M112 172v22M122 172v22M132 172v22M142 172v22M152 172v22M162 172v22M172 172v22"/>
@@ -48,7 +48,7 @@
 <g data-testcases="redundant_scanning/random_holes">
 <path d="M22 226L978 226" stroke="#bacad2" stroke-width="1"/>
 <text x="22" y="250" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">random_holes</text>
-<text x="978" y="250" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">2,048 missing PTEs at start</text>
+<text x="978" y="250" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">32 missing PTEs at start</text>
 <rect x="22" y="263" width="160" height="22" fill="#ffcc55"/>
 <path fill="#c2ebf4" d="M22 263h10v22h-10ZM32 263h10v22h-10ZM42 263h10v22h-10ZM52 263h10v22h-10ZM62 263h10v22h-10ZM72 263h10v22h-10ZM82 263h10v22h-10ZM92 263h10v22h-10ZM102 263h10v22h-10ZM112 263h10v22h-10ZM122 263h10v22h-10ZM132 263h10v22h-10ZM142 263h10v22h-10ZM152 263h10v22h-10ZM162 263h10v22h-10Z"/>
 <path fill="none" stroke="#476477" stroke-width=".75" d="M22 263h160v22h-160ZM32 263v22M42 263v22M52 263v22M62 263v22M72 263v22M82 263v22M92 263v22M102 263v22M112 263v22M122 263v22M132 263v22M142 263v22M152 263v22M162 263v22M172 263v22"/>
@@ -70,14 +70,14 @@
 <text x="672" y="305" font-size="14" text-anchor="middle" fill="#476477">1 missing</text>
 <text x="785" y="280" font-size="16" text-anchor="middle" fill="#233f53">•••</text>
 <rect x="818" y="263" width="160" height="22" fill="#ffcc55"/>
-<path fill="#c2ebf4" d="M818 263h10v22h-10ZM828 263h10v22h-10ZM838 263h10v22h-10ZM848 263h10v22h-10ZM858 263h10v22h-10ZM868 263h10v22h-10ZM878 263h10v22h-10ZM888 263h10v22h-10ZM908 263h10v22h-10ZM918 263h10v22h-10ZM928 263h10v22h-10ZM938 263h10v22h-10ZM948 263h10v22h-10ZM958 263h10v22h-10ZM968 263h10v22h-10Z"/>
+<path fill="#c2ebf4" d="M828 263h10v22h-10ZM838 263h10v22h-10ZM848 263h10v22h-10ZM858 263h10v22h-10ZM868 263h10v22h-10ZM878 263h10v22h-10ZM888 263h10v22h-10ZM898 263h10v22h-10ZM908 263h10v22h-10ZM918 263h10v22h-10ZM928 263h10v22h-10ZM938 263h10v22h-10ZM948 263h10v22h-10ZM958 263h10v22h-10ZM968 263h10v22h-10Z"/>
 <path fill="none" stroke="#476477" stroke-width=".75" d="M818 263h160v22h-160ZM828 263v22M838 263v22M848 263v22M858 263v22M868 263v22M878 263v22M888 263v22M898 263v22M908 263v22M918 263v22M928 263v22M938 263v22M948 263v22M958 263v22M968 263v22"/>
 <text x="898" y="305" font-size="14" text-anchor="middle" fill="#476477">1 missing</text>
 </g>
 <g data-testcases="redundant_scanning/contiguous_holes">
 <path d="M22 317L978 317" stroke="#bacad2" stroke-width="1"/>
 <text x="22" y="341" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">contiguous_holes</text>
-<text x="978" y="341" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">8,192 missing PTEs at start</text>
+<text x="978" y="341" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">128 missing PTEs at start</text>
 <rect x="22" y="354" width="160" height="22" fill="#ffcc55"/>
 <path fill="#c2ebf4" d="M22 354h10v22h-10ZM32 354h10v22h-10ZM42 354h10v22h-10ZM52 354h10v22h-10ZM62 354h10v22h-10ZM72 354h10v22h-10ZM82 354h10v22h-10ZM92 354h10v22h-10ZM142 354h10v22h-10ZM152 354h10v22h-10ZM162 354h10v22h-10ZM172 354h10v22h-10Z"/>
 <path fill="none" stroke="#476477" stroke-width=".75" d="M22 354h160v22h-160ZM32 354v22M42 354v22M52 354v22M62 354v22M72 354v22M82 354v22M92 354v22M102 354v22M112 354v22M122 354v22M132 354v22M142 354v22M152 354v22M162 354v22M172 354v22"/>
@@ -106,7 +106,7 @@
 <g data-testcases="redundant_scanning/dispersed_holes">
 <path d="M22 408L978 408" stroke="#bacad2" stroke-width="1"/>
 <text x="22" y="432" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">dispersed_holes</text>
-<text x="978" y="432" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">8,192 missing PTEs at start</text>
+<text x="978" y="432" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">128 missing PTEs at start</text>
 <rect x="22" y="445" width="160" height="22" fill="#ffcc55"/>
 <path fill="#c2ebf4" d="M22 445h10v22h-10ZM32 445h10v22h-10ZM52 445h10v22h-10ZM62 445h10v22h-10ZM72 445h10v22h-10ZM82 445h10v22h-10ZM92 445h10v22h-10ZM102 445h10v22h-10ZM112 445h10v22h-10ZM122 445h10v22h-10ZM142 445h10v22h-10ZM162 445h10v22h-10Z"/>
 <path fill="none" stroke="#476477" stroke-width=".75" d="M22 445h160v22h-160ZM32 445v22M42 445v22M52 445v22M62 445v22M72 445v22M82 445v22M92 445v22M102 445v22M112 445v22M122 445v22M132 445v22M142 445v22M152 445v22M162 445v22M172 445v22"/>
@@ -128,14 +128,14 @@
 <text x="672" y="487" font-size="14" text-anchor="middle" fill="#476477">4 missing</text>
 <text x="785" y="462" font-size="16" text-anchor="middle" fill="#233f53">•••</text>
 <rect x="818" y="445" width="160" height="22" fill="#ffcc55"/>
-<path fill="#c2ebf4" d="M828 445h10v22h-10ZM838 445h10v22h-10ZM848 445h10v22h-10ZM858 445h10v22h-10ZM868 445h10v22h-10ZM878 445h10v22h-10ZM898 445h10v22h-10ZM918 445h10v22h-10ZM928 445h10v22h-10ZM938 445h10v22h-10ZM948 445h10v22h-10ZM968 445h10v22h-10Z"/>
+<path fill="#c2ebf4" d="M828 445h10v22h-10ZM848 445h10v22h-10ZM858 445h10v22h-10ZM868 445h10v22h-10ZM878 445h10v22h-10ZM888 445h10v22h-10ZM898 445h10v22h-10ZM908 445h10v22h-10ZM928 445h10v22h-10ZM938 445h10v22h-10ZM958 445h10v22h-10ZM968 445h10v22h-10Z"/>
 <path fill="none" stroke="#476477" stroke-width=".75" d="M818 445h160v22h-160ZM828 445v22M838 445v22M848 445v22M858 445v22M868 445v22M878 445v22M888 445v22M898 445v22M908 445v22M918 445v22M928 445v22M938 445v22M948 445v22M958 445v22M968 445v22"/>
 <text x="898" y="487" font-size="14" text-anchor="middle" fill="#476477">4 missing</text>
 </g>
 <g data-testcases="redundant_scanning/variable_occupancy">
 <path d="M22 499L978 499" stroke="#bacad2" stroke-width="1"/>
 <text x="22" y="523" font-size="17" text-anchor="start" fill="#233f53" font-weight="bold">variable_occupancy</text>
-<text x="978" y="523" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">12,800 missing PTEs at start</text>
+<text x="978" y="523" font-size="15" text-anchor="end" fill="#156786" font-weight="bold">200 missing PTEs at start</text>
 <rect x="22" y="536" width="160" height="22" fill="#ffcc55"/>
 <path fill="#c2ebf4" d="M22 536h10v22h-10ZM32 536h10v22h-10ZM52 536h10v22h-10ZM62 536h10v22h-10ZM72 536h10v22h-10ZM82 536h10v22h-10ZM92 536h10v22h-10ZM102 536h10v22h-10ZM112 536h10v22h-10ZM122 536h10v22h-10ZM142 536h10v22h-10ZM162 536h10v22h-10Z"/>
 <path fill="none" stroke="#476477" stroke-width=".75" d="M22 536h160v22h-160ZM32 536v22M42 536v22M52 536v22M62 536v22M72 536v22M82 536v22M92 536v22M102 536v22M112 536v22M122 536v22M132 536v22M142 536v22M152 536v22M162 536v22M172 536v22"/>
@@ -157,9 +157,9 @@
 <text x="672" y="578" font-size="14" text-anchor="middle" fill="#476477">16 missing</text>
 <text x="785" y="553" font-size="16" text-anchor="middle" fill="#233f53">•••</text>
 <rect x="818" y="536" width="160" height="22" fill="#ffcc55"/>
-<path fill="#c2ebf4" d="M818 536h10v22h-10ZM838 536h10v22h-10ZM848 536h10v22h-10ZM858 536h10v22h-10ZM868 536h10v22h-10ZM878 536h10v22h-10ZM898 536h10v22h-10ZM908 536h10v22h-10ZM918 536h10v22h-10ZM938 536h10v22h-10ZM948 536h10v22h-10ZM968 536h10v22h-10Z"/>
+<path fill="#c2ebf4" d="M818 536h10v22h-10ZM828 536h10v22h-10ZM838 536h10v22h-10ZM848 536h10v22h-10ZM858 536h10v22h-10ZM868 536h10v22h-10ZM878 536h10v22h-10ZM888 536h10v22h-10ZM898 536h10v22h-10ZM918 536h10v22h-10ZM928 536h10v22h-10ZM938 536h10v22h-10ZM948 536h10v22h-10ZM958 536h10v22h-10ZM968 536h10v22h-10Z"/>
 <path fill="none" stroke="#476477" stroke-width=".75" d="M818 536h160v22h-160ZM828 536v22M838 536v22M848 536v22M858 536v22M868 536v22M878 536v22M888 536v22M898 536v22M908 536v22M918 536v22M928 536v22M938 536v22M948 536v22M958 536v22M968 536v22"/>
-<text x="898" y="578" font-size="14" text-anchor="middle" fill="#476477">4 missing</text>
+<text x="898" y="578" font-size="14" text-anchor="middle" fill="#476477">1 missing</text>
 </g>
 <path d="M22 591L978 591" stroke="#bacad2" stroke-width="1"/>
 <text x="22" y="617" font-size="16" text-anchor="start" fill="#233f53" font-weight="bold">Random holes across a Quick measurement</text>
@@ -185,6 +185,6 @@
 <path d="M98 737L246 737" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
 <text x="497" y="743" font-size="16" text-anchor="middle" fill="#233f53" font-weight="bold">Sum the first byte of each page.</text>
 <path d="M747 737L841 737" stroke="#476477" stroke-width="1.6" marker-end="url(#arrow)"/>
-<text x="978" y="743" font-size="16" text-anchor="end" fill="#156786" font-weight="bold">Page 32767</text>
-<text x="500" y="774" font-size="15" text-anchor="middle" fill="#476477" font-weight="bold">Finish after 2,048 windows   /   32,768 values</text>
+<text x="978" y="743" font-size="16" text-anchor="end" fill="#156786" font-weight="bold">Page 511</text>
+<text x="500" y="774" font-size="15" text-anchor="middle" fill="#476477" font-weight="bold">Finish after 32 windows   /   512 values</text>
 </g></svg>

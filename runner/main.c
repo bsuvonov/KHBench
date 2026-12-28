@@ -154,6 +154,31 @@ static char *read_case_base(const char *path,const char *ref,const Json *config,
 {
     char *raw=slurp(path);
     const char *pin=json_string_value(json_object_get(config,"base_case_sha256"));
+    /* Reconstruct the pinned budgets used before the working-set change. */
+    if (pin && !strcmp(ref,"do_fault_around/redundant_scanning/single_hole")) {
+        g_auto(GStrv) budget=g_strsplit(raw,"min: 2MiB, max: 128MiB",2);
+        g_autofree char *old_budget=g_strjoinv("min: 16MiB, max: 128MiB",budget);
+        g_auto(GStrv) scales=g_strsplit(old_budget,"scales:\n",2);
+        const char *tail=strstr(raw,"passes_by_scale:");
+        if (scales[1] && tail) {
+            g_autofree char *prior=g_strconcat(scales[0],"scales:\n"
+                "  small: {resources: {memory_budget: {min: 128MiB, max: 128MiB}}}\n"
+                "  medium: {resources: {memory_budget: {min: 256MiB, max: 256MiB}}}\n"
+                "  large: {resources: {memory_budget: {min: 512MiB, max: 512MiB}}}\n",
+                tail,NULL);
+            /* Older children pinned single_hole before it declared an order sweep. */
+            g_auto(GStrv) lines=g_strsplit(prior,"folio_orders: [0, 2, 4, 6]\n",2);
+            g_autofree char *single=g_strjoinv("",lines);
+            const char *versions[]={prior,single};
+            for (size_t i=0;i<G_N_ELEMENTS(versions);i++) {
+                g_autofree char *hash=sha256(versions[i],strlen(versions[i]));
+                if (!strcmp(pin,hash)) {
+                    g_free(raw);
+                    return g_strdup(versions[i]);
+                }
+            }
+        }
+    }
     /* A saved NumPy case pins the original density and pass schedule.
      * Accept its archived sibling only for the same cache layout and hash. */
     if (pin && input && g_str_has_prefix(ref,"do_fault_around/partial_cache_residency/")) {

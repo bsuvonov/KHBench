@@ -383,11 +383,11 @@ save('repeated-exec');
 // Low bit is the first page. Store four (PTE) or five (cache) groups and the last.
 // The groups capture a complete variable_occupancy or variable_residency cycle.
 const present = [
-    ['single_hole',         'fefffefffefffefffeff',2048],
-    ['random_holes',        '7fffbfffdfffffeffeff',2048],
-    ['contiguous_holes',    'f0fff0fff0fff0fff0ff',8192],
-    ['dispersed_holes',     '57fbeeedd6fbfeb5bd7e',8192],
-    ['variable_occupancy',  '57fbf0fffeff0000b77d',12800]
+    ['single_hole',         'fefffefffefffefffeff',32],
+    ['random_holes',        '7fffbfffdfffffeffffe',32],
+    ['contiguous_holes',    'f0fff0fff0fff0fff0ff',128],
+    ['dispersed_holes',     '57fbeeedd6fbfeb5dbfa',128],
+    ['variable_occupancy',  '57fbf0fffeff0000fdff',200]
 ];
 // Small, Standard mode, pass 1. Seed 42 selects 12 cached pages per window.
 const cached = [
@@ -406,7 +406,7 @@ const series = [
 ];
 for (const cache of [false,true]) {
     const family=cache?'partial_cache_residency':'redundant_scanning';
-    const n=cache?1280:32768, centers=cache?[86,240,394,548,702,914]:pos;
+    const n=cache?1280:512, centers=cache?[86,240,394,548,702,914]:pos;
     const groupNames=centers.map((x,i)=>{
         const base=x===end(centers)?n-16:16*i;
         return base+'–'+(base+15);

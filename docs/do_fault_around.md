@@ -33,7 +33,8 @@ The table and diagrams use 4 KiB pages and a 16-page window. Diagrams show Small
 | Fixed-stride sparse access | 2 GiB | 4 GiB | 8 GiB |
 | Other synthetic sparse patterns | 128 MiB | 256 MiB | 512 MiB |
 | Dense access, sparse/dense and mixed-alignment interactions | 512 MiB | 1 GiB | 2 GiB |
-| Misaligned window, redundant scanning and tile controls | 128 MiB | 256 MiB | 512 MiB |
+| Misaligned window and tile controls | 128 MiB | 256 MiB | 512 MiB |
+| Redundant scanning | 2 MiB | 16 MiB | 128 MiB |
 | Partial cache residency | 5 MiB | 10 MiB | 15 MiB |
 | PTE lock contention and contended PTE holes | 64 MiB | 128 MiB | 256 MiB |
 | Repeated execution, launches per pass | 32 | 64 | 128 |
@@ -152,6 +153,8 @@ Match `relative_order_fingerprint` across the two placements. With verified base
 A file page can be cached and already mapped when a neighbor faults. On the base-page path, `filemap_map_pages()` can take a folio reference and lock the folio before finding its PTE present. The reader uses every page, so the potential waste comes from repeated checks of existing mappings.
 
 Each pass warms the file, populates its PTEs and uses `MADV_DONTNEED` to clear selected entries without evicting the file data. A *hole* is a missing PTE. The reader then scans every page in order.
+
+With 4 KiB pages, Small scans 512 pages in 32 groups (2 MiB) to isolate mapping costs. Medium scans 4,096 pages in 256 groups (16 MiB) to probe how CPU cache behavior changes as the working set grows. Large scans 32,768 pages in 2,048 groups (128 MiB) to test a larger working set.
 
 | Case | Default holes per group | Comparison |
 |---|---|---|
