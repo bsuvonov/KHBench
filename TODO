@@ -1,0 +1,1 @@
+- [ ] make the read byte size configurable through arguments for all testcases. Currently 1 byte by default
